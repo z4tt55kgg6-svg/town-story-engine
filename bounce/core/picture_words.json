@@ -270,11 +270,13 @@
   },
   {
    "words": [
-    "mirror"
+    "mirror",
+    "mirrors"
    ],
    "need": [
     "set:bedroom",
-    "prop:mirror"
+    "prop:mirror",
+    "held:hand_mirror"
    ]
   },
   {
