@@ -13,5 +13,6 @@ How the videos in this copy get made, so the work can pick up again on a fresh c
 4. Draw: `preview.py <clip> 540x960 8 preview 4`. It resumes: run it again after a time limit.
 5. Check: ffprobe, black/silence detection, contact sheets of the whole video. Send it to the user.
 6. Post: put the mp4 on the `claude/finished-videos` branch, use its raw link in Metricool (YouTube, type short,
-   public, not made for kids, category ENTERTAINMENT). Slots 12 PM and 7 PM Eastern, at most two a day. Never clash with
+   public, not made for kids, category ENTERTAINMENT). Slots, story order and the rules for
+   making parts of a hit are in `scripts/queue/README.md`. Never clash with
    posts already in the planner. Confirm that it published.
