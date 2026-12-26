@@ -1131,12 +1131,11 @@
      "at": 0,
      "on": [
       "leo",
-      "mia",
-      "nora"
+      "mia"
      ],
      "size": "medium",
      "az": 0,
-     "height": "ground",
+     "height": "chest",
      "world_az": true
     }
    ],

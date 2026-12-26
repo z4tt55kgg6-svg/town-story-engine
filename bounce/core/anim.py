@@ -654,6 +654,13 @@ class Scene:
                     loc=(x, y, z), yaw=w["yaw"],
                     joints={k: [round(x, 5) for x in v] for k, v in eul.items()},
                     face=a.face_at(t), vis=a.visible_at(t))
+                if getattr(a, "sink_keys", None) is not None:        # really in the floor (falls and crouches also
+                    d = getattr(a, "sink_start", 0.0)                # dip root z, but must not open a hole)
+                    for (t0, depth, dur) in sorted(a.sink_keys):
+                        if t >= t0:
+                            d = depth if t >= t0 + dur else max(d, depth)
+                    if d > 0.08:
+                        fr["actors"][a.name]["sunk"] = round(d, 3)
                 if getattr(a, "girth_keys", None):                    # belly size 0..1 (plan_story sink/girth)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.girth_keys):
