@@ -9,6 +9,9 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
 
+  meatball / cookie / pizza / sandwich / pudding   hungry lunch with a face (finish_lunch). Options after ":":
+              "open" (mouth wide open), "asleep" (eyes shut), "worried". meatball is about 2.3 studs tall at scale 1
+
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
 Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "style": "queen", "scale": 4, ...}].
 """
@@ -16,7 +19,8 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper",
+          "meatball", "cookie", "pizza", "sandwich", "pudding")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -194,6 +198,109 @@ def gatekeeper(k, pose="down", red=False):
             piv.rotation_euler = (math.radians(6), math.radians(sx * 6), 0)
 
 
+def _angry_brows(k, w, y, z, r):
+    for sx in (-1, 1):                                       # low at the nose, high outside
+        k.box((r * 2.1, 0.16, 0.14), (sx * w, y + 0.1, z + r * 1.15), "#111111", rot=(0, sx * -24, 0), bevel=0.04)
+
+
+def _face(k, y, z, w=0.4, r=0.26, opt=""):
+    """Cartoon food face on the +y side: eyes + a toothy grin, a wide-open mouth ("open"), or asleep / worried."""
+    if "asleep" in opt:
+        for sx in (-1, 1):
+            k.box((r * 1.7, 0.08, 0.07), (sx * w, y + 0.04, z), "#2b120a", rot=(0, sx * 10, 0), bevel=0.02)
+        return
+    _eyes(k, w, y, z, r=r)
+    if "worried" not in opt:
+        _angry_brows(k, w, y, z, r)
+    if "worried" in opt:
+        for sx in (-1, 1):
+            k.box((r * 2.0, 0.14, 0.1), (sx * w, y + 0.05, z + r * 1.5), "#111111", rot=(0, sx * 24, 0), bevel=0.03)
+        k.sphere(0.16, (0, y + 0.06, z - r * 2.4), "#3b0a0a", scale=(1.0, 0.5, 1.2))
+        return
+    big = "open" in opt
+    mw, mh = (w * 1.75, r * 1.75) if big else (w * 1.45, r * 0.72)
+    mz = z - r * (2.9 if big else 2.2)
+    k.sphere(1.0, (0, y, mz), "#3b0a0a", scale=(mw, 0.2, mh), rough=0.6)
+    if big:
+        k.sphere(1.0, (0, y + 0.08, mz - mh * 0.45), "#f0567a", scale=(mw * 0.6, 0.16, mh * 0.42), rough=0.4)
+    n = 5 if big else 4
+    for i in range(n):
+        x = (i - (n - 1) / 2) * mw * 1.5 / n
+        top = mh * math.sqrt(max(0.0, 1 - (x / mw) ** 2))
+        k.box((mw * 0.24, 0.14, r * 0.42), (x, y + 0.15, mz + top - r * 0.16), "#ffffff", bevel=0.03)
+
+
+def meatball(k, opt=""):
+    import random
+    rng = random.Random(7)
+    k.sphere(1.12, (0, 0, 1.12), "#8a4a2b", rough=0.75)
+    for i in range(46):                                      # lumps, so it reads as meat and not as a ball
+        u, a = rng.uniform(-0.9, 0.95), rng.uniform(0, 2 * math.pi)
+        c = math.sqrt(1 - u * u)
+        x, y, z = c * math.cos(a), c * math.sin(a), u
+        if y > 0.55 and abs(x) < 0.75:
+            continue
+        k.sphere(rng.uniform(0.13, 0.24), (x * 1.06, y * 1.06, 1.12 + z * 1.06),
+                 rng.choice(("#7a3f24", "#9a5633", "#6d3720")), rough=0.8)
+    k.sphere(1.0, (0, -0.05, 1.86), "#d62718", scale=(0.92, 0.92, 0.46), rough=0.2)              # tomato sauce cap
+    for a, L in ((20, 0.5), (75, 0.28), (115, 0.34), (165, 0.6), (215, 0.45), (265, 0.65), (320, 0.5)):
+        r_ = math.radians(a)
+        k.sphere(0.17, (0.97 * math.cos(r_), 0.97 * math.sin(r_), 1.82 - L * 0.5), "#d62718", scale=(1, 1, 1.4 + L * 2), rough=0.2)
+    for x, y, ro in ((0.2, 0.2, 20), (-0.35, -0.1, 70), (0.4, -0.4, 120), (-0.1, 0.5, 160)):    # parmesan
+        k.box((0.24, 0.07, 0.05), (x, y, 2.3 - 0.25 * (x * x + y * y)), "#fff3c4", rot=(0, 0, ro), bevel=0.02)
+    _face(k, 0.98, 1.36, w=0.38, r=0.25, opt=opt)
+
+
+def cookie_monster(k, opt=""):
+    import random
+    rng = random.Random(4)
+    k.cyl(1.35, 0.55, (0, 0, 1.45), "#d29a55", rot=(90, 0, 0), sides=32, bevel=0.16)
+    for i in range(13):
+        a, d = rng.uniform(0, 2 * math.pi), rng.uniform(0.75, 1.15)
+        k.box((0.26, 0.14, 0.24), (d * math.cos(a), 0.3, 1.45 + d * math.sin(a)), "#4a2713", rot=(0, rng.uniform(0, 90), 0), bevel=0.05)
+    _face(k, 0.3, 1.75, w=0.4, r=0.27, opt=opt)
+
+
+def pizza_monster(k, opt=""):
+    import bmesh
+    bm = bmesh.new()
+    pts = ((-1.45, 2.9), (1.45, 2.9), (0.0, 0.0))
+    fr = [bm.verts.new((x, 0.2, z)) for x, z in pts]
+    bk = [bm.verts.new((x, -0.2, z)) for x, z in pts]
+    bm.faces.new(fr)
+    bm.faces.new(bk[::-1])
+    for i in range(3):
+        j = (i + 1) % 3
+        bm.faces.new((fr[i], bk[i], bk[j], fr[j]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    k._ob(bm, "#fbbf3c", (0, 0, 0), (0, 0, 0), 0.5, 0.0, 0.07, False)
+    k.cyl(0.32, 3.1, (0, 0, 2.95), "#c9803a", rot=(0, 90, 0), bevel=0.12)
+    for x, z in ((-0.95, 2.4), (0.95, 2.45), (0.0, 0.75)):
+        k.cyl(0.24, 0.1, (x, 0.23, z), "#c0271b", rot=(90, 0, 0), bevel=0.02)
+    _face(k, 0.22, 2.2, w=0.34, r=0.25, opt=opt)
+
+
+def sandwich(k, opt=""):
+    k.box((2.5, 1.5, 0.5), (0, 0, 0.3), "#e2ad66", bevel=0.18)
+    k.box((2.7, 1.65, 0.14), (0, 0, 0.62), "#6cc24a", bevel=0.05)
+    k.box((2.4, 1.3, 0.8), (0, -0.1, 0.98), "#3b0a0a", bevel=0.05)
+    k.box((2.6, 1.6, 0.14), (0, 0, 1.4), "#ffcf3f", bevel=0.05)
+    k.box((2.6, 1.55, 0.14), (0, 0, 1.54), "#e8604c", bevel=0.05)
+    k.box((2.5, 1.5, 0.75), (0, 0, 1.95), "#e2ad66", bevel=0.28)
+    for i in range(6):
+        k.box((0.2, 0.12, 0.26), (-1.0 + i * 0.4, 0.62, 1.22), "#ffffff", bevel=0.04)
+    _eyes(k, 0.45, 0.72, 2.02, r=0.3)
+    _angry_brows(k, 0.45, 0.72, 2.02, 0.3)
+
+
+def pudding(k, opt=""):
+    k.cyl(1.35, 0.12, (0, 0, 0.06), "#f8fafc", sides=32)
+    k.cyl(1.1, 1.3, (0, 0, 0.75), "#f7cf6b", r2=0.82, sides=32, rough=0.2, bevel=0.12)
+    k.cyl(0.86, 0.22, (0, 0, 1.44), "#8a4513", sides=32, rough=0.15, bevel=0.08)
+    k.sphere(0.2, (0, 0, 1.7), "#dc2626", rough=0.2)
+    _face(k, 0.98, 0.98, w=0.34, r=0.22, opt=opt)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -212,6 +319,9 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
+    elif style in ("meatball", "cookie", "pizza", "sandwich", "pudding"):
+        {"meatball": meatball, "cookie": cookie_monster, "pizza": pizza_monster,
+         "sandwich": sandwich, "pudding": pudding}[style](k, arg)
     else:
         raise ValueError("unknown creature style %r" % style_spec)
     k.root.location = loc

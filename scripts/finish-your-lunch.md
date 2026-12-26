@@ -1,23 +1,37 @@
 # Finish Your LUNCH
-length: about 45 s | words: 194
+length: about 2 min 20 s | words: 564
 rule: If you don't finish lunch, lunch finishes you.
-loophole: food can't eat anyone who shares it -> the whole cafeteria shares the giant meatball
-cast: I (Leo = red), best friend Mia (mia), lunch lady (lunchlady), Mr. Meatball (new creature)
-score: 18/22
+loophole: food can't eat anyone who shares it -> the whole town shares the giant meatball
+cast: I (Leo = red), best friend Mia (mia), Mom (mom), lunch lady (lunchlady), principal, mayor, Theo, Zoe, Mr. Meatball (creature "meatball")
 
 ## Script
-In this town, if you don't finish lunch, lunch finishes you. Jax left one cookie. The cookie ate Jax. Nora skipped her pizza. The pizza ordered Nora. And me? I'm Leo, the slowest eater in school. One pea takes me nine minutes. My best friend Mia always waits for me. She even gives me half her cookie. The lunch lady saw us and whispered, "Food can't eat you if you share it." I thought that was just manners. Then came Meatball Monday. One meatball, bigger than a bus. The bell rang. I'd had one bite. The meatball opened its eyes. It rolled right past me and swallowed Mia. I ran. It rolled faster. The principal blocked the door. Gulp. No more principal. Then I remembered the cookie. I wasn't slow. I was just eating alone. So I jumped on a table and yelled, "Who wants a bite?" Two hundred kids grabbed forks. Chomp. Chomp. Chomp. Out popped the principal. Out popped Jax and Nora. Out popped Mia, covered in sauce. We finished lunch. All of it. Then the lunch lady smiled and rang the bell. "Who's ready for dessert?" Behind her, the pudding blinked.
+In this town, if you don't finish lunch, lunch finishes you. Jax left one cookie. The cookie ate Jax. Nora skipped her pizza. The pizza ordered Nora. Our math teacher said he wasn't hungry. His sandwich was.
 
-## Pictures
-| sentence | objects | places | actions | engine has it? |
-|---|---|---|---|---|
-| hook | giant meatball | cafeteria | chases kids | meatball: to build |
-| Jax / Nora | cookie, pizza slice | cafeteria | grow, gulp | giant food with mouths: to build |
-| slowest eater | pea, tray | cafeteria | eats slowly | pea: to build |
-| Mia waits, shares | cookie | cafeteria | gives | yes |
-| lunch lady's rule | tray | cafeteria | whispers | yes |
-| Meatball Monday | giant meatball | cafeteria | lands, opens eyes, rolls | to build |
-| principal | door | cafeteria or school hall | gulped | yes (school hall has doors) |
-| who wants a bite | table, forks | cafeteria | jump, crowd runs in | forks: to build |
-| out popped | sauce | cafeteria | pop out | sauce: to build |
-| dessert | bell, pudding | cafeteria | blinks | to build |
+Nobody gets a warning. The bell rings, and if there's food left on your tray, it wakes up. That's why kids here don't chew. Theo finishes lunch in four seconds. Zoe eats hers on the way to school.
+
+And me? I'm Leo, the slowest eater in school. One pea takes me nine minutes. My best friend Mia always waits for me. Every single day, she stays until my very last bite. She even gives me half her cookie.
+
+The lunch lady saw us and whispered, "Food can't eat you if you share it." I thought that was just manners.
+
+Then came Meatball Monday. One meatball, bigger than a bus. It was lunch for the whole school. Everybody stared at it. Everybody thought somebody else would eat it. So nobody did. Then the bell rang. I'd had one bite. The meatball opened its eyes. It rolled right past me and swallowed Mia.
+
+"Mia!" I yelled. The meatball burped.
+
+I ran. It rolled faster. It chased us down the hallway. It swallowed the chess club. It swallowed the whole soccer team. It even swallowed the substitute, and it was his first day. And with every bite, it got bigger. The principal blocked the door. "No rolling in the hallway!" Gulp. No more principal.
+
+I hid on the playground. Theo had a plan. "I'm the fastest eater in town," he said. "Watch this." He took one giant bite. The meatball took a bigger one. Zoe tried being nice. She waved at it. Gulp. Then the mayor came to give a speech. "Dear Mr. Meatball," he said. Gulp. It was his shortest speech ever.
+
+Now the meatball was bigger than a house. And it was rolling straight toward mine. My mom was standing in the driveway. "Leo, did you finish your lunch?" she asked. I had never been so scared of a question.
+
+I put my hand in my pocket. And there it was. Mia's half of the cookie. That's when I realized something. I had never finished lunch on time. Not once. So why hadn't lunch ever eaten me? Because Mia always shared. That's why the meatball rolled right past me. It wasn't manners. It was the rule.
+
+So I ran back to school, and the meatball chased me all the way. I jumped on a table and yelled, "Who wants a bite?" Nobody moved. The meatball opened its mouth. "Please," I said. "I can't finish it alone." Then my mom picked up a fork. Then Grandma. Then the whole town. Chomp. Chomp. Chomp. The meatball stopped smiling. It tried to roll away. Now we were chasing lunch.
+
+It got smaller, and smaller, and smaller. Out popped the principal. Out popped the mayor, still giving his speech. Out popped Jax and Nora, and nobody knows how. And out popped Mia, covered in sauce. I gave her half of my cookie.
+
+But there was still one bite left. The bell was about to ring. Everybody looked at me. I took a deep breath. Nine minutes later, I finished it.
+
+The whole town cheered. Then the lunch lady smiled and rang the bell. "Who's ready for dessert?" Behind her, the pudding blinked.
+
+## Still to build
+Forks, a pea, sauce splats and the bell. Food monsters are done: meatball, cookie, pizza, sandwich, pudding (bounce/render/creatures.py).
