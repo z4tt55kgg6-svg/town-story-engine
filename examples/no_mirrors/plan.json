@@ -667,12 +667,12 @@
    "set": "driveway",
    "place": {
     "mom": [
-     -2.5,
+     -2.2,
      2,
      -45
     ],
     "copy": [
-     2.5,
+     2.2,
      2,
      45
     ]
@@ -712,7 +712,7 @@
       "copy"
      ],
      "size": "medium",
-     "az": -7.0,
+     "az": -10.0,
      "height": "chest",
      "world_az": true
     },
