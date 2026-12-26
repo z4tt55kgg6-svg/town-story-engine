@@ -11,6 +11,10 @@ make multiple parts until it loses enough engagement".
 5. 04_literally - script written
 6. 05_battery - script written
 
+**Voice credits: OUT since Dec 26** (ElevenLabs 10,000 a month, 475 left; a script needs about 1,700). ghosting and
+crush_sign already have their voices. Do NOT record 03, 04 or 05 with another voice unless the user says so. The voice
+program now stops instead of swapping voices. The user was told on Dec 26.
+
 ## Ideas, no script yet
 - Copy someone's homework and you turn into them (swap avatars)
 - The customer is always right: whatever a customer says becomes true (Leo's first job)

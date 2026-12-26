@@ -128,6 +128,8 @@ def make(clip, provider=None, voice=None, speed=None):
         if os.path.exists(os.path.join(out_dir, old)):
             os.remove(os.path.join(out_dir, old))
     order = [provider] + [p for p in ("edge", "kokoro") if p != provider]
+    if provider == "elevenlabs" and not cfg.get("allow_fallback"):   # a chosen paid voice is never swapped silently
+        order = [provider]
     for i, p in enumerate(order):
         v = (voice or cfg.get(p + "_voice")) if i == 0 else cfg.get(p + "_voice")
         v = (v or DEFAULT_VOICE[p]).split(" ")[0]
