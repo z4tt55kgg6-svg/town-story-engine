@@ -321,6 +321,8 @@ def add_turkeys(S, b, at, actors):
                      + hov * math.sin(k[0] * 2 * math.pi * 1.4), k[5], base * _lerp(sk, k[0], 1.0)) + tuple(k[7:])
                     for k in keys]
         extra = {}
+        if kind == "floor":                          # flat in the ground: never hides, never blocks
+            extra = dict(half=(0.2, 0.2, 0.05))
         if kind in SOLID:
             hw, ht = SOLID[kind]
             extra = dict(half=(hw, hw, ht / 2), pivot=ht / 2, solid=True)
@@ -819,6 +821,36 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="boing", gain=0.7)
             S.effect(t + 0.04, "sfx", name="thud", gain=0.6)
             reactions.append((t0_, a))
+        elif verb == "swallowed":                    # the floor's mouth (creature "floor") gulps them straight down
+            d_ = d.get("dur", 0.42)
+            A.pose(a, max(0.0, t - 0.12), {"rarm.swing": 172, "larm.swing": 172, "rarm.raise": 8, "larm.raise": 8},
+                   face=d.get("face", "scream"))
+            a.move(t, d_, {"root.z": -7.5}, ease="in")
+            a.show(t + d_, False)
+            if not hasattr(S, "gulps"):
+                S.gulps = []
+            S.gulps.append((a.name, t - 0.1, t + d_ + 0.1))
+            S.effect(t, "sfx", name="whoosh", gain=0.5)
+            S.effect(t + d_ * 0.8, "sfx", name="boing", gain=0.7)
+            S.effect(t + d_, "sfx", name="thud", gain=0.8)
+            S.effect(t + d_, "dust", pos=(a.value("root.x", t), a.value("root.y", t), 0.0), n=8, spread=2.6)
+            reactions.append((t, a))
+        elif verb == "spat":                         # {"to": [x, y], "apex": 5}: shot up out of the floor's mouth
+            a.visible = [(0.0, False), (t, True)]
+            d_ = d.get("dur", 0.55)
+            x_, y_ = a.value("root.x", t), a.value("root.y", t)
+            a.move(max(0.0, t - 0.05), 0.02, {"root.z": -5.5}, ease="linear")
+            a.move(t, d_ * 0.5, {"root.z": d.get("apex", 4.5)}, ease="out")
+            a.move(t + d_ * 0.5, d_ * 0.5, {"root.z": 0.0}, ease="in")
+            a.move(t + d_ * 0.2, d_ * 0.8, {"root.x": d["to"][0], "root.y": d["to"][1]}, ease="out")
+            if not hasattr(S, "gulps"):
+                S.gulps = []
+            S.gulps.append((a.name, 0.0, t + d_ + 0.05))
+            S.effect(t, "sfx", name="boing", gain=0.8)
+            S.effect(t, "dust", pos=(x_, y_, 0.0), n=8, spread=2.2)
+            S.effect(t + d_, "dust", pos=(d["to"][0], d["to"][1], 0.0), n=8, spread=1.8)
+            S.effect(t + d_, "sfx", name="thud", gain=0.5)
+            reactions.append((t, a))
         elif verb == "burst":                        # {"from": [x, y, z], "to": [x, y]}: pops out of a creature
             a.visible = [(0.0, False), (t, True)]
             fx_, fy_, fz_ = d["from"]
@@ -874,6 +906,9 @@ def build_beat(plan, i):
         if tr < nxt - 0.3 and tr < dur - 0.4:
             A.pose(actors[d["who"]], tr, "neutral")
     add_turkeys(S, b, at, actors)
+    if any(str(tk.get("style", "")).startswith("floor") for tk in b.get("turkeys", [])):
+        for a in actors.values():                    # they stand in the floor's mouth: no second hole
+            a.no_hole = True
     add_followers(S, b, at, actors, cast, i)
     for (na, nb, c0, c1) in b.get("contacts", []):  # intended touching: [["kai", "red", "w8", "w12"]] (holding hands)
         _contact(S, actors[na], actors[nb], at(c0), at(c1) if c1 != "end" else dur)

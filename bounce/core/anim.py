@@ -682,8 +682,9 @@ class Scene:
         return dict(name=self.name, fps=fps, set=self.set, frames=frames, **extra, joint_order=JOINT_ORDER,
                     actors={a.name: a.avatar for a in self.actors},
                     captions=self.captions, effects=self.effects, props=self.props, events=self.events(),
-                    sinkers=[a.name for a in self.actors if getattr(a, "sink_start", 0.0) > 0
-                             or any(k[1] > 0 for k in getattr(a, "sink_keys", []))],
+                    sinkers=[a.name for a in self.actors if not getattr(a, "no_hole", False)
+                             and (getattr(a, "sink_start", 0.0) > 0
+                                  or any(k[1] > 0 for k in getattr(a, "sink_keys", [])))],
                     sauce=[a.name for a in self.actors if getattr(a, "sauce", False)],
                     held={a.name: a.held for a in self.actors if getattr(a, "held", None)})
 

@@ -644,6 +644,70 @@ def lunch_table(k):                                          # cafeteria table; 
     k.box((9.4, 1.1, 0.2), (0, -2.2, 1.45), "#0ea5e9", bevel=0.07)
 
 
+# picked last (2026-12-26)
+def mop(k):                                                  # stands on its strings; held near the top
+    k.cyl(0.1, 4.2, (0, 0, 2.7), "#c98a4b", bevel=0.02)
+    k.box((1.0, 0.4, 0.22), (0, 0, 0.72), "#3b82f6", bevel=0.05)
+    for i in range(12):
+        x, y = -0.5 + (i % 6) * 0.2, (-0.16, 0.16)[i // 6]
+        k.cyl(0.12, 0.72, (x * 1.15, y * 1.8, 0.34), "#f1f5f9", rot=(-y * 90, x * 40, 0), rough=0.9, bevel=0.03)
+
+
+def mop_bucket(k):
+    k.cyl(0.85, 1.3, (0, 0, 0.8), "#facc15", r2=1.05, rough=0.4, bevel=0.06)
+    k.cyl(0.92, 0.05, (0, 0, 1.38), "#7dd3fc", rough=0.1, bevel=0.0)
+    for x, y in ((-0.5, -0.5), (0.5, -0.5), (-0.5, 0.5), (0.5, 0.5)):
+        k.sphere(0.17, (x, y, 0.17), "#1f2937")
+
+
+def glue(k):                                                 # white school glue bottle, orange cap
+    k.cyl(0.42, 1.0, (0, 0, 0.5), "#f8fafc", rough=0.35, bevel=0.1)
+    k.cyl(0.43, 0.42, (0, 0, 0.48), "#2563eb", rough=0.5, bevel=0.0)
+    k.cyl(0.3, 0.2, (0, 0, 1.08), "#f8fafc", r2=0.2, bevel=0.03)
+    k.cyl(0.2, 0.5, (0, 0, 1.4), "#f97316", r2=0.06, bevel=0.03)
+
+
+def poster_board(k):                                         # a science-fair board: the group project
+    for x, ro in ((-1.75, 28), (0, 0), (1.75, -28)):
+        w = 2.4 if x == 0 else 1.2
+        k.box((w, 0.1, 2.8), (x, 0.28 if x else 0, 1.4), "#f8fafc", rot=(0, 0, -ro), bevel=0.02)
+    k.cyl(0.55, 0.08, (0, 0.08, 1.75), "#f59e0b", rot=(90, 0, 0), bevel=0.0)
+    for i, c in enumerate(("#ef4444", "#3b82f6", "#22c55e")):
+        k.cyl(0.18, 0.08, (-0.75 + i * 0.75, 0.08, 0.85), c, rot=(90, 0, 0), bevel=0.0)
+    k.box((1.9, 0.08, 0.26), (0, 0.06, 2.5), "#7c3aed", bevel=0.01)
+
+
+def trash_can(k):
+    k.cyl(0.95, 2.7, (0, 0, 1.35), "#64748b", r2=1.15, sides=28, rough=0.45, bevel=0.06)
+    for z in (0.5, 1.35, 2.2):
+        k.torus(1.0 + z * 0.07, 0.07, (0, 0, z), "#475569")
+    k.cyl(1.3, 0.24, (0, 0, 2.8), "#94a3b8", rough=0.35, bevel=0.06)
+    k.cyl(0.35, 0.2, (0, 0, 2.98), "#94a3b8", bevel=0.05)
+
+
+def dodgeball(k):
+    k.sphere(0.75, (0, 0, 0.75), "#e11d2e", rough=0.45)
+    k.torus(0.75, 0.025, (0, 0, 0.75), "#9f1220")
+
+
+def trophy(k):
+    k.box((1.5, 1.1, 0.6), (0, 0, 0.3), "#78350f", bevel=0.06)
+    k.box((1.0, 0.06, 0.3), (0, 0.56, 0.3), "#facc15", bevel=0.01)
+    k.cyl(0.16, 0.8, (0, 0, 0.95), "#eab308", rough=0.2)
+    k.cyl(0.35, 1.1, (0, 0, 1.75), "#facc15", r2=0.8, rough=0.15, bevel=0.05)
+    for sx in (-1, 1):
+        k.torus(0.36, 0.08, (sx * 0.8, 0, 1.85), "#eab308", rot=(90, 0, 0), rough=0.2)
+
+
+def tree(k):                                                 # a chunky tree that can win a race
+    k.cyl(0.6, 3.2, (0, 0, 1.6), "#8a5a34", r2=0.45, sides=12, rough=0.9)
+    for x, y, z, r, c in ((0, 0, 4.6, 1.75, "#3fa34d"), (-1.1, 0.1, 4.0, 1.15, "#358f43"), (1.1, 0.0, 4.1, 1.2, "#4bb85a"),
+                          (0, 0, 5.8, 1.2, "#56c667")):
+        k.sphere(r, (x, y, z), c, rough=0.85)
+    k.box((1.5, 0.1, 0.9), (0, 0.6, 2.0), "#ffffff", bevel=0.03)                            # race number
+    k.box((0.16, 0.12, 0.6), (0, 0.64, 2.0), "#dc2626", bevel=0.01)
+
+
 def chess_set(k):                                            # small table with a chess board and pieces
     k.box((2.6, 2.2, 0.2), (0, 0, 2.5), "#a16207", bevel=0.05)
     k.cyl(0.25, 2.4, (0, 0, 1.2), "#78350f")
@@ -664,7 +728,8 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon "
-    "fork pea bell school_bell lunch_table chess_set").split()}
+    "fork pea bell school_bell lunch_table chess_set "
+    "mop mop_bucket glue poster_board trash_can dodgeball trophy tree").split()}
 
 
 def build(name, parent=None):

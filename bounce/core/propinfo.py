@@ -78,6 +78,15 @@ PROPS = {
     "school_bell":  dict(size=(2.2, 0.6, 2.2)),
     "lunch_table":  dict(size=(9.4, 2.4, 3.05)),         # bench on the -y side: seats table1-3 (SEATS cafeteria)
     "chess_set":    dict(size=(2.6, 2.2, 3.2)),
+    # picked last (2026-12-26)
+    "mop":          dict(size=(1.3, 0.9, 4.8), hand=True, grip=(0.0, -3.1, -1.75)),
+    "mop_bucket":   dict(size=(2.1, 2.1, 1.5)),
+    "glue":         dict(size=(0.86, 0.86, 1.65), hand=True),
+    "poster_board": dict(size=(4.6, 1.0, 2.8)),
+    "trash_can":    dict(size=(2.6, 2.6, 3.1)),
+    "dodgeball":    dict(size=(1.5, 1.5, 1.5)),
+    "trophy":       dict(size=(2.3, 1.1, 2.3), hand=True),
+    "tree":         dict(size=(4.6, 3.6, 7.0)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

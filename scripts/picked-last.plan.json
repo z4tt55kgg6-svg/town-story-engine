@@ -1,0 +1,3713 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "nora": "nora",
+  "teacher": "teacher",
+  "sub": "lunchlady",
+  "janitor": "gary",
+  "brock": "remy",
+  "zoe": "zoe",
+  "theo": "theo",
+  "ben": "ben",
+  "kai": "kai",
+  "rosa": "rosa",
+  "milo": "milo",
+  "coach": "pizza_guy"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, if you get picked last, the floor swallows you.",
+   "set": "playground",
+   "place": {
+    "rosa": [
+     0,
+     3,
+     0
+    ],
+    "milo": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "rosa",
+     "do": "swallowed",
+     "at": 0.3,
+     "dur": 0.5
+    },
+    {
+     "who": "milo",
+     "do": "show",
+     "at": "w3+0.1"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w8",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "swallowed",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 6.5,
+     "kick": 0.75,
+     "width": 0.86,
+     "world_az": true
+    },
+    {
+     "at": "w3+0.1",
+     "on": "milo",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "kick": "w10+0.4",
+     "width": 0.86,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      0,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w2",
+       ""
+      ]
+     ],
+     "hide": "w3+0.1",
+     "scale_keys": [
+      [
+       0,
+       0.5
+      ],
+      [
+       0.2,
+       1.05
+      ]
+     ]
+    },
+    {
+     "id": "f2",
+     "style": "floor",
+     "at": [
+      0,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w11",
+       ""
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       0.01
+      ],
+      [
+       "w7",
+       0.01
+      ],
+      [
+       "w8",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      5.6,
+      4,
+      6
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Jax got picked last for dodgeball. Gone.",
+   "set": "playground",
+   "place": {
+    "jax": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w5-0.1"
+    },
+    {
+     "who": "jax",
+     "do": "swallowed",
+     "at": "w6-0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:jb",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "width": 0.84,
+     "world_az": true
+    },
+    {
+     "at": "w6-0.25",
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 6.5,
+     "kick": "w6+0.3",
+     "width": 0.86,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      0,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w6+0.4",
+       ""
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       0.01
+      ],
+      [
+       "w4",
+       0.01
+      ],
+      [
+       "w5",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "dodgeball",
+     "name": "dodgeball",
+     "pos": [
+      2.6,
+      4,
+      0
+     ],
+     "path": [
+      [
+       0,
+       5,
+       4,
+       0,
+       3
+      ],
+      [
+       "w2",
+       3.6,
+       4,
+       0,
+       0
+      ],
+      [
+       "w3",
+       3.1,
+       4,
+       0,
+       1.4
+      ],
+      [
+       "w4",
+       2.8,
+       4,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      5.6,
+      4,
+      6
+     ]
+    },
+    {
+     "name": "jb",
+     "pos": [
+      1.0,
+      3,
+      0
+     ],
+     "size": [
+      6.4,
+      4,
+      5.6
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Nora got picked last for a group project. The floor ate her and the glue.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hold",
+     "at": 0,
+     "item": "glue",
+     "until": "w10"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "nora",
+     "do": "swallowed",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:g",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "width": 0.92,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "nora",
+     "size": "close",
+     "az": -14,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 6.5,
+     "kick": "w10+0.35",
+     "width": 0.86,
+     "world_az": true
+    },
+    {
+     "at": "w12",
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 5.5,
+     "kick": "w14",
+     "width": 0.8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      0,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w14+0.05",
+       ""
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       0.01
+      ],
+      [
+       "w7",
+       0.01
+      ],
+      [
+       "w8+0.1",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "poster_board",
+     "name": "project",
+     "pos": [
+      -4.4,
+      2.6,
+      0
+     ]
+    },
+    {
+     "prop": "glue",
+     "name": "glue",
+     "pos": [
+      0.8,
+      3.4,
+      5
+     ],
+     "scale": 1.6,
+     "show": "w10+0.1",
+     "path": [
+      [
+       "w10",
+       0.8,
+       3.4,
+       0,
+       4
+      ],
+      [
+       "w12",
+       0.5,
+       3.3,
+       200,
+       6.6
+      ],
+      [
+       "w14",
+       0,
+       3,
+       420,
+       -2.4
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "g",
+     "pos": [
+      -1.8,
+      3,
+      0
+     ],
+     "size": [
+      10,
+      4,
+      5.6
+     ]
+    },
+    {
+     "name": "a",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      5.6,
+      4,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Our teacher got picked last for teacher of the year. We have a substitute now.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     3,
+     0
+    ],
+    "sub": [
+     11,
+     3.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "ta-da",
+     "face": "happy"
+    },
+    {
+     "who": "teacher",
+     "do": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "teacher",
+     "do": "swallowed",
+     "at": "w9"
+    },
+    {
+     "who": "sub",
+     "do": "walk",
+     "at": "w8",
+     "to": [
+      4.6,
+      3.6
+     ]
+    },
+    {
+     "who": "sub",
+     "do": "turn",
+     "at": "w10+0.1",
+     "yaw": 0
+    },
+    {
+     "who": "sub",
+     "do": "wave",
+     "at": "w13",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "prop:trophy"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "teacher",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 6.5,
+     "kick": "w9+0.35",
+     "width": 0.86,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": [
+      "prop:a",
+      "sub"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "width": 0.86,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      0,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w10",
+       ""
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       0.01
+      ],
+      [
+       "w6",
+       0.01
+      ],
+      [
+       "w7+0.1",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "trophy",
+     "name": "trophy",
+     "pos": [
+      -3.6,
+      3.2,
+      0
+     ],
+     "scale": 1.5
+    }
+   ],
+   "signs": [
+    {
+     "text": "TEACHER OF THE YEAR",
+     "pos": [
+      -1.2,
+      2,
+      7.0
+     ],
+     "size": 0.5,
+     "hide": "w6"
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      5.6,
+      4,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And me? I'm Leo, and I'm always second to last.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -1.8,
+     3,
+     0
+    ],
+    "mia": [
+     2.4,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "shrug",
+     "face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "look": "day"
+  },
+  {
+   "text": "That's because my best friend Mia is even slower than me.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -11,
+     0.6,
+     -90
+    ],
+    "mia": [
+     -8.5,
+     4.9,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": "w1",
+     "to": [
+      4.6,
+      0.9
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w7",
+     "yaw": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": "arms_crossed",
+     "face": "smug"
+    },
+    {
+     "who": "mia",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -0.6,
+      4.9
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "turn",
+     "at": "w7",
+     "yaw": -20
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": 12,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:f",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "width": 0.92,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0.6,
+      3,
+      0
+     ],
+     "size": [
+      10.5,
+      4,
+      5.6
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "She once lost a race to a tree.",
+   "set": "park",
+   "place": {
+    "mia": [
+     2.6,
+     -6.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2.6,
+      1.0
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:trk",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "kick": "w6",
+     "width": 0.9,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tree",
+     "name": "tree",
+     "pos": [
+      -2.2,
+      -4,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -2.2,
+       -4.5,
+       0,
+       0
+      ],
+      [
+       "w1",
+       -2.2,
+       -2,
+       0,
+       1.5
+      ],
+      [
+       "w2",
+       -2.2,
+       0,
+       0,
+       0
+      ],
+      [
+       "w3",
+       -2.2,
+       2,
+       0,
+       1.5
+      ],
+      [
+       "w4",
+       -2.2,
+       4,
+       0,
+       0
+      ],
+      [
+       "w5",
+       -2.2,
+       5.5,
+       0,
+       1.5
+      ],
+      [
+       "w6",
+       -2.2,
+       7,
+       0,
+       0
+      ],
+      [
+       "w7",
+       -2.2,
+       7,
+       0,
+       1.2
+      ],
+      [
+       "w7+0.2",
+       -2.2,
+       7,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "finish_ribbon",
+     "name": "finish",
+     "pos": [
+      0,
+      5.6,
+      0
+     ],
+     "scale": 1.15,
+     "hide": "w5+0.1"
+    }
+   ],
+   "frames": [
+    {
+     "name": "trk",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      10,
+      4,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The janitor told us a secret once.",
+   "set": "school_hall",
+   "place": {
+    "janitor": [
+     0,
+     3.6,
+     0
+    ],
+    "leo": [
+     -3.8,
+     3.8,
+     -25
+    ],
+    "mia": [
+     3.8,
+     3.8,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "janitor",
+     "do": "hold",
+     "at": 0,
+     "item": "mop"
+    },
+    {
+     "who": "janitor",
+     "do": "look",
+     "at": "w2",
+     "turn": 25
+    },
+    {
+     "who": "janitor",
+     "do": "face",
+     "at": "w2",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "janitor",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "mop_bucket",
+     "name": "bucket",
+     "pos": [
+      2.0,
+      1.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"The floor only wants whoever's left over.\"",
+   "set": "school_hall",
+   "place": {
+    "janitor": [
+     0,
+     3.6,
+     0
+    ],
+    "leo": [
+     -3.8,
+     3.8,
+     -25
+    ],
+    "mia": [
+     3.8,
+     3.8,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "janitor",
+     "do": "hold",
+     "at": 0,
+     "item": "mop"
+    },
+    {
+     "who": "janitor",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "janitor",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "janitor",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "punch": "w5",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "mop_bucket",
+     "name": "bucket",
+     "pos": [
+      2.0,
+      1.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then he went back to mopping.",
+   "set": "school_hall",
+   "place": {
+    "janitor": [
+     -2.8,
+     3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "janitor",
+     "do": "hold",
+     "at": 0,
+     "item": "mop"
+    },
+    {
+     "who": "janitor",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "janitor",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "janitor",
+      "prop:a"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      2.4,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "asleep"
+      ],
+      [
+       "w4",
+       ""
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      2.4,
+      3,
+      0
+     ],
+     "size": [
+      5.4,
+      4,
+      3
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mop_bucket",
+     "name": "bucket",
+     "pos": [
+      -6,
+      1.4,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "On Friday, Brock was captain. Brock is always captain.",
+   "set": "playground",
+   "place": {
+    "brock": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "brock",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "smug",
+     "hold": 4
+    },
+    {
+     "who": "brock",
+     "do": "pose",
+     "at": "w6",
+     "pose": "flex_r",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "brock",
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "brock",
+     "size": "close",
+     "az": -12,
+     "height": "chest",
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "signs": [
+    {
+     "text": "CAPTAIN",
+     "over": "brock",
+     "show": "w3+0.2",
+     "z": 7.0,
+     "size": 0.6,
+     "hide": "w5"
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "He picked the fast kids.",
+   "set": "playground",
+   "place": {
+    "brock": [
+     -4.2,
+     3.4,
+     -20
+    ],
+    "zoe": [
+     12,
+     -6,
+     60
+    ],
+    "theo": [
+     18,
+     -5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "brock",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      8,
+      6
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0.6,
+      2.4
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      3.8,
+      4.4
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:all",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "width": 0.9,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      11.5,
+      4,
+      5.6
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "He picked the tall kids.",
+   "set": "playground",
+   "place": {
+    "brock": [
+     -3.6,
+     3.4,
+     -20
+    ],
+    "ben": [
+     2.6,
+     3,
+     0
+    ],
+    "kai": [
+     2.6,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "brock",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      4,
+      7
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:all",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "width": 0.86,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "flying": {
+    "kai": 5.0
+   },
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      9.4,
+      4,
+      11
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "He picked a trash can.",
+   "set": "playground",
+   "place": {
+    "brock": [
+     -3.4,
+     3.4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "brock",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      3,
+      7
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "brock",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:all",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "width": 0.86,
+     "punch": "w3",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "props": [
+    {
+     "prop": "trash_can",
+     "name": "trash",
+     "pos": [
+      4,
+      3.2,
+      0
+     ],
+     "path": [
+      [
+       0,
+       4.4,
+       3.2,
+       0,
+       0
+      ],
+      [
+       "w1",
+       4.4,
+       3.2,
+       0,
+       0
+      ],
+      [
+       "w2",
+       3.4,
+       3.2,
+       -8,
+       1.3
+      ],
+      [
+       "w3",
+       2.4,
+       3.2,
+       0,
+       0
+      ],
+      [
+       "w4",
+       1.4,
+       3.2,
+       8,
+       1.3
+      ],
+      [
+       "w4+0.25",
+       0.8,
+       3.2,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      0.2,
+      3,
+      0
+     ],
+     "size": [
+      10,
+      4,
+      5.6
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Then it was just me and Mia.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -1.9,
+     3,
+     0
+    ],
+    "mia": [
+     1.9,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w3",
+     "turn": -28
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w4",
+     "turn": 28
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day"
+  },
+  {
+   "text": "\"Leo,\" said Brock. Mia waved at me, and the floor swallowed her.",
+   "set": "playground",
+   "place": {
+    "brock": [
+     -16,
+     3,
+     0
+    ],
+    "leo": [
+     -3.6,
+     3.4,
+     -15
+    ],
+    "mia": [
+     3,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "brock",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -15,
+      9
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w3",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "swallowed",
+     "at": "w10"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w10+0.1",
+     "pose": "hands_on_head",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "brock",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "medium",
+     "az": 10,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "leo",
+      "prop:a"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "kick": "w10+0.35",
+     "width": 0.86,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      3,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w11+0.1",
+       ""
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       0.01
+      ],
+      [
+       "w7",
+       0.01
+      ],
+      [
+       "w8+0.1",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      3,
+      3,
+      0
+     ],
+     "size": [
+      5.4,
+      4,
+      6
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "\"Give her back!\" I yelled. The floor burped.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -3.8,
+     3.8,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      1,
+      7
+     ],
+     "face": "furious"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w7",
+     "name": "boing",
+     "gain": 0.9
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w7+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 20,
+     "height": "chest",
+     "punch": 0.1
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "prop:a"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "width": 0.86,
+     "world_az": true
+    },
+    {
+     "at": "w5+0.1",
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 5.5,
+     "kick": "w7",
+     "width": 0.8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      2,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w7",
+       "open"
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       1
+      ],
+      [
+       "w6",
+       0.92
+      ],
+      [
+       "w7",
+       1.12
+      ],
+      [
+       "w7+0.3",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      2,
+      3,
+      0
+     ],
+     "size": [
+      5.4,
+      4,
+      4.6
+     ]
+    }
+   ],
+   "not_shown": {
+    "give": "he demands her back; nothing is handed over"
+   },
+   "look": "day"
+  },
+  {
+   "text": "\"Next game!\" said Brock. This time, he picked everybody but me.",
+   "set": "playground",
+   "place": {
+    "brock": [
+     -1.6,
+     4.2,
+     -10
+    ],
+    "zoe": [
+     -6.0,
+     3.4,
+     -10
+    ],
+    "ben": [
+     2.4,
+     3.4,
+     -10
+    ],
+    "kai": [
+     2.4,
+     3.4,
+     -10
+    ],
+    "leo": [
+     12,
+     3.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "brock",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "evil"
+    },
+    {
+     "who": "brock",
+     "do": "pose",
+     "at": "w6",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "hold": 4
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w9",
+     "pose": "shrug",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "brock",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "prop:all",
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "width": 0.92,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "trash_can",
+     "name": "trash",
+     "pos": [
+      -8.6,
+      3.6,
+      0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      -2.9,
+      3.4,
+      0
+     ],
+     "size": [
+      13.6,
+      4,
+      10.5
+     ]
+    }
+   ],
+   "flying": {
+    "kai": 5.0
+   },
+   "look": "day"
+  },
+  {
+   "text": "The floor started shaking. It swallowed my shoes. Then my knees.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "sink",
+     "at": "w5",
+     "to": 0.75,
+     "dur": 0.3
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "sink",
+     "at": "w10-0.1",
+     "to": 1.75,
+     "dur": 0.3
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w10",
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w1",
+     "name": "thud",
+     "gain": 0.8
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w3",
+     "name": "thud",
+     "gain": 0.9
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 10,
+     "height": "chest",
+     "kick": "w1"
+    },
+    {
+     "at": "w4",
+     "on": "prop:low",
+     "size": "group",
+     "az": 0,
+     "height": 5,
+     "kick": "w7",
+     "width": 0.86,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "kick": "w10",
+     "width": 0.86,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      0,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       0.01
+      ],
+      [
+       "w2",
+       0.01
+      ],
+      [
+       "w4",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "low",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      5.0,
+      4,
+      3.4
+     ]
+    },
+    {
+     "name": "a",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      5.4,
+      4,
+      5.4
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Brock laughed. \"Bye, Leo.\"",
+   "set": "playground",
+   "place": {
+    "brock": [
+     0,
+     3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "brock",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "brock",
+     "do": "wave",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "brock",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "look": "day"
+  },
+  {
+   "text": "That's when I remembered the janitor.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     0,
+     3,
+     0,
+     1.75
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 5.5,
+     "width": 0.8,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      0,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      5.2,
+      4,
+      4
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Whoever's left over.",
+   "set": "school_hall",
+   "place": {
+    "janitor": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "janitor",
+     "do": "hold",
+     "at": 0,
+     "item": "mop"
+    },
+    {
+     "who": "janitor",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "janitor",
+     "size": "close",
+     "az": 10,
+     "height": "chest",
+     "punch": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Hey, Brock,\" I said. \"Who picked you?\"",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -3.2,
+     3,
+     -20,
+     1.75
+    ],
+    "brock": [
+     3.8,
+     3.4,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": 0.05,
+     "xy": [
+      2,
+      8
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "brock",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "brock",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:a",
+      "brock"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "width": 0.88,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "az": 20,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      -3.2,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      -3.2,
+      3,
+      0
+     ],
+     "size": [
+      5.0,
+      4,
+      4
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Brock stopped laughing. He looked at his team. His team looked at the sky.",
+   "set": "playground",
+   "place": {
+    "brock": [
+     0,
+     4.6,
+     0
+    ],
+    "zoe": [
+     -3.7,
+     3,
+     0
+    ],
+    "theo": [
+     0,
+     3,
+     0
+    ],
+    "ben": [
+     3.7,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "brock",
+     "do": "hide",
+     "at": "w8"
+    },
+    {
+     "who": "zoe",
+     "do": "show",
+     "at": "w8"
+    },
+    {
+     "who": "theo",
+     "do": "show",
+     "at": "w8"
+    },
+    {
+     "who": "ben",
+     "do": "show",
+     "at": "w8"
+    },
+    {
+     "who": "brock",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "brock",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "brock",
+     "do": "turn",
+     "at": "w4",
+     "yaw": -50
+    },
+    {
+     "who": "brock",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": "w9+0.1",
+     "nod": -28
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "at": "w10",
+     "nod": -28
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "at": "w10+0.1",
+     "nod": -28
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "brock",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "brock",
+     "size": "medium",
+     "az": -20,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": [
+      "zoe",
+      "theo",
+      "ben"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "look": "day"
+  },
+  {
+   "text": "In six years, nobody had ever picked Brock.",
+   "set": "playground",
+   "place": {
+    "brock": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "brock",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "brock",
+     "do": "look",
+     "at": "w3",
+     "nod": 16
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "brock",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": "brock",
+     "size": "close",
+     "az": 14,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "6 YEARS",
+     "over": "brock",
+     "show": "w1",
+     "z": 7.0,
+     "size": 0.6,
+     "hide": "w3"
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "The floor let go of my knees. Gulp. No more Brock.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -3.6,
+     3,
+     0,
+     1.75
+    ],
+    "brock": [
+     3.6,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sink",
+     "at": "w2",
+     "to": 0,
+     "dur": 0.35
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w3+0.1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "brock",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "brock",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "brock",
+     "do": "swallowed",
+     "at": "w7-0.1"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w9",
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:a",
+      "prop:b"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6.5,
+     "kick": "w7+0.25",
+     "width": 0.93,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "leo",
+      "prop:b"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "width": 0.88,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      -3.6,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       1
+      ],
+      [
+       "w2+0.3",
+       1
+      ],
+      [
+       "w4",
+       0.01
+      ]
+     ]
+    },
+    {
+     "id": "f2",
+     "style": "floor",
+     "at": [
+      3.6,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w8",
+       ""
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       0.01
+      ],
+      [
+       "w4",
+       0.01
+      ],
+      [
+       "w5+0.1",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      -3.6,
+      3,
+      0
+     ],
+     "size": [
+      4.6,
+      4,
+      5.6
+     ]
+    },
+    {
+     "name": "b",
+     "pos": [
+      3.6,
+      3,
+      0
+     ],
+     "size": [
+      5.2,
+      4,
+      5.6
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "But the floor had never eaten a captain before. It got a tummy ache.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -4.4,
+     3.8,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": -20
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:a"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "width": 0.86,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 5.5,
+     "width": 0.82,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": [
+      "leo",
+      "prop:a"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "kick": "w12",
+     "width": 0.86,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      1.6,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w9",
+       "sick"
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       1
+      ],
+      [
+       "w9",
+       1
+      ],
+      [
+       "w10",
+       1.1
+      ],
+      [
+       "w11",
+       0.94
+      ],
+      [
+       "w12",
+       1.12
+      ],
+      [
+       "w13",
+       0.94
+      ],
+      [
+       "w13+0.3",
+       1.1
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      1.6,
+      2.4,
+      0
+     ],
+     "size": [
+      5.6,
+      4,
+      4
+     ]
+    }
+   ],
+   "not_shown": {
+    "captain": "he is inside the floor"
+   },
+   "look": "day"
+  },
+  {
+   "text": "Out popped Mia. Out popped Jax. Out popped Nora, still holding the glue.",
+   "set": "playground",
+   "place": {
+    "mia": [
+     0,
+     1,
+     0
+    ],
+    "jax": [
+     0,
+     1,
+     0
+    ],
+    "nora": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "spat",
+     "at": "w1-0.1",
+     "to": [
+      -3.9,
+      3.4
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "spat",
+     "at": "w4-0.1",
+     "to": [
+      0,
+      5.0
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "spat",
+     "at": "w7-0.1",
+     "to": [
+      3.9,
+      3.4
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w1",
+     "face": "dizzy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w4",
+     "face": "dizzy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w7",
+     "face": "dizzy"
+    },
+    {
+     "who": "nora",
+     "do": "hold",
+     "at": "w8",
+     "item": "glue",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:all",
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "kick": "w1",
+     "width": 0.9,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "nora",
+     "size": "medium",
+     "az": -10,
+     "height": "chest",
+     "pose_at": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      0,
+      1,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "sick"
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       1
+      ],
+      [
+       "w1",
+       1.12
+      ],
+      [
+       "w2",
+       0.95
+      ],
+      [
+       "w4",
+       1.12
+      ],
+      [
+       "w5",
+       0.95
+      ],
+      [
+       "w7",
+       1.12
+      ],
+      [
+       "w8",
+       0.95
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      13.4,
+      4,
+      7.5
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Then I heard Brock crying down there. I sighed.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -4,
+     4,
+     -20
+    ],
+    "brock": [
+     2,
+     3,
+     0,
+     2.5
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": -20
+    },
+    {
+     "who": "brock",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hips",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:a"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "width": 0.88,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "prop:head",
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "width": 0.8,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "az": 20,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      2,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open sick"
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      2,
+      3,
+      0
+     ],
+     "size": [
+      5.2,
+      4,
+      4
+     ]
+    },
+    {
+     "name": "head",
+     "pos": [
+      2,
+      3,
+      0
+     ],
+     "size": [
+      4.4,
+      4,
+      3
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "\"Fine. I pick Brock.\" And up he came.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -4,
+     3.8,
+     -25
+    ],
+    "brock": [
+     2,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      2,
+      7
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "brock",
+     "do": "spat",
+     "at": "w5",
+     "to": [
+      3.2,
+      4.6
+     ]
+    },
+    {
+     "who": "brock",
+     "do": "face",
+     "at": "w5",
+     "face": "teary"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 20,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "prop:a"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": 6,
+     "kick": "w5",
+     "width": 0.9,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      2,
+      1.6,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open sick"
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      2.4,
+      3,
+      0
+     ],
+     "size": [
+      5.6,
+      4,
+      7
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "On Monday, the coach asked who wanted to be captain. Nobody moved.",
+   "set": "playground",
+   "place": {
+    "coach": [
+     0,
+     3,
+     0
+    ],
+    "leo": [
+     -1.8,
+     3,
+     0
+    ],
+    "mia": [
+     1.8,
+     3,
+     0
+    ],
+    "brock": [
+     -5.4,
+     3,
+     0
+    ],
+    "jax": [
+     5.4,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "coach",
+     "do": "hide",
+     "at": "w10"
+    },
+    {
+     "who": "leo",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "mia",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "brock",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "jax",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "coach",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "talk"
+    },
+    {
+     "who": "coach",
+     "do": "wave",
+     "at": "w5",
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "brock",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "coach",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "coach",
+     "size": "close",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w10",
+     "on": [
+      "leo",
+      "mia",
+      "brock",
+      "jax"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "width": 0.92,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "look": "day"
+  },
+  {
+   "text": "So the floor picked.",
+   "set": "playground",
+   "place": {
+    "coach": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "coach",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "coach",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "coach",
+     "do": "swallowed",
+     "at": "w2+0.1",
+     "dur": 0.32
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:a",
+     "size": "group",
+     "az": 0,
+     "height": 6.5,
+     "kick": "w2+0.4",
+     "width": 0.86,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "fl",
+     "style": "floor",
+     "at": [
+      0,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w2+0.5",
+       ""
+      ]
+     ],
+     "scale_keys": [
+      [
+       0,
+       0.01
+      ],
+      [
+       0.04,
+       0.01
+      ],
+      [
+       "w1+0.1",
+       1.08
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "a",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "size": [
+      5.6,
+      4,
+      6
+     ]
+    }
+   ],
+   "look": "day"
+  }
+ ]
+}

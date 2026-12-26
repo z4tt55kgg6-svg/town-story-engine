@@ -11,6 +11,9 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
 
   meatball / cookie / pizza / sandwich / pudding   hungry lunch with a face (finish_lunch). Options after ":":
               "open" (mouth wide open), "asleep" (eyes shut), "worried". meatball is about 2.3 studs tall at scale 1
+  floor       the hungry floor (picked_last): a toothy mouth lying flat in the ground, two big eyes behind it.
+              The person stands in the middle of the mouth; pair with the "swallowed" / "spat" verbs.
+              "floor" grins shut, "floor:open" gapes, "floor:sick" has a tummy ache, "floor:asleep"
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
 Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "style": "queen", "scale": 4, ...}].
@@ -20,7 +23,7 @@ import math
 import proplib
 
 STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper",
-          "meatball", "cookie", "pizza", "sandwich", "pudding")
+          "meatball", "cookie", "pizza", "sandwich", "pudding", "floor")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -301,6 +304,46 @@ def pudding(k, opt=""):
     _face(k, 0.98, 0.98, w=0.34, r=0.22, opt=opt)
 
 
+def floor_mouth(k, opt=""):
+    """Lies flat at z = 0, about 5 studs wide; the eyes stand up behind the mouth (-y)."""
+    is_open, sick = "open" in opt, "sick" in opt
+    lip, lip2 = ("#8fbf4d", "#6f9a37") if sick else ("#b0683f", "#8a4b2b")
+    ry = 0.86 if is_open else 0.34                             # how far the mouth gapes toward the camera
+    t = k.cyl(2.05, 0.05, (0, 0, 0.07), "#5a0d1c", sides=36, rough=0.7, bevel=0.0)
+    t.scale = (1, ry, 1)
+    t = k.cyl(1.35, 0.03, (0, 0, 0.1), "#24040b", sides=32, rough=0.9, bevel=0.0)
+    t.scale = (1, ry, 1)
+    if is_open:
+        k.sphere(0.8, (0, 1.05, 0.1), "#f0567a", scale=(1.15, 0.62, 0.2), rough=0.35)         # tongue
+    ring = k.torus(2.2, 0.32, (0, 0, 0.12), lip, seg=40)
+    ring.scale = (1, ry + 0.02, 1)
+    n = 18
+    for i in range(n):                                         # teeth all round, leaning in over the hole
+        a = 2 * math.pi * (i + 0.5) / n
+        x, y = 1.84 * math.cos(a), 1.84 * ry * math.sin(a)
+        h = 0.62 if is_open else 0.34
+        k.cyl(0.25, h, (x, y, 0.2 + h / 2), "#ffffff", r2=0.05, sides=8,
+              rot=(20 * math.sin(a), -20 * math.cos(a), 0), rough=0.25, bevel=0.02)
+    for i in range(9):                                         # cracked chunks pushed up round the lips
+        a = 2 * math.pi * i / 9 + 0.2
+        k.box((0.6, 0.42, 0.24), (2.72 * math.cos(a), 2.72 * (ry + 0.06) * math.sin(a), 0.08), lip2,
+              rot=(9 * math.sin(a * 3), 9 * math.cos(a * 2), math.degrees(a)), bevel=0.06)
+    ey, r = -2.75, 0.78
+    for sx in (-1, 1):
+        k.sphere(r * 1.16, (sx * 1.0, ey - 0.14, 0.62), lip, scale=(1, 0.8, 1.15), rough=0.6)    # sockets
+    if "asleep" in opt:
+        for sx in (-1, 1):
+            k.box((1.0, 0.12, 0.12), (sx * 1.0, ey + 0.62, 0.8), "#2b120a", rot=(0, sx * 10, 0), bevel=0.03)
+        return
+    _eyes(k, 1.0, ey + 0.36, 0.95, r=r)
+    if sick:
+        for sx in (-1, 1):
+            k.box((1.35, 0.3, 0.2), (sx * 1.0, ey + 0.55, 2.0), "#111111", rot=(0, sx * 24, 0), bevel=0.05)
+    else:
+        for sx in (-1, 1):
+            k.box((1.55, 0.34, 0.26), (sx * 0.98, ey + 0.6, 1.78), "#111111", rot=(0, sx * -24, 0), bevel=0.06)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -319,6 +362,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
+    elif style == "floor":
+        floor_mouth(k, arg)
     elif style in ("meatball", "cookie", "pizza", "sandwich", "pudding"):
         {"meatball": meatball, "cookie": cookie_monster, "pizza": pizza_monster,
          "sandwich": sandwich, "pudding": pudding}[style](k, arg)

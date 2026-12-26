@@ -481,7 +481,7 @@
    ],
    "need": [
     "verb:eat",
-    "verb:gulped"
+    "verb:gulped", "verb:swallowed"
    ]
   },
   {
@@ -581,7 +581,7 @@
    "need": [
     "bug:antennae",
     "verb:pop",
-    "verb:burst"
+    "verb:burst", "verb:spat"
    ]
   },
   {
@@ -1067,7 +1067,7 @@
     "swallow"
    ],
    "need": [
-    "verb:gulped"
+    "verb:gulped", "verb:swallowed", "creature:floor"
    ]
   },
   {
@@ -1078,6 +1078,12 @@
     "prop:chess",
     "prop:chess_set"
    ]
-  }
+  },
+    {"words": ["mop", "mopping"], "need": ["held:mop"]},
+    {"words": ["glue"], "need": ["held:glue", "prop:glue"]},
+    {"words": ["dodgeball"], "need": ["prop:dodgeball"]},
+    {"words": ["trash"], "need": ["prop:trash"]},
+    {"words": ["tree"], "need": ["prop:tree"]},
+    {"words": ["knees"], "need": ["verb:sink"]}
  ]
 }
