@@ -5,7 +5,7 @@
   "mom": "mom",
   "mayor": "mayor",
   "zoe": "zoe",
-  "teacher": "teacher",
+  "teacher": "grandma",
   "prin": "principal",
   "driver": "fogg",
   "nora": "nora",
@@ -13,7 +13,8 @@
   "tess": "tess",
   "skye": "skye",
   "remy": "remy",
-  "milo": "milo"
+  "milo": "milo",
+  "lunch": "lunchlady"
  },
  "belly": false,
  "beats": [
@@ -512,7 +513,7 @@
      "at": "w4",
      "on": "driver",
      "size": "medium",
-     "az": -18,
+     "az": 0,
      "height": "chest"
     }
    ],
@@ -528,10 +529,11 @@
     {
      "text": "RED LIGHT",
      "pos": [
-      3.4,
+      0,
       0.6,
-      6.6
+      7.2
      ],
+     "size": 0.8,
      "show": "w5",
      "color": "#ef4444"
     }
@@ -548,12 +550,12 @@
     "nora": [
      2.4,
      1.6,
-     45
+     20
     ],
     "kai": [
      -2.4,
      1.6,
-     -45
+     -20
     ]
    },
    "do": [
@@ -571,15 +573,8 @@
     },
     {
      "who": "nora",
-     "do": "look",
-     "at": "w2",
-     "turn": 50
-    },
-    {
-     "who": "kai",
-     "do": "look",
-     "at": "w2",
-     "turn": -50
+     "do": "hop",
+     "at": "w2"
     }
    ],
    "shots": [
@@ -1489,7 +1484,7 @@
      "at": 0,
      "on": "prin",
      "size": "medium",
-     "az": -18,
+     "az": 24,
      "height": "chest"
     }
    ],
@@ -1811,6 +1806,164 @@
    ]
   },
   {
+   "text": "I ran for the door, but the principal was already standing there.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     7,
+     0.8,
+     90
+    ],
+    "prin": [
+     -3.2,
+     0.4,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "prin",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2.4,
+      0.8
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 45
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 50,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "leo",
+      "prin"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Nobody leaves,\" he said.",
+   "set": "school_hall",
+   "place": {
+    "prin": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "prin",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prin",
+     "size": "medium",
+     "az": 12,
+     "height": "ground"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"We haven't even talked about rugs.\"",
+   "set": "school_hall",
+   "place": {
+    "prin": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "prin",
+     "do": "hold",
+     "at": 0,
+     "item": "carpet_sample",
+     "face": "grin"
+    },
+    {
+     "who": "prin",
+     "do": "face",
+     "at": "w5",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prin",
+     "size": "medium",
+     "az": 18,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
    "text": "My mom ran in to save me.",
    "set": "school_hall",
    "place": {
@@ -1875,12 +2028,12 @@
    "set": "school_hall",
    "place": {
     "mom": [
-     -1.35,
+     -1.6,
      1,
      -10
     ],
     "leo": [
-     1.35,
+     1.6,
      1,
      10
     ]
@@ -2165,7 +2318,7 @@
    "set": "school_hall",
    "place": {
     "leo": [
-     1.7,
+     1.5,
      -0.6,
      25
     ]
@@ -2216,7 +2369,7 @@
      "prop": "pizza_slice",
      "name": "pizza",
      "pos": [
-      -1.6,
+      -0.7,
       1.4,
       0.05
      ],
@@ -2683,6 +2836,284 @@
    ]
   },
   {
+   "text": "I ran to the cafeteria.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     6,
+     0.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2,
+      0.6
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 50,
+     "height": "chest",
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The lunch lady was jumping up and down,",
+   "set": "cafeteria",
+   "place": {
+    "lunch": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": 0.05
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunch",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "so the floor couldn't catch her. Smart!",
+   "set": "cafeteria",
+   "place": {
+    "lunch": [
+     -2.3,
+     0,
+     -15
+    ],
+    "leo": [
+     2.3,
+     0.4,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": 0.1
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "lunch"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then she yawned in the air. Gone!",
+   "set": "cafeteria",
+   "place": {
+    "lunch": [
+     -2.3,
+     0,
+     -15
+    ],
+    "leo": [
+     2.3,
+     0.4,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "lunch",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": "w2",
+     "face": "yawn"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "lunch",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       165,
+       150
+      ],
+      "arms.raise": [
+       -28,
+       -28
+      ],
+      "head.nod": -14
+     },
+     "keep": true,
+     "face": "yawn"
+    },
+    {
+     "who": "lunch",
+     "do": "sink",
+     "at": "w6",
+     "to": 6.6,
+     "dur": 0.4
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "lunch"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w6",
+     0.8
+    ]
+   ]
+  },
+  {
    "text": "Soon there were only three people left.",
    "set": "school_hall",
    "place": {
@@ -2848,14 +3279,13 @@
      "at": "w3",
      "pose": {
       "arms.swing": [
-       132,
-       132
+       150,
+       150
       ],
-      "arms.twist": [
-       38,
-       38
-      ],
-      "head.nod": 4
+      "arms.raise": [
+       -12,
+       -12
+      ]
      },
      "keep": true,
      "face": "pain"
@@ -2873,6 +3303,421 @@
      "height": "chest",
      "world_az": true
     }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia had a plan.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": 14,
+     "height": "chest"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Think of something exciting,\" she said.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     -2.3,
+     0.6,
+     -35
+    ],
+    "leo": [
+     2.3,
+     0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I thought about my birthday.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 118,
+      "rarm.twist": 42,
+      "head.tilt": 12
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BIRTHDAY!",
+     "over": "leo",
+     "z": 7.4,
+     "show": "w5-0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I thought about skateboards.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     1,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 40,
+      "larm.raise": 25
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -6,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "skateboard",
+     "name": "skateboard",
+     "pos": [
+      0.7,
+      3,
+      0.05
+     ],
+     "yaw": 75,
+     "scale": 1.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I thought about pizza.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     1,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       50,
+       50
+      ]
+     },
+     "keep": true,
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -6,
+     "height": "high",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_whole",
+     "name": "pizza",
+     "pos": [
+      1,
+      3.2,
+      0.05
+     ],
+     "scale": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I thought about my bed.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -4.2,
+     -1.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -35,
+     "height": "high",
+     "world_az": true
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Big mistake! I almost yawned.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     1.5,
+     0.6,
+     20
+    ],
+    "mia": [
+     -1.5,
+     0.6,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       165,
+       150
+      ],
+      "arms.raise": [
+       -28,
+       -28
+      ],
+      "head.nod": -14
+     },
+     "keep": true,
+     "face": "yawn"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 88
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "torso.pitch": -8,
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       8,
+       8
+      ],
+      "head.nod": 0
+     },
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "contacts": [
+    [
+     "mia",
+     "leo",
+     0,
+     "end"
+    ]
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     "w3",
+     0.6
+    ]
    ],
    "life": [
     0,
@@ -3251,7 +4096,7 @@
      "at": 0,
      "on": "prin",
      "size": "medium",
-     "az": -18,
+     "az": 20,
      "height": "ground"
     }
    ],
@@ -3311,6 +4156,58 @@
      "w3",
      0.6
     ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Every night, he stood in the dark and practiced being boring.",
+   "set": "school_hall_night",
+   "place": {
+    "prin": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "prin",
+     "do": "hold",
+     "at": 0,
+     "item": "carpet_sample",
+     "face": "talk"
+    },
+    {
+     "who": "prin",
+     "do": "look",
+     "at": "w2",
+     "turn": 22
+    },
+    {
+     "who": "prin",
+     "do": "face",
+     "at": "w7",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prin",
+     "size": "medium",
+     "az": 18,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "prin",
+     "size": "close",
+     "az": 24,
+     "height": "chest"
+    }
    ],
    "life": [
     0,
@@ -3467,7 +4364,7 @@
      "at": 0,
      "on": "prin",
      "size": "medium",
-     "az": -14,
+     "az": 18,
      "height": "chest",
      "punch": "w1"
     }
@@ -4114,8 +5011,8 @@
      "at": "w1",
      "pose": {
       "arms.swing": [
-       132,
-       132
+       112,
+       112
       ],
       "arms.twist": [
        38,
@@ -4158,8 +5055,8 @@
      "at": 0,
      "pose": {
       "arms.swing": [
-       132,
-       132
+       112,
+       112
       ],
       "arms.twist": [
        38,
@@ -4176,8 +5073,8 @@
      "at": 0.08,
      "pose": {
       "arms.swing": [
-       132,
-       132
+       112,
+       112
       ],
       "arms.twist": [
        38,
@@ -4195,8 +5092,8 @@
      "at": 0.22999999999999998,
      "pose": {
       "arms.swing": [
-       132,
-       132
+       112,
+       112
       ],
       "arms.twist": [
        38,
@@ -4214,8 +5111,8 @@
      "at": 0.38,
      "pose": {
       "arms.swing": [
-       132,
-       132
+       112,
+       112
       ],
       "arms.twist": [
        38,
@@ -4233,8 +5130,8 @@
      "at": 0.5299999999999999,
      "pose": {
       "arms.swing": [
-       132,
-       132
+       112,
+       112
       ],
       "arms.twist": [
        38,
@@ -4252,8 +5149,8 @@
      "at": 0.6799999999999999,
      "pose": {
       "arms.swing": [
-       132,
-       132
+       112,
+       112
       ],
       "arms.twist": [
        38,
@@ -4297,8 +5194,8 @@
      "at": 0,
      "pose": {
       "arms.swing": [
-       132,
-       132
+       112,
+       112
       ],
       "arms.twist": [
        38,
@@ -4527,6 +5424,7 @@
      "size": "medium",
      "az": 0,
      "height": "chest",
+     "pose_at": 1.4,
      "world_az": true
     }
    ],
@@ -4794,8 +5692,8 @@
      "text": "BEIGE...",
      "pos": [
       0,
-      1,
-      5.6
+      -1,
+      7.6
      ],
      "show": "w5",
      "color": "#e8d3ad",
