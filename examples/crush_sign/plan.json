@@ -1,0 +1,4670 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "mom": "mom",
+  "doc": "doctor",
+  "grandma": "grandma",
+  "lunch": "lunchlady",
+  "prin": "principal",
+  "kai": "kai",
+  "nora": "nora",
+  "tess": "tess",
+  "zoe": "zoe",
+  "dex": "dex",
+  "skye": "skye",
+  "remy": "remy",
+  "teacher": "teacher",
+  "mayor": "mayor",
+  "milo": "milo"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, the name of your crush",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     6,
+     0.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "zoe",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "blushing"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "az": -48,
+     "height": "chest",
+     "follow": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "KAI",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "zoe",
+     "quiet": true,
+     "size": 1.1,
+     "follow": true,
+     "yaw": 38
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "floats above your head.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     2.3,
+     0.6,
+     25
+    ],
+    "kai": [
+     -2.3,
+     0.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": "w1",
+     "turn": -20
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -12,
+       -12
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "kai"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "KAI",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "zoe",
+     "quiet": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everybody can see it.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     0,
+     1.2,
+     0
+    ],
+    "tess": [
+     4.2,
+     -1,
+     25
+    ],
+    "remy": [
+     -4.2,
+     -1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      0,
+      1
+     ],
+     "face": "joy"
+    },
+    {
+     "who": "remy",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      1
+     ],
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "tess",
+      "zoe",
+      "remy"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "KAI",
+     "z": 7.9,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "zoe",
+     "quiet": true
+    }
+   ],
+   "life": [
+    0,
+    2
+   ]
+  },
+  {
+   "text": "You can't turn it off.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": 0.05
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "KAI",
+     "z": 7.9,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "zoe",
+     "quiet": true,
+     "move": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       "w1",
+       0,
+       0,
+       0.7
+      ],
+      [
+       "w2",
+       0,
+       0,
+       0
+      ],
+      [
+       "w3",
+       0,
+       0,
+       0.7
+      ],
+      [
+       "w4",
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Tess wears three hats.",
+   "set": "school_hall",
+   "place": {
+    "tess": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w2",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "medium",
+     "az": 10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "REMY",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "tess",
+     "quiet": true,
+     "size": 0.8,
+     "move": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       "w2",
+       0,
+       0,
+       0
+      ],
+      [
+       "w3",
+       0,
+       0,
+       0.6
+      ],
+      [
+       "w3+0.3",
+       0,
+       0,
+       1.2
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hats",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      5.0
+     ],
+     "path": [
+      [
+       0,
+       0,
+       0.6,
+       0,
+       5.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "party_hat",
+     "name": "hats",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      5.6
+     ],
+     "show": "w2",
+     "path": [
+      [
+       "w2",
+       0,
+       0.6,
+       0,
+       8,
+       0
+      ],
+      [
+       "w2+0.2",
+       0,
+       0.6,
+       0,
+       5.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "party_hat",
+     "name": "hats",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      6.2
+     ],
+     "show": "w3",
+     "path": [
+      [
+       "w3",
+       0,
+       0.6,
+       0,
+       9,
+       0
+      ],
+      [
+       "w3+0.2",
+       0,
+       0.6,
+       0,
+       6.2,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.4
+    ],
+    [
+     "boing",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The sign just goes higher.",
+   "set": "school_hall",
+   "place": {
+    "tess": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "tess",
+     "do": "look",
+     "at": "w3",
+     "nod": -20
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w4",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "wide",
+     "az": -8,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "REMY",
+     "z": 8.6,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "tess",
+     "quiet": true,
+     "size": 0.9,
+     "move": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       "w3",
+       0,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       0,
+       0,
+       2.4
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hats",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      5.0
+     ]
+    },
+    {
+     "prop": "party_hat",
+     "name": "hats",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      5.6
+     ]
+    },
+    {
+     "prop": "party_hat",
+     "name": "hats",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      6.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Dex told the whole school he doesn't have a crush.",
+   "set": "school_hall",
+   "place": {
+    "dex": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "dex",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      0,
+      9
+     ],
+     "face": "talk"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ],
+      "head.turn": 14
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "close",
+     "az": 14,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "His sign said, \"The lunch lady.\"",
+   "set": "cafeteria",
+   "place": {
+    "dex": [
+     2.5,
+     0.6,
+     12
+    ],
+    "lunch": [
+     -2.7,
+     0.2,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "lunch",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "lunch",
+     "do": "wave",
+     "at": "w4",
+     "face": "love"
+    },
+    {
+     "who": "dex",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dex",
+      "lunch"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "LUNCH LADY",
+     "z": 7.6,
+     "show": "w3",
+     "color": "#f472b6",
+     "over": "dex",
+     "size": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Even my grandma has one.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w3",
+     "face": "wink"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MAYOR",
+     "z": 7.4,
+     "show": "w3",
+     "color": "#f472b6",
+     "over": "grandma",
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It's not my grandpa. We don't talk about it.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     2.3,
+     3.4,
+     20
+    ],
+    "leo": [
+     -2.3,
+     3.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w1",
+     "turn": -30
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "turn": 25
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MAYOR",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "grandma",
+     "quiet": true,
+     "hide": "w4",
+     "size": 0.75
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "There are two rules. One, the sign is never wrong.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 RULES",
+     "z": 7.4,
+     "show": "w2",
+     "color": "#facc15",
+     "over": "mia",
+     "hide": "w4",
+     "size": 0.8
+    },
+    {
+     "text": "NEVER WRONG",
+     "z": 7.4,
+     "show": "w7",
+     "color": "#facc15",
+     "over": "mia",
+     "size": 0.55
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Two, the only person who can't see it is you.",
+   "set": "school_hall",
+   "place": {
+    "skye": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "skye",
+     "do": "look",
+     "at": "w1",
+     "nod": -24
+    },
+    {
+     "who": "skye",
+     "do": "look",
+     "at": "w4",
+     "turn": 35
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    },
+    {
+     "who": "skye",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      0,
+      9
+     ],
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "skye",
+     "quiet": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So if everyone's staring at you, that's bad.",
+   "set": "school_hall",
+   "place": {
+    "skye": [
+     0,
+     1.4,
+     0
+    ],
+    "nora": [
+     3.9,
+     -0.8,
+     -35
+    ],
+    "milo": [
+     -3.9,
+     -0.8,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "skye",
+      "milo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "skye",
+     "size": "close",
+     "az": 0,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.9,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "skye",
+     "quiet": true,
+     "hide": "w6"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ]
+  },
+  {
+   "text": "I'm Leo, and on Monday,",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -14,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "everyone was staring at me.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     1.4,
+     0
+    ],
+    "tess": [
+     3.9,
+     -0.8,
+     -35
+    ],
+    "dex": [
+     -3.9,
+     -0.8,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w3",
+     "turn": 30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "tess",
+      "leo",
+      "dex"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.9,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    2
+   ]
+  },
+  {
+   "text": "I walked down the hallway. People gasped.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     6.5,
+     0.6,
+     90
+    ],
+    "zoe": [
+     2.2,
+     -2.2,
+     -15
+    ],
+    "kai": [
+     7.4,
+     -2.2,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.5,
+      0.6
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -48,
+     "height": "chest",
+     "follow": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true,
+     "yaw": 38
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Somebody dropped their phone.",
+   "set": "school_hall",
+   "place": {
+    "remy": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "until": "w1"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 72,
+      "rarm.twist": 18,
+      "rarm.raise": -4,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 40,
+      "larm.swing": 25
+     },
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "az": 10,
+     "height": "chest"
+    }
+   ],
+   "props": [
+    {
+     "prop": "phone_loose",
+     "name": "phone",
+     "pos": [
+      -1,
+      2,
+      0.1
+     ],
+     "show": "w1",
+     "path": [
+      [
+       "w1",
+       -1,
+       2.6,
+       0,
+       2.6,
+       0
+      ],
+      [
+       "w1+0.3",
+       -1,
+       2.9,
+       20,
+       0.2,
+       -60
+      ],
+      [
+       "w1+0.42",
+       -1,
+       3,
+       30,
+       0.7,
+       -80
+      ],
+      [
+       "w1+0.55",
+       -1,
+       3.1,
+       35,
+       0.1,
+       -90
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1+0.3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "A teacher said, \"Oh, honey. No.\"",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     -2.3,
+     0.6,
+     -30
+    ],
+    "leo": [
+     2.3,
+     0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": "w5",
+     "turn": 25
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w5",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "teacher"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I ran to my best friend Mia.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     7,
+     0.6,
+     90
+    ],
+    "mia": [
+     -3.4,
+     0.6,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1.6,
+      0.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w4",
+     "yaw": 35
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -48,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true,
+     "yaw": 38
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I said, \"What does it say?\"",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       -5,
+       -5
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -14,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She looked up. She turned red.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": 0.05,
+     "nod": -26
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w3",
+     "nod": 6
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "blushing"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She said, \"It says nothing. It's blank. Bye.\"",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     -1.6,
+     0.6,
+     -35
+    ],
+    "leo": [
+     2.6,
+     0.6,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "at": "w7-0.1",
+     "to": [
+      -11,
+      0.6
+     ],
+     "stop": false
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I asked Jax. He laughed so hard he fell over.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     2.6,
+     1,
+     35
+    ],
+    "jax": [
+     -1.6,
+     1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w3",
+     "nod": -18
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "at": "w9",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "jax"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "I asked my mom. She started planning a wedding!",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -2.4,
+     2,
+     -15
+    ],
+    "leo": [
+     2.4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w4",
+     "face": "love"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "mom"
+     ],
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "hide": "w4",
+     "follow": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "wedding_arch",
+     "name": "wedding",
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "show": "w4+0.2"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I asked my doctor. He said, \"It's not serious,",
+   "set": "doctor_office",
+   "place": {
+    "doc": [
+     -2.3,
+     1,
+     -25
+    ],
+    "leo": [
+     2.3,
+     1,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "doc",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "doc",
+     "do": "look",
+     "at": "w3",
+     "nod": -14
+    },
+    {
+     "who": "doc",
+     "do": "face",
+     "at": "w5",
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "doc"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "but it's very obvious.\"",
+   "set": "doctor_office",
+   "place": {
+    "doc": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "doc",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "doc",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "doc",
+     "size": "close",
+     "az": 10,
+     "height": "chest",
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nobody would tell me. So I had to solve it myself.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.twist": 70,
+      "larm.swing": 20
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -14,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "hide": "w4",
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mirrors don't show the sign.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "hand_mirror",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 22,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Photos don't show it either.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": 14,
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "not_shown": {
+    "photos": "a selfie on his phone"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I made a list of everyone I know,",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "map_paper",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -34,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "and I walked past them, one by one.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     6.5,
+     0.8,
+     90
+    ],
+    "skye": [
+     6,
+     -2.2,
+     -15
+    ],
+    "dex": [
+     2.2,
+     -2.2,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.8,
+      0.8
+     ],
+     "stop": false
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -48,
+     "height": "chest",
+     "follow": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true,
+     "yaw": 38
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "If people screamed, I was close.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     4.3,
+     -0.9,
+     -15
+    ],
+    "remy": [
+     -4.3,
+     -0.9,
+     15
+    ],
+    "leo": [
+     0,
+     1.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": "w2+0.1",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "leo",
+      "remy"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.9,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kai? Nothing.",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     2,
+     0.4,
+     -15
+    ],
+    "leo": [
+     -2,
+     0.6,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.05,
+     "turn": 20
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nora? Nothing.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     -2,
+     0.4,
+     15
+    ],
+    "leo": [
+     2,
+     0.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.05,
+     "turn": -20
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "nora"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The principal? Somebody screamed,",
+   "set": "school_hall",
+   "place": {
+    "prin": [
+     -2.1,
+     0.4,
+     10
+    ],
+    "leo": [
+     2.1,
+     0.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "prin",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prin"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "punch": "w2",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "but he was just behind me.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     1.3,
+     1.8,
+     -10
+    ],
+    "prin": [
+     -1.6,
+     -1.2,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "prin",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w4",
+     "turn": -35
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prin"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I walked past Mia.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     6,
+     0.6,
+     90
+    ],
+    "mia": [
+     2.6,
+     -1.9,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -48,
+     "height": "chest",
+     "follow": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "follow": true,
+     "yaw": 38
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The whole hallway went, \"Ooooooh!\"",
+   "set": "school_hall",
+   "place": {
+    "tess": [
+     4.3,
+     -0.4,
+     -10
+    ],
+    "dex": [
+     0,
+     0.8,
+     0
+    ],
+    "zoe": [
+     -4.3,
+     -0.4,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w3+0.1",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "tess",
+      "dex",
+      "zoe"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    2
+   ]
+  },
+  {
+   "text": "Oh no. It was Mia.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     2,
+     0.6,
+     25
+    ],
+    "mia": [
+     -2,
+     0.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w2",
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w2",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "MIA!",
+     "z": 7.4,
+     "show": "w4",
+     "color": "#f472b6",
+     "over": "leo",
+     "size": 1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It was always Mia!",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -12,
+       -12
+      ]
+     },
+     "keep": true,
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MIA!",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "size": 1.1
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And that's when I finally looked above her head.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     2,
+     0.6,
+     -35
+    ],
+    "mia": [
+     -2,
+     0.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "nod": -24
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -14,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'd never looked before. I thought it would be weird.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w1",
+     "nod": 16
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": -22,
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
+     "az": 14,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Her sign had one word on it.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w3",
+     "turn": 18
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "medium",
+     "az": 0,
+     "height": "ground"
+    }
+   ],
+   "signs": [
+    {
+     "text": "...",
+     "z": 7.6,
+     "show": "w3",
+     "color": "#f472b6",
+     "over": "mia"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Jax.\"",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "punch": 0.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX",
+     "z": 7.6,
+     "show": 0,
+     "color": "#ef4444",
+     "over": "mia",
+     "size": 1.1,
+     "pole": [
+      1.15,
+      9
+     ],
+     "quiet": false,
+     "move": [
+      [
+       0,
+       0,
+       -1.5,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I went home. I lay down on my bed.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -4.2,
+     -1.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -7.3,
+      "y": -2.5
+     },
+     "size": "medium",
+     "az": -20,
+     "height": "high",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I told my mom to cancel the wedding.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -2.4,
+     2,
+     -20
+    ],
+    "leo": [
+     2.4,
+     2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5",
+     "face": "sob"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom"
+     ],
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "wedding_arch",
+     "name": "wedding",
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "hide": "w7+0.2"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w7+0.2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But the next morning, Mia was waiting outside my house.",
+   "set": "driveway",
+   "place": {
+    "mia": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w4",
+     "turn": 30
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w7",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": -14,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "medium",
+     "az": 10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX",
+     "z": 7.6,
+     "show": 0,
+     "color": "#ef4444",
+     "over": "mia",
+     "quiet": true,
+     "pole": [
+      1.15,
+      9
+     ],
+     "move": [
+      [
+       0,
+       0,
+       -1.5,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She said, \"You never asked me about my sign.\"",
+   "set": "driveway",
+   "place": {
+    "mia": [
+     -2.2,
+     2,
+     -35
+    ],
+    "leo": [
+     2.2,
+     2,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "talk"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w8-0.2",
+     "xy": [
+      -2.2,
+      9
+     ],
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX",
+     "z": 7.6,
+     "show": 0,
+     "color": "#ef4444",
+     "over": "mia",
+     "quiet": true,
+     "pole": [
+      -1.15,
+      9
+     ],
+     "move": [
+      [
+       0,
+       0,
+       -1.5,
+       0
+      ]
+     ]
+    },
+    {
+     "text": "MIA",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I said, \"I can read. It says Jax.\"",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 140,
+      "rarm.raise": 15
+     },
+     "keep": true,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -14,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "MIA",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She said, \"Leo. Jax is standing right behind me.\"",
+   "set": "driveway",
+   "place": {
+    "mia": [
+     0,
+     2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "rarm.swing": 60,
+      "rarm.raise": 55
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "medium",
+     "az": -6,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX",
+     "z": 7.6,
+     "show": "w3",
+     "color": "#ef4444",
+     "over": "mia",
+     "pole": [
+      1.15,
+      9
+     ],
+     "quiet": true,
+     "move": [
+      [
+       0,
+       0,
+       -1.5,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I looked. There was Jax, waving.",
+   "set": "driveway",
+   "place": {
+    "mia": [
+     1.4,
+     2.4,
+     -5
+    ],
+    "jax": [
+     -1.9,
+     0.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.swing": 125
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "wave",
+     "at": "w2",
+     "face": "joy",
+     "side": "r"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "jax"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX",
+     "z": 7.6,
+     "show": 0,
+     "color": "#ef4444",
+     "over": "mia",
+     "quiet": true,
+     "pole": [
+      -1.2,
+      6
+     ],
+     "move": [
+      [
+       0,
+       0,
+       -1.8,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He'd been holding up a fake sign for a month!",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     0,
+     1,
+     0
+    ],
+    "leo": [
+     3.4,
+     1.6,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": 4
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "az": 0,
+     "height": "ground"
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX",
+     "pos": [
+      1.5,
+      1.6,
+      8.2
+     ],
+     "color": "#ef4444",
+     "show": 0,
+     "quiet": true,
+     "pole": [
+      0,
+      5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He said, \"It's called a prank.\"",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": 4
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": -10,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX",
+     "pos": [
+      1.5,
+      1.6,
+      8.2
+     ],
+     "color": "#ef4444",
+     "show": 0,
+     "quiet": true,
+     "pole": [
+      0,
+      5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He moved it out of the way.",
+   "set": "driveway",
+   "place": {
+    "mia": [
+     0,
+     2,
+     0
+    ],
+    "jax": [
+     -2.4,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 150
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "at": "w1",
+     "to": [
+      -7,
+      0.4
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX",
+     "z": 7.6,
+     "show": 0,
+     "color": "#ef4444",
+     "over": "mia",
+     "quiet": true,
+     "pole": [
+      -1.5,
+      5
+     ],
+     "move": [
+      [
+       0,
+       0,
+       -1.6,
+       0
+      ],
+      [
+       "w1",
+       0,
+       -1.6,
+       0
+      ],
+      [
+       "w6",
+       -7,
+       -1.6,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And there it was. The real one.",
+   "set": "driveway",
+   "place": {
+    "mia": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w4",
+     "nod": 10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "...",
+     "z": 7.6,
+     "show": "w4",
+     "color": "#f472b6",
+     "over": "mia"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It said, \"Leo, obviously.\"",
+   "set": "driveway",
+   "place": {
+    "mia": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "punch": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LEO",
+     "z": 7.75,
+     "show": "w2-0.1",
+     "color": "#f472b6",
+     "over": "mia",
+     "size": 0.9
+    },
+    {
+     "text": "OBVIOUSLY",
+     "z": 6.25,
+     "show": "w3",
+     "color": "#f472b6",
+     "over": "mia",
+     "size": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So now we're together.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     2.5,
+     2,
+     15
+    ],
+    "mia": [
+     -2.5,
+     2,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "larm.swing": 35
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "MIA",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "size": 0.9
+    },
+    {
+     "text": "LEO",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "mia",
+     "quiet": true,
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And Jax? We finally looked at the sign above his head.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     1,
+     0
+    ],
+    "leo": [
+     4,
+     -0.6,
+     -35
+    ],
+    "mia": [
+     -4,
+     -0.6,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w4",
+     "nod": -20
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w5",
+     "nod": -20
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w2",
+     "on": [
+      "leo",
+      "jax",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "...",
+     "z": 7.9,
+     "show": "w8-0.2",
+     "color": "#f472b6",
+     "over": "jax"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "It just says, \"Jax.\"",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.raise": [
+       38,
+       38
+      ],
+      "arms.twist": [
+       40,
+       40
+      ],
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "punch": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX",
+     "z": 7.6,
+     "show": "w3-0.1",
+     "color": "#f472b6",
+     "over": "jax",
+     "size": 1.2
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "So if there was a sign above your head right now,",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     2.1,
+     0.6,
+     10
+    ],
+    "mia": [
+     -2.1,
+     0.6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      1,
+      9
+     ],
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "MIA",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "leo",
+     "quiet": true,
+     "size": 0.9
+    },
+    {
+     "text": "LEO",
+     "z": 7.4,
+     "show": 0,
+     "color": "#f472b6",
+     "over": "mia",
+     "quiet": true,
+     "size": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "whose name would be on it?",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 168,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "wink"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "punch": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "YOU?",
+     "z": 7.4,
+     "show": "w1",
+     "color": "#facc15",
+     "over": "leo"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

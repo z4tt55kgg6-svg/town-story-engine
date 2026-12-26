@@ -1230,7 +1230,15 @@ def _sign(p, fps):
     rim.parent = root
     t = sets_school.text(txt, (0, 0.2, -0.45 * sz), 1.15 * sz, "#ffffff", emit=2.5)
     t.parent = root
+    if p.get("pole"):                             # a fake sign on a stick: [x offset, length]
+        dx, ln = p["pole"]
+        st = box("sign_pole", (dx, -0.1, -0.85 * sz - ln / 2), (0.28, 0.28, ln), mat("sign_pole", "#b07a3f"), bevel=0.06)
+        st.parent = root
     root.location = (x, y, z)
+    root.rotation_euler = (0, 0, math.radians(p.get("yaw", 0)))
+    for (tt, px, py, pz) in p.get("track", []):   # a sign that travels with its person (or slides away)
+        root.location = (px, py, pz)
+        root.keyframe_insert("location", frame=int(round(tt * fps)) + 1)
     s0 = p.get("show", 0.0)
     for (tt, sc) in ((max(0.0, s0 - 0.01), 0.001), (s0, 0.2), (s0 + 0.12, 1.2), (s0 + 0.22, 1.0)):
         root.scale = (sc, sc, sc)

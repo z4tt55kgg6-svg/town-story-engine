@@ -196,6 +196,12 @@ model can be a prop: `S.props.append(dict(kind="model", id=..., pos=..., yaw=...
 Preview models with `python bounce/tools/model_preview.py out.png <id> ...`; the catalogue is in
 `assets/models/*/model.json`.
 
+### Signs that move (2026-12-26)
+
+`signs` entries also take: `"follow": true` (travels with the `over` person), `"move": [["w3", dx, dy, dz], ...]` (offsets
+from its place), `"yaw"` (turn it to the camera on follow shots, about 38), `"pole": [x, length]` (a fake sign on a stick)
+and `"quiet": true` (no ding). New props: `party_hat`, `phone_loose` (a phone that falls).
+
 ### Sound in the story
 
 Only the accents go in the story: `sfx(S, t, "sparkle" | "ding" | "boing" | "rise" | "thud" | "fire_alarm", gain, dur=None)`.

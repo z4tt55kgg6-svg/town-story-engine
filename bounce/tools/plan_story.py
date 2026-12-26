@@ -818,8 +818,16 @@ def build_beat(plan, i):
         if "hide" in sg:
             vis.append([at(sg["hide"]), False])
         S.props.append(dict(kind="sign", text=sg["text"], pos=pos, vis=vis, show=show, color=sg.get("color", "#facc15"),
-                            size=sg.get("size", 1.0), name="sign"))
-        S.effect(show, "sfx", name=sg.get("sfx", "ding"), gain=0.5)
+                            size=sg.get("size", 1.0), name="sign", yaw=sg.get("yaw", 0)))
+        if sg.get("pole"):                           # "pole": [x offset, length] = a fake sign on a stick
+            S.props[-1]["pole"] = tuple(sg["pole"])
+        if sg.get("follow") and sg.get("over") in actors:       # travels with the person
+            S.props[-1]["track"] = [(k / 12.0, o.value("root.x", k / 12.0), o.value("root.y", k / 12.0), pos[2])
+                                    for k in range(int(dur * 12) + 2)]
+        elif sg.get("move"):                         # "move": [["w3", dx, dy, dz], ...] offsets from its place
+            S.props[-1]["track"] = [(at(k[0]), pos[0] + k[1], pos[1] + k[2], pos[2] + k[3]) for k in sg["move"]]
+        if not sg.get("quiet"):
+            S.effect(show, "sfx", name=sg.get("sfx", "ding"), gain=0.5)
     for pr in b.get("props", []):
         if pr.get("prop"):                           # prop library: {"prop": "cookie_jar", "on": "dining_table", "x"}
             if pr.get("on"):

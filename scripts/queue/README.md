@@ -4,9 +4,9 @@ The user asked: "start working on as many topics as possible and schedule them, 
 make multiple parts until it loses enough engagement".
 
 ## Order (one is drawn at a time: the computer can only draw one video in about 4-7 hours)
-1. never_yawn - drawing
-2. ghosting - voice, plan and test pictures done
-3. 02_crush_sign - script written
+1. never_yawn - POSTED Dec 26, 3:40 PM Eastern: https://www.youtube.com/shorts/MpEGUNvEUMQ (no_mirrors posted Dec 26, noon: https://www.youtube.com/shorts/-sSd6cKeOaQ)
+2. ghosting - drawing since Dec 26, 3:10 PM Eastern
+3. crush_sign - voice, plan and test pictures done, ready to draw (tools/auto/crushplan.py)
 4. 03_late_age - script written
 5. 04_literally - script written
 6. 05_battery - script written
