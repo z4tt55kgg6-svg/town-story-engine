@@ -15,6 +15,10 @@ make multiple parts until it loses enough engagement".
 crush_sign already have their voices. Do NOT record 03, 04 or 05 with another voice unless the user says so. The voice
 program now stops instead of swapping voices. The user was told on Dec 26.
 
+The user asked (Dec 26) for a new voice closest to Adam: free Kokoro `am_adam`, settings.json `kokoro_voice` am_adam,
+`kokoro_tempo` 0.98, `kokoro_pitch` 1.5 (similarity 0.88; next best voice 0.36). Sample sent. Record with
+`make_video.py voice <name> --provider kokoro` if the user is happy with it.
+
 ## Ideas, no script yet
 - Copy someone's homework and you turn into them (swap avatars)
 - The customer is always right: whatever a customer says becomes true (Leo's first job)

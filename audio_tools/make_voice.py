@@ -135,7 +135,8 @@ def make(clip, provider=None, voice=None, speed=None):
         v = (v or DEFAULT_VOICE[p]).split(" ")[0]
         try:
             path = PROVIDERS[p](text, v, speed, out_dir)
-            polish(path, float(cfg.get("tempo", 1.0)), float(cfg.get("pitch", 0.0)))
+            # each voice maker can have its own speed-up: "kokoro_tempo", "kokoro_pitch" (else the shared ones)
+            polish(path, float(cfg.get(p + "_tempo", cfg.get("tempo", 1.0))), float(cfg.get(p + "_pitch", cfg.get("pitch", 0.0))))
             print("voice made with %s (%s) -> %s" % (p, v, path))
             return path
         except Exception as e:  # noqa: BLE001  (try the next free one)
