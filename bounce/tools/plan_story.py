@@ -27,10 +27,12 @@ plan.json
 
 "at": "wN" = start of the beat's N-th word (0-based), "wN+0.3" / "wN-0.2" offsets, or seconds from the beat start.
 Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face, direction), fall_back,
-drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur), get_up,
+drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur, "run": true = a fast
+backwards sprint), get_up,
 help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
-lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
+lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item, "yaws": [giver, taker] keeps both
+faces on camera). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
 <= 2.2 s, size/angle variety, follow on walkers, a low kick shot on every fall, a punch on reactions).
 """
@@ -157,7 +159,7 @@ def slide(a, s, dist, dur=0.45):
         return {"root.x": -math.sin(yaw) * d, "root.y": math.cos(yaw) * d}
 
 
-def backwards(a, s, e, dist):
+def backwards(a, s, e, dist, run=False):
     yaw = math.radians(a.value("root.yaw", s))
     x0, y0 = a.value("root.x", s), a.value("root.y", s)
     a.hold(s, ["root.x", "root.y"])
@@ -168,9 +170,10 @@ def backwards(a, s, e, dist):
     def fn(actor, t):
         if t < s or t > e:
             return {}
-        k = math.sin(2 * math.pi * (t - s) / (10 * F))
-        return {"lleg.swing": 26 * k, "rleg.swing": -26 * k, "larm.swing": -22 * k, "rarm.swing": 22 * k,
-                "root.z": 0.05 * abs(k), "torso.pitch": -6}
+        k = math.sin(2 * math.pi * (t - s) / ((7 if run else 10) * F))
+        leg, arm = (48, 55) if run else (26, 22)
+        return {"lleg.swing": leg * k, "rleg.swing": -leg * k, "larm.swing": -arm * k, "rarm.swing": arm * k,
+                "root.z": (0.22 if run else 0.05) * abs(k), "torso.pitch": -13 if run else -6}
 
 
 def reach_down(a, t):
@@ -522,7 +525,7 @@ def build_beat(plan, i):
             slide(a, t, d.get("dist", 6.0), d.get("dur", 0.55))
             S.effect(t + 0.1, "sfx", name="whoosh", gain=0.5)
         elif verb == "backwards":
-            backwards(a, t, t + d.get("dur", 1.4), d.get("dist", 5.0))
+            backwards(a, t, t + d.get("dur", 1.4), d.get("dist", 5.0), run=d.get("run", False))
         elif verb == "get_up":
             FL.get_up(a, t, scene=S)
         elif verb == "help_up":
@@ -672,7 +675,7 @@ def build_beat(plan, i):
             walkers.append((t, a))
         elif verb == "give":                         # {"to": "mia", "item": "cookie"}
             U.give(a, actors[d["to"]], t, d.get("item", "cookie"),
-                   hold_to=at(d["until"]) if "until" in d else dur)
+                   hold_to=at(d["until"]) if "until" in d else dur, yaws=d.get("yaws"))
             busy.add(d["to"])
             reactions.append((t, a))
         elif verb == "bug":                          # {"to": 1 spots | 2 antennae | 3 wings, "dur"}

@@ -32,6 +32,7 @@ PROPS = {
     "plates_broken": dict(size=(3.2, 2.6, 0.2)),
     "plate_stack":  dict(size=(1.6, 1.6, 0.7)),
     "pizza_box":    dict(size=(2.4, 2.4, 0.5), hand=True),          # held flat, like a tray
+    "pizza_whole":  dict(size=(2.6, 2.6, 0.3), hand=True),
     "nest":         dict(size=(1.8, 1.8, 0.7)),
     "night_light":  dict(size=(0.5, 0.25, 0.7)),
     "homework_desk": dict(size=(2.2, 1.6, 0.2)),

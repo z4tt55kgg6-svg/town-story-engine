@@ -41,6 +41,7 @@
     "held:pizza_box_open",
     "prop:pizza_box_open",
     "held:pizza_slice",
+    "held:pizza_whole",
     "set:maze_exit"
    ]
   },
@@ -607,8 +608,7 @@
    ],
    "need": [
     "verb:walk",
-    "verb:run"
-   ]
+    "verb:run", "verb:backwards"]
   },
   {
    "words": [
@@ -619,8 +619,7 @@
     "sprinted"
    ],
    "need": [
-    "verb:run"
-   ]
+    "verb:run", "verb:backwards"]
   },
   {
    "words": [

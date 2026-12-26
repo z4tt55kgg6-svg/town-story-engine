@@ -107,9 +107,10 @@ def ride(scene, a, t0, t1, x1, y1, bike_color=None):
     return t1
 
 
-def give(giver, taker, t, item, hold_from=None, hold_to=None):
+def give(giver, taker, t, item, hold_from=None, hold_to=None, yaws=None):
     """Hand-over at t: the giver's arm reaches out holding `item`, it jumps to the taker's reaching hand, both arms
-    come back down 0.6 s later. Uses the hand-prop system (actor.held)."""
+    come back down 0.6 s later. Uses the hand-prop system (actor.held). yaws=(giver, taker): stand at these angles
+    instead of pure profiles, so both faces stay on camera."""
     for a in (giver, taker):
         if not hasattr(a, "held"):
             a.held = []
@@ -118,8 +119,8 @@ def give(giver, taker, t, item, hold_from=None, hold_to=None):
     gx, gy = giver.value("root.x", t), giver.value("root.y", t)
     tx, ty = taker.value("root.x", t), taker.value("root.y", t)
     face_g = math.degrees(math.atan2(-(tx - gx), (ty - gy)))
-    giver.move(t - 0.7, 0.25, {"root.yaw": face_g}, ease="smooth")          # turn to each other first
-    taker.move(t - 0.6, 0.25, {"root.yaw": face_g + 180.0}, ease="smooth")
+    giver.move(t - 0.7, 0.25, {"root.yaw": yaws[0] if yaws else face_g}, ease="smooth")          # turn to each other first
+    taker.move(t - 0.6, 0.25, {"root.yaw": yaws[1] if yaws else face_g + 180.0}, ease="smooth")
     reach = {"rarm.swing": 88.0, "rarm.raise": -6.0}
     giver.move(t - 0.4, 0.3, reach, ease="smooth")
     taker.move(t - 0.2, 0.25, reach, ease="smooth")

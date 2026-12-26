@@ -255,6 +255,16 @@ def pizza_box(k):
         k.cyl(0.13, 0.04, (r * math.cos(a), r * math.sin(a), 0.43), "#b91c1c", bevel=0.0)
 
 
+def pizza_whole(k):
+    """A whole pizza on a flat pan (no lid, so it never hides the face of whoever holds it)."""
+    k.cyl(1.3, 0.08, (0, 0, 0.04), "#94a3b8", rough=0.4)
+    k.cyl(1.2, 0.14, (0, 0, 0.13), "#d97706")
+    k.cyl(1.04, 0.1, (0, 0, 0.19), "#fbbf24")
+    for a in range(7):
+        r = 0.72 if a else 0.0
+        k.cyl(0.2, 0.05, (r * math.cos(a * math.pi / 3), r * math.sin(a * math.pi / 3), 0.25), "#b91c1c", bevel=0.0)
+
+
 def nest(k):
     for i in range(3):
         k.torus(0.7 - i * 0.05, 0.16, (0, 0, 0.18 + i * 0.13), ("#7a5230", "#8b6238", "#6b4423")[i])
@@ -619,7 +629,7 @@ def finish_ribbon(k):
 
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
-    "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
+    "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box pizza_whole nest night_light console skateboard bike "
     "swing_set bleachers stairs marker hand_mirror pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
