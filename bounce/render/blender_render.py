@@ -586,7 +586,7 @@ def _apply_frame(scn, *_):
         if name in HOLES:
             root, objs = HOLES[name]
             depth = -st["loc"][2]
-            show = vis and depth > 0.08
+            show = vis and depth > 0.08 and name in data.get("sinkers", (name,))   # a run dips the hips: no hole
             for o in objs:
                 o.hide_render = not show
             if show:

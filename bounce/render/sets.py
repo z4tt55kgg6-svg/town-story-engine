@@ -1176,6 +1176,8 @@ def precompute_shot_hides(frames, fps):
             if ("occ", gi, cut) not in SHOT_HIDE and occluder_blocks(g, cam["pos"], tg):
                 SHOT_HIDE[("occ", gi, cut)] = True
         for mi, m in enumerate(MOVERS):
+            if m.get("solid"):                        # the story's monster: always in the picture
+                continue
             if ("mov", mi, cut) not in SHOT_HIDE and mover_blocks(m, i / fps, cam["pos"], tg):
                 SHOT_HIDE[("mov", mi, cut)] = True
 
@@ -1301,7 +1303,7 @@ def prop(p, fps=24):
             sc = p.get("scale", 1.0) * (p.get("size_mult", 1.0))
             MOVERS.append(dict(objs=_all_children(r), keys=[(k[0], k[1], k[2], k[4] if len(k) > 4 else z)
                                                              for k in p["path"]], half=tuple(v * sc for v in p.get("half", (1.6, 1.6, 1.9))),
-                               vis=p.get("vis")))
+                               vis=p.get("vis"), solid=p.get("solid")))
         if p.get("vis") and p.get("kind") != "turkey":   # timed visibility keys (turkeys: per-frame, see MOVERS)
             obs = _all_children(r)
             for o in obs:

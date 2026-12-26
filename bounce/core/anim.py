@@ -682,6 +682,8 @@ class Scene:
         return dict(name=self.name, fps=fps, set=self.set, frames=frames, **extra, joint_order=JOINT_ORDER,
                     actors={a.name: a.avatar for a in self.actors},
                     captions=self.captions, effects=self.effects, props=self.props, events=self.events(),
+                    sinkers=[a.name for a in self.actors if getattr(a, "sink_start", 0.0) > 0
+                             or any(k[1] > 0 for k in getattr(a, "sink_keys", []))],
                     sauce=[a.name for a in self.actors if getattr(a, "sauce", False)],
                     held={a.name: a.held for a in self.actors if getattr(a, "held", None)})
 
@@ -716,7 +718,7 @@ class Scene:
     def events(self, name=None):
         """All recorded actor events (sorted by time), optionally filtered by name."""
         ev = [e for a in self.actors for e in a.events if name is None or e["name"] == name]
-        return sorted(ev, key=lambda e: e["t"])
+        return sorted((e for e in ev if e["t"] >= 0), key=lambda e: e["t"])   # t < 0: happened before the shot
 
     def channels(self, actor, fps=30, names=None):
         """Per-frame channel values (for curve plots / critique)."""

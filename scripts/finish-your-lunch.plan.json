@@ -142,7 +142,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w8",
@@ -255,6 +255,19 @@
    ],
    "frames": [
     {
+     "name": "it",
+     "pos": [
+      0.4,
+      0.6,
+      3.0
+     ],
+     "size": [
+      1.6,
+      1.6,
+      1.4
+     ]
+    },
+    {
      "name": "f",
      "pos": [
       2.4,
@@ -279,14 +292,15 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w2",
-     "on": "prop:cookies",
-     "size": "medium",
+     "on": "prop:it",
+     "size": 0.38,
      "az": 0,
-     "height": "high"
+     "height": 6.5,
+     "world_az": true
     },
     {
      "at": "w4",
@@ -299,7 +313,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w6+0.15",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -403,6 +417,19 @@
    ],
    "frames": [
     {
+     "name": "it",
+     "pos": [
+      -0.6,
+      0.4,
+      3.0
+     ],
+     "size": [
+      1.6,
+      2.4,
+      1.4
+     ]
+    },
+    {
      "name": "f",
      "pos": [
       -2.4,
@@ -427,14 +454,15 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w2",
-     "on": "prop:pizza",
-     "size": "medium",
+     "on": "prop:it",
+     "size": 0.38,
      "az": 0,
-     "height": "high"
+     "height": 6.5,
+     "world_az": true
     },
     {
      "at": "w4",
@@ -447,7 +475,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w6+0.2",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -554,7 +582,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w8",
@@ -567,7 +595,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w9+0.15",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -591,13 +619,15 @@
      "who": "ben",
      "do": "sit",
      "at": 0,
-     "on": "table1"
+     "on": "table1",
+     "already": true
     },
     {
      "who": "lily",
      "do": "sit",
      "at": 0,
-     "on": "table3"
+     "on": "table3",
+     "already": true
     },
     {
      "who": "ben",
@@ -862,6 +892,19 @@
    ],
    "frames": [
     {
+     "name": "it",
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "size": [
+      2.4,
+      1.8,
+      1.4
+     ]
+    },
+    {
      "name": "f",
      "pos": [
       0,
@@ -896,10 +939,10 @@
     },
     {
      "at": "w7",
-     "on": "prop:tray",
-     "size": "medium",
+     "on": "prop:it",
+     "size": 0.4,
      "az": 12,
-     "height": "high"
+     "height": 6.5
     },
     {
      "at": "w14",
@@ -931,13 +974,15 @@
      "who": "ben",
      "do": "sit",
      "at": 0,
-     "on": "table1"
+     "on": "table1",
+     "already": true
     },
     {
      "who": "lily",
      "do": "sit",
      "at": 0,
-     "on": "table3"
+     "on": "table3",
+     "already": true
     },
     {
      "who": "ben",
@@ -1021,7 +1066,8 @@
      "who": "theo",
      "do": "sit",
      "at": 0,
-     "on": "table2"
+     "on": "table2",
+     "already": true
     },
     {
      "who": "theo",
@@ -1067,8 +1113,8 @@
      "text": "4 SECONDS",
      "over": "theo",
      "show": "w4",
-     "z": 6.0,
-     "size": 0.6
+     "z": 7.0,
+     "size": 0.55
     }
    ],
    "shots": [
@@ -1077,13 +1123,6 @@
      "on": "theo",
      "size": "medium",
      "az": 0,
-     "height": "chest"
-    },
-    {
-     "at": "w3",
-     "on": "theo",
-     "size": "close",
-     "az": -15,
      "height": "chest",
      "punch": "w4"
     }
@@ -1132,15 +1171,15 @@
      "at": 0,
      "on": "zoe",
      "size": "medium",
-     "az": 45,
+     "az": 10,
      "height": "chest",
      "follow": true
     },
     {
      "at": "w4",
      "on": "zoe",
-     "size": "wide",
-     "az": 50,
+     "size": "medium",
+     "az": 20,
      "height": "chest",
      "follow": true
     }
@@ -1161,7 +1200,8 @@
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "table2"
+     "on": "table2",
+     "already": true
     },
     {
      "who": "leo",
@@ -1247,7 +1287,8 @@
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "table2"
+     "on": "table2",
+     "already": true
     },
     {
      "who": "leo",
@@ -1286,22 +1327,37 @@
      ]
     }
    ],
+   "frames": [
+    {
+     "name": "it",
+     "pos": [
+      0,
+      0.3,
+      3.0
+     ],
+     "size": [
+      2,
+      2,
+      1.2
+     ]
+    }
+   ],
    "signs": [
     {
      "text": "9 MINUTES",
      "over": "leo",
      "show": "w4",
-     "z": 6.0,
-     "size": 0.6
+     "z": 7.3,
+     "size": 0.55
     }
    ],
    "shots": [
     {
      "at": 0,
-     "on": "prop:pea",
-     "size": "medium",
+     "on": "prop:it",
+     "size": 0.45,
      "az": 10,
-     "height": "high"
+     "height": 6.5
     },
     {
      "at": "w2",
@@ -1336,13 +1392,15 @@
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "table1"
+     "on": "table1",
+     "already": true
     },
     {
      "who": "mia",
      "do": "sit",
      "at": 0,
-     "on": "table3"
+     "on": "table3",
+     "already": true
     },
     {
      "who": "mia",
@@ -1550,12 +1608,8 @@
     },
     {
      "who": "lady",
-     "do": "point",
+     "do": "face",
      "at": "w11",
-     "xy": [
-      3,
-      8
-     ],
      "face": "sus"
     }
    ],
@@ -1589,8 +1643,8 @@
     {
      "at": "w10",
      "on": "lady",
-     "size": "xclose",
-     "az": -10,
+     "size": "close",
+     "az": -28,
      "height": "chest"
     },
     {
@@ -1666,14 +1720,14 @@
    "set": "cafeteria",
    "place": {
     "leo": [
-     -3.4,
-     6,
-     30
+     -4.8,
+     5.4,
+     20
     ],
     "mia": [
-     3.4,
-     6,
-     -30
+     4.8,
+     5.4,
+     -20
     ]
    },
    "do": [
@@ -1764,13 +1818,13 @@
      "height": "chest",
      "world_az": true,
      "kick": "w2",
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w4",
      "on": "prop:f",
      "size": "group",
-     "az": 18,
+     "az": 0,
      "height": "ground",
      "width": 0.82
     },
@@ -1785,7 +1839,7 @@
      "az": -14,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -1817,12 +1871,8 @@
    "do": [
     {
      "who": "tess",
-     "do": "point",
-     "at": "w7",
-     "xy": [
-      0,
-      0
-     ]
+     "do": "shock",
+     "at": "w7"
     },
     {
      "who": "jaxx",
@@ -1904,7 +1954,7 @@
      "on": "prop:all",
      "size": "group",
      "az": 0,
-     "height": "high",
+     "height": 8,
      "width": 0.82
     },
     {
@@ -2312,7 +2362,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w4",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -2437,7 +2487,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w4",
@@ -2450,7 +2500,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w6+0.25",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -2567,7 +2617,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w5",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -2647,8 +2697,8 @@
      "id": "mb",
      "style": "meatball",
      "at": [
-      -24,
-      -1.2,
+      -19,
+      -3.6,
       0
      ],
      "scale": 3.0,
@@ -2656,8 +2706,8 @@
      "walk": [
       [
        0,
-       18,
-       -1.2
+       20,
+       -3.6
       ]
      ],
      "faces": [
@@ -2705,14 +2755,14 @@
    "set": "school_hall",
    "place": {
     "dexx": [
-     -1.9,
+     -2.2,
      2.6,
-     -70
+     -35
     ],
     "ivyy": [
-     1.9,
+     2.2,
      2.6,
-     70
+     35
     ]
    },
    "do": [
@@ -2731,7 +2781,7 @@
      "do": "gulped",
      "at": "w3+0.1",
      "to": [
-      0,
+      -1.9,
       0.6,
       1.5
      ]
@@ -2741,7 +2791,7 @@
      "do": "gulped",
      "at": "w3+0.2",
      "to": [
-      0,
+      2.6,
       0.6,
       1.5
      ]
@@ -2822,7 +2872,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w3+0.1",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -2901,6 +2951,7 @@
     {
      "prop": "soccer_ball",
      "name": "soccer",
+     "scale": 1.5,
      "pos": [
       -1.7,
       5,
@@ -2990,7 +3041,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w3+0.1",
@@ -3113,7 +3164,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w4",
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w6",
@@ -3221,7 +3272,7 @@
      "height": "chest",
      "world_az": true,
      "punch": "w5",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -3278,11 +3329,11 @@
      "prop": "door_leaf",
      "name": "door",
      "pos": [
-      3.4,
+      -2.4,
       1.6,
       0
      ],
-     "scale": 1.15,
+     "scale": 1.35,
      "hide": "w8"
     }
    ],
@@ -3358,7 +3409,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w10+0.15",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -3588,7 +3639,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w9",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -3693,7 +3744,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w8+0.1",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -3826,7 +3877,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w13+0.1",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -3912,7 +3963,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -4012,7 +4063,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w8",
@@ -4031,7 +4082,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -4178,6 +4229,12 @@
     },
     {
      "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
      "do": "hold",
      "at": "w7",
      "item": "cookie",
@@ -4236,13 +4293,6 @@
     ]
    },
    "do": [
-    {
-     "who": "leo",
-     "do": "hold",
-     "at": 0,
-     "item": "cookie",
-     "arm": "down"
-    },
     {
      "who": "leo",
      "do": "pose",
@@ -4316,7 +4366,8 @@
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "table2"
+     "on": "table2",
+     "already": true
     },
     {
      "who": "leo",
@@ -4502,7 +4553,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -4601,8 +4652,8 @@
      "id": "mb",
      "style": "meatball",
      "at": [
-      -24,
-      -1.2,
+      -18,
+      -4,
       0
      ],
      "scale": 3.6,
@@ -4610,8 +4661,8 @@
      "walk": [
       [
        0,
-       20,
-       -1.2
+       22,
+       -4
       ]
      ],
      "faces": [
@@ -4715,7 +4766,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w6",
@@ -4734,7 +4785,7 @@
      "az": -15,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -4986,7 +5037,7 @@
      ],
      "size": "group",
      "az": 0,
-     "height": "high",
+     "height": 7.5,
      "world_az": true
     }
    ]
@@ -4996,24 +5047,14 @@
    "set": "cafeteria",
    "place": {
     "mom": [
-     -6,
+     -5,
      4.2,
-     -25
-    ],
-    "grandma": [
-     6,
-     4.2,
-     25
+     -20
     ],
     "leo": [
-     -2.3,
-     5.4,
-     -10
-    ],
-    "tess": [
-     2.3,
-     5.4,
-     10
+     5,
+     4.2,
+     20
     ]
    },
    "do": [
@@ -5024,19 +5065,7 @@
      "item": "fork"
     },
     {
-     "who": "grandma",
-     "do": "eat",
-     "at": 0,
-     "item": "fork"
-    },
-    {
      "who": "leo",
-     "do": "eat",
-     "at": 0,
-     "item": "fork"
-    },
-    {
-     "who": "tess",
      "do": "eat",
      "at": 0,
      "item": "fork"
@@ -5125,9 +5154,7 @@
      "at": 0,
      "on": [
       "mom",
-      "grandma",
       "leo",
-      "tess",
       "prop:f"
      ],
      "size": "group",
@@ -5135,7 +5162,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w1",
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -5431,7 +5458,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     }
    ]
   },
@@ -5768,7 +5795,7 @@
      "height": "chest",
      "world_az": true,
      "kick": "w2",
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w4",
@@ -5836,13 +5863,6 @@
      "az": 0,
      "height": "chest",
      "world_az": true
-    },
-    {
-     "at": "w4",
-     "on": "mia",
-     "size": "close",
-     "az": -50,
-     "height": "chest"
     }
    ]
   },
@@ -5871,7 +5891,14 @@
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "table2"
+     "on": "table2",
+     "already": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
     },
     {
      "who": "leo",
@@ -6141,7 +6168,8 @@
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "table2"
+     "on": "table2",
+     "already": true
     },
     {
      "who": "leo",
@@ -6202,7 +6230,7 @@
      "pos": [
       0,
       -1.5,
-      6.4
+      7.0
      ],
      "show": "w5",
      "hide": "w8",
@@ -6323,8 +6351,8 @@
      "leader": "leo",
      "n": 10,
      "cols": 5,
-     "gap": 3.7,
-     "row": 2.6,
+     "gap": 3.9,
+     "row": 3.0,
      "back": 3.2
     }
    ],
@@ -6338,7 +6366,7 @@
      ],
      "size": "group",
      "az": 0,
-     "height": "high",
+     "height": 7.5,
      "world_az": true
     }
    ]
@@ -6443,13 +6471,13 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w9",
      "on": "lady",
      "size": "close",
-     "az": 10,
+     "az": -24,
      "height": "chest"
     }
    ]
@@ -6545,7 +6573,7 @@
      "az": 0,
      "height": "chest",
      "world_az": true,
-     "width": 0.72
+     "width": 0.76
     },
     {
      "at": "w3",

@@ -299,6 +299,8 @@ def add_turkeys(S, b, at, actors):
                     for (t, _x, _y, _yw, z, pt) in keys]
         # cooties creatures: "z_keys" [["w3", -9], ["w5", 0]] (rise out of the sand / dive), "hover": 0.3 (buzzing
         # bob for fliers), "scale_keys" [["w9", 1], ["w11", 0.2]] (shrink / grow, x the base scale)
+        if "face_yaw" in tk:                         # glides facing this way (flat creatures: the pizza)
+            keys = [(k[0], k[1], k[2], tk["face_yaw"] + 6 * math.sin(k[0] * 9), k[4], k[5]) for k in keys]
         zk = [(at(w), v) for w, v in tk.get("z_keys", [])]
         sk = [(at(w), v) for w, v in tk.get("scale_keys", [])]
         hov = tk.get("hover", 0.0)
@@ -321,7 +323,7 @@ def add_turkeys(S, b, at, actors):
         extra = {}
         if kind in SOLID:
             hw, ht = SOLID[kind]
-            extra = dict(half=(hw, hw, ht / 2), pivot=ht / 2)
+            extra = dict(half=(hw, hw, ht / 2), pivot=ht / 2, solid=True)
         # "faces": [["w0", "asleep"], ["w4", ""], ["w9", "open"]]: swap the creature's face on cues
         faces = [(at(w), f) for w, f in tk.get("faces", [])]
         if not faces:
@@ -679,6 +681,8 @@ def build_beat(plan, i):
             else:
                 st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
             st_["box"] = False
+            if d.get("already"):                     # seated since before the beat starts
+                t = -2.5
             done = SI.sit(a, t, seat=st_, scene=S, face=d.get("face"))
             if on.startswith("swing"):
                 done = U.hold_ropes(a, done)
