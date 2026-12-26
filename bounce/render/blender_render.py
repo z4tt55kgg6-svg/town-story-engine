@@ -76,6 +76,9 @@ for attr, val in (("use_shadows", True), ("use_raytracing", final), ("shadow_ray
         setattr(ee, attr, val)
     except Exception:
         pass
+for kv in filter(None, os.environ.get("EEVEE_SET", "").split(",")):    # speed tests: EEVEE_SET=use_fast_gi=0,...
+    k_, v_ = kv.split("=")
+    setattr(ee, k_, type(getattr(ee, k_))(float(v_)))
 try:
     ee.ray_tracing_options.resolution_scale = "2"
 except Exception:

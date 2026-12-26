@@ -34,6 +34,8 @@ ap.add_argument("--ambience", action="store_true", help="add per-set ambience be
 ap.add_argument("--jobs", type=int, default=3, help="segments rendered at the same time")
 ap.add_argument("--grade", default="vivid", help="colour grade preset from grade.py, or none")
 ap.add_argument("--music-db", default="21", help="music bed level under the voice, dB")
+ap.add_argument("--upscale", default=None, help="WxH: enlarge the drawn frames before the captions go on (slow computers: "
+                "draw at 540x960, deliver 1080x1920)")
 args = ap.parse_args()
 clip = os.path.abspath(args.clip)
 
@@ -97,6 +99,18 @@ if args.grade != "none":
 else:
     for s, d in pairs:
         shutil.copyfile(s, d)
+if args.upscale:
+    from concurrent.futures import ProcessPoolExecutor
+    from PIL import Image, ImageFilter
+    UP = tuple(int(v) for v in args.upscale.lower().split("x"))
+
+    def _up(path):
+        im = Image.open(path).convert("RGB")
+        if im.size != UP:
+            im.resize(UP, Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 60, 2)).save(path, compress_level=1)
+
+    with ProcessPoolExecutor() as ex:
+        list(ex.map(_up, [d for _s, d in pairs], chunksize=16))
 sfx.sort(key=lambda e: e[0])
 json.dump(sfx, open(os.path.join(clip, "sfx.json"), "w"))
 json.dump(amb, open(os.path.join(clip, "amb.json"), "w"))
