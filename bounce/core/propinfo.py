@@ -47,6 +47,8 @@ PROPS = {
     # cooties (2026-11-19)
     "marker":       dict(size=(0.5, 0.5, 2.7), hand=True),
     "hand_mirror":  dict(size=(1.56, 0.4, 2.55), hand=True),
+    "carpet_sample": dict(size=(2.2, 0.3, 2.2), hand=True),
+    "school_desk":  dict(size=(3.2, 5.0, 3.6)),
     "pool_noodle":  dict(size=(0.64, 5.0, 0.64), hand=True, grip=(0.0, 0.0, -1.7)),
     "oven_mitt":    dict(size=(0.9, 0.7, 1.0), hand=True),
     "mailbag":      dict(size=(1.5, 0.6, 1.4), hand=True),

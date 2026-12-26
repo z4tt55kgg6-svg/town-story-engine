@@ -364,6 +364,30 @@ def hand_mirror(k):
         k.box((0.06, 0.03, 0.5), (0.12, side * 0.125, 1.68), "#ffffff", rot=(0, 35, 0), emit=0.8, bevel=0.0)
 
 
+def carpet_sample(k):
+    # a stiff square of beige carpet with a darker border and a fluffy stripe pattern on both sides
+    k.box((2.2, 0.16, 2.2), (0, 0, 1.1), "#b98d5a", bevel=0.05)
+    for side in (-1, 1):
+        k.box((1.9, 0.06, 1.9), (0, side * 0.09, 1.1), "#e8d3ad", rough=0.95, bevel=0.02)
+        for i in range(4):
+            k.box((1.7, 0.03, 0.12), (0, side * 0.13, 0.5 + i * 0.4), "#cfae7c", rough=0.95, bevel=0.0)
+
+
+def school_desk(k):
+    # a classic one-kid desk; front (+y) is open so an empty chair behind it shows
+    k.box((3.2, 2.0, 0.2), (0, 0, 2.5), "#e0a868", bevel=0.06)
+    k.box((2.9, 1.7, 0.4), (0, 0, 2.2), "#9ca3af", bevel=0.05)
+    for x in (-1.4, 1.4):
+        for y in (-0.8, 0.8):
+            k.cyl(0.08, 2.4, (x, y, 1.2), "#6b7280")
+    k.box((1.8, 1.6, 0.18), (0, -2.0, 1.5), "#3b82f6", bevel=0.06)
+    k.box((1.8, 0.18, 1.7), (0, -2.8, 2.7), "#3b82f6", bevel=0.06)
+    for x in (-0.75, 0.75):
+        for y in (-2.7, -1.35):
+            k.cyl(0.07, 1.5, (x, y, 0.75), "#6b7280")
+    k.box((0.9, 1.1, 0.05), (-0.5, 0.1, 2.63), "#f8fafc", rot=(0, 0, 8), bevel=0.0)
+
+
 def pool_noodle(k):
     k.cyl(0.32, 5.0, (0, 1.9, 0.32), "#f472b6", rot=(90, 0, 0), sides=10, rough=0.7, bevel=0.06)
     k.cyl(0.12, 5.02, (0, 1.9, 0.32), "#be185d", rot=(90, 0, 0), sides=10, bevel=0.0)   # hollow core
@@ -630,7 +654,7 @@ def finish_ribbon(k):
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box pizza_whole nest night_light console skateboard bike "
-    "swing_set bleachers stairs marker hand_mirror pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
+    "swing_set bleachers stairs marker hand_mirror carpet_sample school_desk pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
 
