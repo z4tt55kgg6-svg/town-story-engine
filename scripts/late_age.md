@@ -1,6 +1,6 @@
 # Every minute you're late, you get one year older
 
-Voice: free Adam (Kokoro am_adam), 1:44. 58 scenes. Ready to draw.
+Voice: free Adam (Kokoro am_adam), 1:40. 58 scenes. Ready to draw.
 
 In this town, every minute you're late, you get one year older.
 

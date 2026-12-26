@@ -12,7 +12,7 @@ make multiple parts until it loses enough engagement".
 6. 05_battery - script written
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
-`provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 0.98, `kokoro_pitch` 1.5 (similarity to the old Adam 0.88).
+`provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
 ghosting and crush_sign keep their ElevenLabs recordings. Do not swap to any other voice without asking.
 
 ## Ideas, no script yet
