@@ -71,6 +71,13 @@ PROPS = {
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
+    # finish your lunch (2026-12-26)
+    "fork":         dict(size=(0.62, 2.1, 0.12), hand=True),
+    "bell":         dict(size=(1.1, 1.1, 1.6), hand=True, hold_rot=(90.0, 0.0, 0.0), grip=(0.0, 1.2, -1.75)),
+    "pea":          dict(size=(2.2, 2.2, 0.65)),
+    "school_bell":  dict(size=(2.2, 0.6, 2.2)),
+    "lunch_table":  dict(size=(9.4, 2.4, 3.05)),         # bench on the -y side: seats table1-3 (SEATS cafeteria)
+    "chess_set":    dict(size=(2.6, 2.2, 3.2)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
@@ -90,6 +97,8 @@ SEATS = {
     "school_front": {"bench": (30.0, 3.9, 0.0, 1.6)},
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
+    "cafeteria": {"table1": (-3.2, -2.1, 0.0, 1.55), "table2": (0.0, -2.1, 0.0, 1.55),   # a lunch_table at (0, 0)
+                  "table3": (3.2, -2.1, 0.0, 1.55)},
 }
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66
 

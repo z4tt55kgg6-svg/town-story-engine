@@ -606,12 +606,65 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+def fork(k):
+    k.box((0.2, 1.3, 0.1), (0, -0.55, 0.06), "#cbd5e1", rough=0.2, bevel=0.04)
+    k.box((0.62, 0.3, 0.1), (0, 0.2, 0.06), "#cbd5e1", rough=0.2, bevel=0.04)
+    for x in (-0.24, 0.0, 0.24):
+        k.box((0.11, 0.65, 0.09), (x, 0.62, 0.06), "#cbd5e1", rough=0.2, bevel=0.03)
+
+
+def pea(k):                                                  # one lonely pea on a plate
+    k.cyl(1.0, 0.1, (0, 0, 0.05), "#f8fafc", r2=1.1, sides=32, rough=0.4)
+    k.cyl(0.72, 0.03, (0, 0, 0.11), "#dbeafe", sides=32, bevel=0.0)
+    k.sphere(0.27, (0, 0, 0.37), "#5cc53a", rough=0.25)
+    k.sphere(0.06, (-0.08, 0.2, 0.5), "#e9ffe0", rough=0.2)
+
+
+def bell(k):                                                 # hand bell (dinner bell)
+    k.cyl(0.09, 0.6, (0, 0, 1.15), "#7c4a22", bevel=0.03)
+    k.sphere(0.14, (0, 0, 1.5), "#7c4a22")
+    k.cyl(0.5, 0.75, (0, 0, 0.45), "#facc15", r2=0.24, sides=24, rough=0.2, bevel=0.04)
+    k.torus(0.5, 0.07, (0, 0, 0.1), "#eab308", rough=0.2)
+    k.sphere(0.13, (0, 0, 0.02), "#92400e")
+
+
+def school_bell(k):                                          # round red alarm bell, faces +y
+    k.box((2.2, 0.25, 2.2), (0, -0.25, 1.1), "#94a3b8", bevel=0.08)
+    k.cyl(0.95, 0.35, (0, 0, 1.1), "#dc2626", rot=(90, 0, 0), sides=32, rough=0.25, bevel=0.1)
+    k.cyl(0.22, 0.2, (0, 0.24, 1.1), "#f8fafc", rot=(90, 0, 0), bevel=0.03)
+    k.box((0.16, 0.2, 0.7), (1.05, 0.1, 0.35), "#334155", rot=(0, 30, 0), bevel=0.03)
+
+
+def lunch_table(k):                                          # cafeteria table; the bench is on the -y side
+    k.box((9.4, 2.4, 0.25), (0, 0, 2.93), "#4fc3f7", bevel=0.08)
+    k.box((9.46, 2.46, 0.1), (0, 0, 2.9), "#f8fafc", bevel=0.03)
+    for x in (-3.2, 3.2):
+        k.box((0.25, 1.6, 2.8), (x, 0, 1.4), "#94a3b8", bevel=0.05)
+        k.box((0.2, 0.8, 1.4), (x, -2.2, 0.7), "#94a3b8", bevel=0.05)
+    k.box((9.4, 1.1, 0.2), (0, -2.2, 1.45), "#0ea5e9", bevel=0.07)
+
+
+def chess_set(k):                                            # small table with a chess board and pieces
+    k.box((2.6, 2.2, 0.2), (0, 0, 2.5), "#a16207", bevel=0.05)
+    k.cyl(0.25, 2.4, (0, 0, 1.2), "#78350f")
+    k.cyl(0.8, 0.15, (0, 0, 0.08), "#78350f")
+    for i in range(6):
+        for j in range(6):
+            k.box((0.3, 0.3, 0.05), (-0.75 + i * 0.3, -0.75 + j * 0.3, 2.63),
+                  "#fff7e0" if (i + j) % 2 else "#1f2937", bevel=0.0)
+    for x, y, c, h in ((-0.75, -0.75, "#fff7e0", 0.7), (-0.15, -0.75, "#fff7e0", 0.5), (0.45, -0.45, "#fff7e0", 0.5),
+                       (0.75, 0.75, "#111827", 0.7), (0.15, 0.75, "#111827", 0.5), (-0.45, 0.45, "#111827", 0.5)):
+        k.cyl(0.13, h, (x, y, 2.65 + h / 2), c, r2=0.07, bevel=0.02)
+        k.sphere(0.11, (x, y, 2.68 + h), c)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon "
+    "fork pea bell school_bell lunch_table chess_set").split()}
 
 
 def build(name, parent=None):

@@ -682,6 +682,7 @@ class Scene:
         return dict(name=self.name, fps=fps, set=self.set, frames=frames, **extra, joint_order=JOINT_ORDER,
                     actors={a.name: a.avatar for a in self.actors},
                     captions=self.captions, effects=self.effects, props=self.props, events=self.events(),
+                    sauce=[a.name for a in self.actors if getattr(a, "sauce", False)],
                     held={a.name: a.held for a in self.actors if getattr(a, "held", None)})
 
     def collisions(self, fps=12, shrink=0.35, min_overlap=0.25, skip_extras=True):

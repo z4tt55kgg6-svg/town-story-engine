@@ -1276,7 +1276,11 @@ def prop(p, fps=24):
             pz = key[4] if len(key) > 4 else z
             pitch = key[5] if len(key) > 5 else 0.0
             r.location = (px, py, pz)
-            r.rotation_euler = (math.radians(pitch), 0, math.radians(pyaw))
+            spin = key[7] if len(key) > 7 else 0.0            # 8th value: roll like a wheel (about local y)
+            r.rotation_euler = (math.radians(pitch), math.radians(spin), math.radians(pyaw))
+            if p.get("pivot") and (spin or pitch):            # turn about the creature's centre, not its feet
+                h_ = Vector((0, 0, p["pivot"] * (key[6] if len(key) > 6 else p.get("scale", 1.0))))
+                r.location = Vector((px, py, pz)) + h_ - r.rotation_euler.to_matrix() @ h_
             f = int(round(t * fps)) + 1
             r.keyframe_insert("location", frame=f)
             r.keyframe_insert("rotation_euler", frame=f)
@@ -1296,7 +1300,7 @@ def prop(p, fps=24):
         if p.get("kind") == "turkey" and p.get("path"):
             sc = p.get("scale", 1.0) * (p.get("size_mult", 1.0))
             MOVERS.append(dict(objs=_all_children(r), keys=[(k[0], k[1], k[2], k[4] if len(k) > 4 else z)
-                                                             for k in p["path"]], half=(1.6 * sc, 1.6 * sc, 1.9 * sc),
+                                                             for k in p["path"]], half=tuple(v * sc for v in p.get("half", (1.6, 1.6, 1.9))),
                                vis=p.get("vis")))
         if p.get("vis") and p.get("kind") != "turkey":   # timed visibility keys (turkeys: per-frame, see MOVERS)
             obs = _all_children(r)

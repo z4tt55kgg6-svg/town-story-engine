@@ -111,14 +111,18 @@ def _creatures(S, t):
         for a, b in zip(ks, ks[1:]):
             if a[0] <= t <= b[0]:
                 u = (t - a[0]) / max(1e-6, b[0] - a[0])
-                cur = tuple(a[i] + (b[i] - a[i]) * u for i in range(5)) if len(a) > 4 else a
+                cur = tuple(a[i] + (b[i] - a[i]) * u for i in range(min(len(a), 7))) if len(a) > 4 else a
                 break
             if t > b[0]:
                 cur = b
         x, y = cur[1], cur[2]
         z = cur[4] if len(cur) > 4 else 0.0
         sc = p.get("scale", 1.0)
+        if len(cur) > 6:
+            sc = cur[6]
         h = (1.1 * sc, 1.1 * sc, 3.2 * sc)
+        if p.get("half"):
+            h = tuple(v * sc * k for v, k in zip(p["half"], (1, 1, 2)))
         out.append((p.get("style", "turkey"), [x - h[0], y - h[1], z], [x + h[0], y + h[1], z + h[2]]))
     return out
 
@@ -260,7 +264,7 @@ def check(S, fps=12):
         if not crs:
             continue
         for a in S.actors:
-            if not a.visible_at(t):
+            if not a.visible_at(t) or any(n == a.name and g0 <= t <= g1 for n, g0, g1 in getattr(S, "gulps", [])):
                 continue
             bb = a.bounds(t, hair=0.0)
             lo, hi = [v + 0.35 for v in bb["min"]], [v - 0.35 for v in bb["max"]]

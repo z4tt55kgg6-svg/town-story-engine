@@ -41,7 +41,8 @@
     "held:pizza_box_open",
     "prop:pizza_box_open",
     "held:pizza_slice",
-    "set:maze_exit"
+    "set:maze_exit",
+    "creature:pizza"
    ]
   },
   {
@@ -119,7 +120,9 @@
    "need": [
     "prop:cookie jar",
     "prop:cookies",
-    "held:cookie"
+    "held:cookie",
+    "creature:cookie",
+    "prop:cookie"
    ]
   },
   {
@@ -477,7 +480,8 @@
     "eating"
    ],
    "need": [
-    "verb:eat"
+    "verb:eat",
+    "verb:gulped"
    ]
   },
   {
@@ -576,7 +580,8 @@
    ],
    "need": [
     "bug:antennae",
-    "verb:pop"
+    "verb:pop",
+    "verb:burst"
    ]
   },
   {
@@ -994,6 +999,84 @@
     "verb:rock_race",
     "verb:run",
     "prop:finish_ribbon"
+   ]
+  },
+  {
+   "words": [
+    "meatball"
+   ],
+   "need": [
+    "creature:meatball"
+   ]
+  },
+  {
+   "words": [
+    "sandwich"
+   ],
+   "need": [
+    "creature:sandwich"
+   ]
+  },
+  {
+   "words": [
+    "pudding"
+   ],
+   "need": [
+    "creature:pudding"
+   ]
+  },
+  {
+   "words": [
+    "fork",
+    "forks"
+   ],
+   "need": [
+    "held:fork"
+   ]
+  },
+  {
+   "words": [
+    "pea"
+   ],
+   "need": [
+    "prop:pea"
+   ]
+  },
+  {
+   "words": [
+    "bell"
+   ],
+   "need": [
+    "held:bell",
+    "prop:bell",
+    "prop:school_bell"
+   ]
+  },
+  {
+   "words": [
+    "sauce"
+   ],
+   "need": [
+    "verb:sauce"
+   ]
+  },
+  {
+   "words": [
+    "swallowed",
+    "gulp",
+    "swallow"
+   ],
+   "need": [
+    "verb:gulped"
+   ]
+  },
+  {
+   "words": [
+    "chess"
+   ],
+   "need": [
+    "prop:chess",
+    "prop:chess_set"
    ]
   }
  ]

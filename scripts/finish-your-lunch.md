@@ -1,5 +1,5 @@
 # Finish Your LUNCH
-length: about 2 min 20 s | words: 564
+length: 2 min 10 s | words: 564
 rule: If you don't finish lunch, lunch finishes you.
 loophole: food can't eat anyone who shares it -> the whole town shares the giant meatball
 cast: I (Leo = red), best friend Mia (mia), Mom (mom), lunch lady (lunchlady), principal, mayor, Theo, Zoe, Mr. Meatball (creature "meatball")
@@ -33,5 +33,5 @@ But there was still one bite left. The bell was about to ring. Everybody looked 
 
 The whole town cheered. Then the lunch lady smiled and rang the bell. "Who's ready for dessert?" Behind her, the pudding blinked.
 
-## Still to build
-Forks, a pea, sauce splats and the bell. Food monsters are done: meatball, cookie, pizza, sandwich, pudding (bounce/render/creatures.py).
+## Built for this video
+Food monsters (meatball, cookie, pizza, sandwich, pudding), fork, pea, bells, lunch table, chess set, sauce splats, rolling and gulping. Staging: finish-your-lunch.plan.json.

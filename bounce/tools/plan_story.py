@@ -233,6 +233,42 @@ def _turkey_keys(start, legs, pecks, dur, speed=5.5, z0=0.0):
     return keys
 
 
+SOLID = {"meatball": (1.05, 2.25), "cookie": (1.3, 2.8), "pizza": (1.4, 3.1), "sandwich": (1.3, 2.4),
+         "pudding": (1.2, 1.8)}         # food creatures: half width, height at scale 1 (checks, line of sight)
+
+
+def _roll_keys(tk, legs, dur, z0):
+    """A ball rolling along its legs [(t, x, y)] at tk["speed"], always finishing upright. It turns like a wheel
+    toward the side it travels to while its face keeps looking along the start yaw, so the face stays on camera.
+    -> keys (t, x, y, yaw, z, pitch, scale, spin); every key also carries a small squash-free idle bob."""
+    x, y, yaw = (tk.get("at") or [0, 0, 0])[:3]
+    sc, speed = tk.get("scale", 1.0), tk.get("speed", 9.0)
+    plan, cx, cy, ct = [], x, y, 0.0
+    for (t, x1, y1) in legs:
+        ts = max(t, ct)
+        d = max(1e-6, math.hypot(x1 - cx, y1 - cy))
+        lat = (x1 - cx) * math.cos(math.radians(yaw)) + (y1 - cy) * math.sin(math.radians(yaw))
+        turns = max(1, round(d / (2 * math.pi * 1.12 * sc))) if d > 2.0 else 0
+        plan.append((ts, ts + d / speed, cx, cy, x1, y1, 360.0 * turns * (1 if lat >= 0 else -1)))
+        cx, cy, ct = x1, y1, ts + d / speed
+    keys = []
+    for i in range(int(dur * 24) + 2):
+        t, px, py, z, spin = i / 24.0, x, y, 0.0, 0.0
+        moving = False
+        for (a, b_, x0, y0, x1, y1, deg) in plan:
+            if t >= b_:
+                px, py = x1, y1
+            elif t >= a:
+                u = (t - a) / (b_ - a)
+                px, py, spin, moving = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u, deg * u, True
+                z = 0.12 * sc * abs(math.sin((t - a) * 9))
+                break
+        if not moving:
+            spin = 3.0 * math.sin(t * 6.0)
+        keys.append((t, px, py, yaw, z + z0, 0.0, sc, spin))
+    return keys
+
+
 def add_turkeys(S, b, at, actors):
     """beat["turkeys"]: [{"id": "t1", "at": [x, y, yaw] or actor name, "show": "w3" (default 0), "hide": "w9",
     "walk": [["w4", x, y], ...], "pecks": ["w12"], "scale": 1.0}] -> animated turkey props.
@@ -254,6 +290,9 @@ def add_turkeys(S, b, at, actors):
         legs = [(at(w[0]), w[1], w[2]) for w in tk.get("walk", [])]
         keys = _turkey_keys((0.0, x, y, yaw), legs, [at(p) for p in tk.get("pecks", [])], S.duration,
                             speed=tk.get("speed", 5.5), z0=tk.get("z", 0.0))
+        kind = str(tk.get("style", "turkey")).partition(":")[0]
+        if tk.get("roll"):                           # "roll": true = a rolling ball (the giant meatball)
+            keys = _roll_keys(tk, legs, S.duration, tk.get("z", 0.0))
         if tk.get("trail") in actors:                # glued to an actor's path (e.g. the person who poofed)
             src = actors[tk["trail"]]
             keys = [(t, src.value("root.x", t), src.value("root.y", t), src.value("root.yaw", t), z, pt)
@@ -276,11 +315,27 @@ def add_turkeys(S, b, at, actors):
                         return va + (vb - va) * u
                 return ks[-1][1]
             base = tk.get("scale", 1.0)
-            keys = [(t, x_, y_, yw, (_lerp(zk, t, z) if zk else z) + hov * math.sin(t * 2 * math.pi * 1.4), pt,
-                     base * _lerp(sk, t, 1.0))
-                    for (t, x_, y_, yw, z, pt) in keys]
-        S.props.append(dict(kind="turkey", pos=(x, y, 0.0), yaw=yaw, scale=tk.get("scale", 1.0), path=keys,
-                            vis=vis, style=tk.get("style", "turkey")))
+            keys = [(k[0], k[1], k[2], k[3], (_lerp(zk, k[0], k[4]) if zk else k[4])
+                     + hov * math.sin(k[0] * 2 * math.pi * 1.4), k[5], base * _lerp(sk, k[0], 1.0)) + tuple(k[7:])
+                    for k in keys]
+        extra = {}
+        if kind in SOLID:
+            hw, ht = SOLID[kind]
+            extra = dict(half=(hw, hw, ht / 2), pivot=ht / 2)
+        # "faces": [["w0", "asleep"], ["w4", ""], ["w9", "open"]]: swap the creature's face on cues
+        faces = [(at(w), f) for w, f in tk.get("faces", [])]
+        if not faces:
+            variants = [(tk.get("style", "turkey"), vis)]
+        else:
+            faces[0] = (0.0, faces[0][1])
+            alive = lambda t: [v for tv, v in vis if tv <= t][-1]  # noqa: E731
+            cuts = sorted({t for t, _f in faces} | {tv for tv, _v in vis})
+            face_at = lambda t: [f for tf, f in faces if tf <= t][-1]  # noqa: E731
+            variants = [(kind + (":" + f if f else ""), [[t, bool(alive(t) and face_at(t) == f)] for t in cuts])
+                        for f in sorted({f for _t, f in faces})]
+        for style, v_ in variants:
+            S.props.append(dict(kind="turkey", pos=(x, y, 0.0), yaw=yaw, scale=tk.get("scale", 1.0), path=keys,
+                                vis=v_, style=style, **extra))
         out[tk["id"]] = (x, y)
     return out
 
@@ -747,6 +802,37 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="whoosh", gain=0.5)
         elif verb == "land":
             fly_to(a, t, 0.0, d.get("dur", 0.45))
+        elif verb == "gulped":                       # {"to": [x, y, z]}: sucked into a giant mouth, then gone
+            gx, gy, gz = d["to"]
+            d_ = d.get("dur", 0.28)
+            t0_ = max(0.0, t - d_)
+            a.move(t0_, d_, {"root.x": gx, "root.y": gy, "root.z": gz, "torso.pitch": -25}, ease="in")
+            a.show(t, False)
+            if not hasattr(S, "gulps"):
+                S.gulps = []
+            S.gulps.append((a.name, t0_ - 0.5, t + 0.1))
+            S.effect(t0_, "sfx", name="whoosh", gain=0.5)
+            S.effect(t, "sfx", name="boing", gain=0.7)
+            S.effect(t + 0.04, "sfx", name="thud", gain=0.6)
+            reactions.append((t0_, a))
+        elif verb == "burst":                        # {"from": [x, y, z], "to": [x, y]}: pops out of a creature
+            a.visible = [(0.0, False), (t, True)]
+            fx_, fy_, fz_ = d["from"]
+            d_ = d.get("dur", 0.4)
+            a.move(max(0.0, t - 0.05), 0.02, {"root.x": fx_, "root.y": fy_, "root.z": fz_}, ease="linear")
+            a.move(t, d_, {"root.x": d["to"][0], "root.y": d["to"][1]}, ease="out")
+            a.move(t, d_ * 0.45, {"root.z": fz_ + 2.0}, ease="out")
+            a.move(t + d_ * 0.45, d_ * 0.55, {"root.z": 0.0}, ease="in")
+            if not hasattr(S, "gulps"):
+                S.gulps = []
+            S.gulps.append((a.name, 0.0, t + d_ + 0.05))
+            S.effect(t, "sfx", name="boing", gain=0.8)
+            S.effect(t, "sparkle", pos=(fx_, fy_, fz_ + 3), n=4, area=1.4)
+            S.effect(t + d_, "dust", pos=(d["to"][0], d["to"][1], 0.0), n=8, spread=1.8)
+            reactions.append((t, a))
+        elif verb == "sauce":                        # tomato sauce splats all over the person (from "at")
+            a.sauce = True
+            bug_to(a, t, 1.0, 0.02)
         elif verb == "hide":
             a.show(t, False)
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears
@@ -880,7 +966,7 @@ def build_beat(plan, i):
             for daz in (0, 45, -45, 90, -90, 135, -135):      # auto-rotate until no cast member blocks the lens
                 c = C.shot(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
                            az=base_az + daz, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
-                           follow=sh.get("follow", False), pose_t=at(sh["pose_at"]) if "pose_at" in sh else None,
+                           follow=sh.get("follow", False), width=sh.get("width"), pose_t=at(sh["pose_at"]) if "pose_at" in sh else None,
                            world_az=sh.get("world_az", False))
                 if not others or not _blocked(S, t, others):
                     break
@@ -889,7 +975,7 @@ def build_beat(plan, i):
             if c is None:
                 c = C.shot(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
                            az=base_az, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
-                           follow=sh.get("follow", False), world_az=sh.get("world_az", False))
+                           follow=sh.get("follow", False), width=sh.get("width"), world_az=sh.get("world_az", False))
             if "kick" in sh:
                 C.kick(c, at(sh["kick"]))
             if "punch" in sh:

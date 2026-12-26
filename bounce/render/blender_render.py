@@ -62,7 +62,7 @@ scene.render.resolution_x, scene.render.resolution_y = RES
 scene.render.resolution_percentage = 100
 scene.render.fps = data["fps"]
 scene.frame_start, scene.frame_end = 1, len(frames)
-if FR:
+if FR and "-" in FR:
     a, b = FR.split("-")
     scene.frame_start, scene.frame_end = int(a), int(b)
 ee = scene.eevee
@@ -202,6 +202,11 @@ def _bug_kit(aname, rig):
     for p in me.polygons:
         p.use_smooth = True
     me.materials.append(spot_m)
+    sauce = aname in data.get("sauce", ())                         # tomato sauce splats instead of cooties
+    if sauce:
+        me.materials.clear()
+        me.materials.append(bsets.mat("sauce", "#d62718", 0.2))
+        dark_m = bsets.mat("sauce_dk", "#a81c10", 0.2)
     spots = []
     plan = [("Left Arm", 0.00, 0.40, 8), ("Torso", 0.25, 0.70, 10), ("Right Arm", 0.40, 0.80, 7),
             ("Left Leg", 0.50, 0.85, 5), ("Right Leg", 0.55, 0.90, 5), ("Head", 0.70, 1.00, 6)]
@@ -221,7 +226,7 @@ def _bug_kit(aname, rig):
             fx, fy = rng.uniform(0.15, 0.85), rng.uniform(0.15, 0.85)
             x = lo.x + (hi.x - lo.x) * fx
             y = lo.y + (hi.y - lo.y) * fy
-            r = rng.uniform(0.11, 0.2) * (0.8 if part == "Head" else 1.0)
+            r = rng.uniform(0.11, 0.2) * (0.8 if part == "Head" else 1.0) * (1.9 if sauce else 1.0)
             sc = [r, r, r]
             if face in ("front", "front_side"):
                 y, sc[1] = hi.y + 0.01, r * 0.3
@@ -639,5 +644,11 @@ os.makedirs(outdir, exist_ok=True)
 scene.render.filepath = os.path.join(outdir, "")
 scene.render.use_file_extension = True
 print("LOOK", LOOK["name"], "quality", QUALITY, "dof", "auto" if DOF == 0 else DOF)
-bpy.ops.render.render(animation=True)
+if FR and "-" not in FR:                # --frames 3,17,40 = just these stills
+    for f in (int(v) for v in FR.split(",")):
+        scene.frame_set(f)
+        scene.render.filepath = os.path.join(outdir, "%04d.png" % f)
+        bpy.ops.render.render(write_still=True)
+else:
+    bpy.ops.render.render(animation=True)
 print("RENDERED", scene.frame_start, scene.frame_end, "->", outdir)

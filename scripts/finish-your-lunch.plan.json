@@ -1,0 +1,6562 @@
+{
+ "cast": {
+  "leo": "red",
+  "lady": "lunchlady",
+  "sub": "gary",
+  "lead": "dad",
+  "jaxx": "milo",
+  "dexx": "dex",
+  "ivyy": "ivy",
+  "mia": "mia",
+  "jax": "jax",
+  "nora": "nora",
+  "theo": "theo",
+  "zoe": "zoe",
+  "teacher": "teacher",
+  "principal": "principal",
+  "mayor": "mayor",
+  "mom": "mom",
+  "grandma": "grandma",
+  "kai": "kai",
+  "ben": "ben",
+  "lily": "lily",
+  "tess": "tess",
+  "rosa": "rosa"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, if you don't finish lunch, lunch finishes you.",
+   "set": "cafeteria",
+   "place": {
+    "kai": [
+     -5,
+     3.4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      4,
+      3.4
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w6",
+     "yaw": 10
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w7+0.2"
+    },
+    {
+     "who": "kai",
+     "do": "gulped",
+     "at": "w9+0.2",
+     "to": [
+      4.2,
+      1.6,
+      1.2
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      -13,
+      -0.6,
+      0
+     ],
+     "scale": 2.5,
+     "roll": true,
+     "walk": [
+      [
+       0,
+       3.6,
+       -0.6
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w9+0.2",
+       ""
+      ]
+     ],
+     "speed": 8.5
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      3.6,
+      -0.6,
+      0
+     ],
+     "size": [
+      6,
+      5,
+      5.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "az": 40,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w6+0.2",
+     "on": [
+      "kai",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    },
+    {
+     "at": "w8",
+     "on": "prop:f",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "kick": "w9+0.2",
+     "width": 0.82
+    }
+   ]
+  },
+  {
+   "text": "Jax left one cookie. The cookie ate Jax.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     -2.6,
+     3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "at": "w4",
+     "yaw": -35
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "gulped",
+     "at": "w6+0.15",
+     "to": [
+      2.0,
+      2.4,
+      1.6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "cookie",
+     "name": "cookies",
+     "pos": [
+      0.4,
+      0.6,
+      3.05
+     ],
+     "scale": 2.2,
+     "hide": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "ck",
+     "style": "cookie",
+     "at": [
+      6.5,
+      3.2,
+      0
+     ],
+     "scale": 1.7,
+     "roll": true,
+     "walk": [
+      [
+       "w4+0.1",
+       2.4,
+       2.9
+      ]
+     ],
+     "faces": [
+      [
+       "w4",
+       "open"
+      ],
+      [
+       "w6+0.15",
+       ""
+      ]
+     ],
+     "show": "w4",
+     "speed": 9
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      2.4,
+      2.9,
+      0
+     ],
+     "size": [
+      4.4,
+      1.4,
+      4.7
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "prop:cookies"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    },
+    {
+     "at": "w2",
+     "on": "prop:cookies",
+     "size": "medium",
+     "az": 0,
+     "height": "high"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "jax",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w6+0.15",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "Nora skipped her pizza. The pizza ordered Nora.",
+   "set": "cafeteria",
+   "place": {
+    "nora": [
+     2.6,
+     3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "sus"
+    },
+    {
+     "who": "nora",
+     "do": "turn",
+     "at": "w4",
+     "yaw": 35
+    },
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "gulped",
+     "at": "w6+0.2",
+     "to": [
+      -1.8,
+      2.4,
+      2.2
+     ]
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      -0.6,
+      0.4,
+      3.05
+     ],
+     "scale": 1.5,
+     "hide": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pz",
+     "style": "pizza",
+     "at": [
+      -6.5,
+      3.2,
+      0
+     ],
+     "scale": 1.6,
+     "show": "w4",
+     "walk": [
+      [
+       "w4+0.1",
+       -2.4,
+       2.9
+      ]
+     ],
+     "speed": 9,
+     "faces": [
+      [
+       "w4",
+       "open"
+      ],
+      [
+       "w6+0.2",
+       ""
+      ]
+     ],
+     "face_yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      -2.4,
+      2.9,
+      0
+     ],
+     "size": [
+      4.4,
+      1.4,
+      5
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "prop:pizza"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    },
+    {
+     "at": "w2",
+     "on": "prop:pizza",
+     "size": "medium",
+     "az": 0,
+     "height": "high"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "nora",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w6+0.2",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "Our math teacher said he wasn't hungry. His sandwich was.",
+   "set": "cafeteria",
+   "place": {
+    "teacher": [
+     -2.4,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug",
+     "face": "talk"
+    },
+    {
+     "who": "teacher",
+     "do": "turn",
+     "at": "w7",
+     "yaw": -30
+    },
+    {
+     "who": "teacher",
+     "do": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "teacher",
+     "do": "gulped",
+     "at": "w9+0.15",
+     "to": [
+      1.8,
+      2.6,
+      1.2
+     ]
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "turkeys": [
+    {
+     "id": "sw",
+     "style": "sandwich",
+     "at": [
+      2.2,
+      3.1,
+      0
+     ],
+     "scale": 1.35,
+     "scale_keys": [
+      [
+       "w0",
+       0.55
+      ],
+      [
+       "w7",
+       0.55
+      ],
+      [
+       "w8",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      2.2,
+      3.1,
+      0
+     ],
+     "size": [
+      3.4,
+      2,
+      3.3
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "close",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "teacher",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    },
+    {
+     "at": "w8",
+     "on": [
+      "teacher",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w9+0.15",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "Nobody gets a warning. The bell rings, and if there's food left on your tray, it wakes up.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -3.2,
+     -2.1,
+     0
+    ],
+    "lily": [
+     3.2,
+     -2.1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "sit",
+     "at": 0,
+     "on": "table1"
+    },
+    {
+     "who": "lily",
+     "do": "sit",
+     "at": 0,
+     "on": "table3"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w16"
+    },
+    {
+     "who": "lily",
+     "do": "shock",
+     "at": "w16"
+    },
+    {
+     "who": "ben",
+     "do": "sfx",
+     "at": "w5",
+     "name": "ding",
+     "gain": 0.9
+    },
+    {
+     "who": "ben",
+     "do": "sfx",
+     "at": "w6",
+     "name": "ding",
+     "gain": 0.9
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "school_bell",
+     "name": "bell",
+     "pos": [
+      -8,
+      1,
+      6.0
+     ],
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -8,
+       1,
+       0,
+       6.0
+      ],
+      [
+       "w4+0.2+0.00",
+       -8,
+       1,
+       -9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.08",
+       -8,
+       1,
+       9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.16",
+       -8,
+       1,
+       -9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.24",
+       -8,
+       1,
+       9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.32",
+       -8,
+       1,
+       -9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.40",
+       -8,
+       1,
+       9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.48",
+       -8,
+       1,
+       -9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.56",
+       -8,
+       1,
+       9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.64",
+       -8,
+       1,
+       -9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.72",
+       -8,
+       1,
+       9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.80",
+       -8,
+       1,
+       -9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.88",
+       -8,
+       1,
+       9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+0.96",
+       -8,
+       1,
+       -9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+1.04",
+       -8,
+       1,
+       9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+1.12",
+       -8,
+       1,
+       -9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+1.20",
+       -8,
+       1,
+       9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+1.28",
+       -8,
+       1,
+       -9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+1.36",
+       -8,
+       1,
+       9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+1.44",
+       -8,
+       1,
+       -9,
+       6.0,
+       0
+      ],
+      [
+       "w4+0.2+1.52",
+       -8,
+       1,
+       9,
+       6.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      0,
+      0,
+      3.05
+     ],
+     "scale": 1.25
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "sw",
+     "style": "sandwich",
+     "at": [
+      0,
+      0.1,
+      0
+     ],
+     "scale": 0.55,
+     "z": 3.25,
+     "show": "w15"
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      0.1,
+      3.1
+     ],
+     "size": [
+      2.4,
+      2,
+      2.0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "lily"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:bell",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "prop:tray",
+     "size": "medium",
+     "az": 12,
+     "height": "high"
+    },
+    {
+     "at": "w14",
+     "on": "prop:f",
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "kick": "w16"
+    }
+   ]
+  },
+  {
+   "text": "That's why kids here don't chew.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -3.2,
+     -2.1,
+     0
+    ],
+    "lily": [
+     3.2,
+     -2.1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "sit",
+     "at": 0,
+     "on": "table1"
+    },
+    {
+     "who": "lily",
+     "do": "sit",
+     "at": 0,
+     "on": "table3"
+    },
+    {
+     "who": "ben",
+     "do": "eat",
+     "at": 0.35,
+     "item": "cookie"
+    },
+    {
+     "who": "lily",
+     "do": "eat",
+     "at": 0.35,
+     "item": "pizza_slice"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -2.4,
+      0.2,
+      3.05
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2.4,
+      0.2,
+      3.05
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "lily"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "lily",
+     "size": "close",
+     "az": 15,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "Theo finishes lunch in four seconds.",
+   "set": "cafeteria",
+   "place": {
+    "theo": [
+     0,
+     -2.1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "sit",
+     "at": 0,
+     "on": "table2"
+    },
+    {
+     "who": "theo",
+     "do": "eat",
+     "at": 0.35,
+     "item": "pizza_slice",
+     "until": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w4+0.1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -1.8,
+      0.2,
+      3.05
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "4 SECONDS",
+     "over": "theo",
+     "show": "w4",
+     "z": 6.0,
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": "theo",
+     "size": "close",
+     "az": -15,
+     "height": "chest",
+     "punch": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Zoe eats hers on the way to school.",
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": 0,
+     "to": [
+      9,
+      0.5
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "eat",
+     "at": 0.1,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "bus": "w5",
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "az": 45,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "zoe",
+     "size": "wide",
+     "az": 50,
+     "height": "chest",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "And me? I'm Leo, the slowest eater in school.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     -2.1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "table2"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w4",
+     "item": "fork"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -2,
+      0.2,
+      3.05
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2,
+      0.2,
+      3.05
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
+     "az": -15,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "One pea takes me nine minutes.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     -2.1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "table2"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "pea",
+     "name": "pea",
+     "pos": [
+      0,
+      0.3,
+      3.05
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "9 MINUTES",
+     "over": "leo",
+     "show": "w4",
+     "z": 6.0,
+     "size": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pea",
+     "size": "medium",
+     "az": 10,
+     "height": "high"
+    },
+    {
+     "at": "w2",
+     "on": [
+      "leo",
+      "prop:pea"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My best friend Mia always waits for me. Every single day, she stays until my very last bite.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -3.2,
+     -2.1,
+     0
+    ],
+    "mia": [
+     3.2,
+     -2.1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "table1"
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": 0,
+     "on": "table3"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": "w8",
+     "item": "cookie"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w8",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    1,
+    2
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -2.6,
+      0.2,
+      3.05
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2.4,
+      0.2,
+      3.05
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "group",
+     "az": 18,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w13",
+     "on": "leo",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "She even gives me half her cookie.",
+   "set": "cafeteria",
+   "place": {
+    "mia": [
+     -1.7,
+     3,
+     -60
+    ],
+    "leo": [
+     1.7,
+     3,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "give",
+     "at": "w4",
+     "to": "leo",
+     "item": "cookie"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "az": -50,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "The lunch lady saw us and whispered, \"Food can't eat you if you share it.\"",
+   "set": "cafeteria",
+   "place": {
+    "lady": [
+     0,
+     2.2,
+     0
+    ],
+    "leo": [
+     -4,
+     3.8,
+     -20
+    ],
+    "mia": [
+     4,
+     3.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "look",
+     "at": "w3",
+     "turn": 25
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": "w6",
+     "pose": "think",
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "lady",
+     "do": "point",
+     "at": "w11",
+     "xy": [
+      3,
+      8
+     ],
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "not_shown": {
+    "eat": "it is a warning, nobody is eaten here"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "lady",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "lady",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w10",
+     "on": "lady",
+     "size": "xclose",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w12",
+     "on": [
+      "leo",
+      "lady",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I thought that was just manners.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2,
+     3,
+     0
+    ],
+    "mia": [
+     2,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "face": "smug"
+    },
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "Then came Meatball Monday. One meatball, bigger than a bus.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -3.4,
+     6,
+     30
+    ],
+    "mia": [
+     3.4,
+     6,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w2",
+     "name": "thud",
+     "gain": 1.0
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -0.6,
+      0
+     ],
+     "scale": 3.6,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       "asleep"
+      ]
+     ],
+     "z_keys": [
+      [
+       "w0",
+       14
+      ],
+      [
+       "w1",
+       14
+      ],
+      [
+       "w2",
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      8,
+      7,
+      8.2
+     ]
+    }
+   ],
+   "not_shown": {
+    "bus": "size comparison"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:f",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w2",
+     "width": 0.72
+    },
+    {
+     "at": "w4",
+     "on": "prop:f",
+     "size": "group",
+     "az": 18,
+     "height": "ground",
+     "width": 0.82
+    },
+    {
+     "at": "w7",
+     "on": [
+      "leo",
+      "prop:f",
+      "mia"
+     ],
+     "size": "group",
+     "az": -14,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "It was lunch for the whole school. Everybody stared at it. Everybody thought somebody else would eat it. So nobody did.",
+   "set": "cafeteria",
+   "place": {
+    "jaxx": [
+     -7,
+     5,
+     -20
+    ],
+    "tess": [
+     -2.8,
+     6.5,
+     -10
+    ],
+    "leo": [
+     2.8,
+     6.5,
+     10
+    ],
+    "mia": [
+     5.6,
+     5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      0,
+      0
+     ]
+    },
+    {
+     "who": "jaxx",
+     "do": "pose",
+     "at": "w14",
+     "pose": "shrug",
+     "face": "sus"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w15",
+     "pose": "think"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w17",
+     "pose": "shrug"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w10",
+     "turn": 30
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w13",
+     "turn": -30
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -0.6,
+      0
+     ],
+     "scale": 3.6,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       "asleep"
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      0,
+      2,
+      0
+     ],
+     "size": [
+      14,
+      8,
+      8.2
+     ]
+    }
+   ],
+   "not_shown": {
+    "eat": "the joke is that nobody eats it"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:all",
+     "size": "group",
+     "az": 0,
+     "height": "high",
+     "width": 0.82
+    },
+    {
+     "at": "w7",
+     "on": [
+      "jaxx",
+      "tess"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w18",
+     "on": "prop:all",
+     "size": "group",
+     "az": 15,
+     "height": "chest",
+     "width": 0.82
+    }
+   ]
+  },
+  {
+   "text": "Then the bell rang. I'd had one bite.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     6.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w2",
+     "name": "ding",
+     "gain": 1.0
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w3",
+     "name": "ding",
+     "gain": 1.0
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w4+0.3"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "school_bell",
+     "name": "bell",
+     "pos": [
+      -9,
+      1,
+      6
+     ],
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -9,
+       1,
+       0,
+       6
+      ],
+      [
+       "w1+0.00",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+0.08",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w1+0.16",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+0.24",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w1+0.32",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+0.40",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w1+0.48",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+0.56",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w1+0.64",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+0.72",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w1+0.80",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+0.88",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w1+0.96",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+1.04",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w1+1.12",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+1.20",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w1+1.28",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+1.36",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w1+1.44",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+1.52",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w1+1.60",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w1+1.68",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -0.6,
+      0
+     ],
+     "scale": 3.6,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       "asleep"
+      ]
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bell",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "The meatball opened its eyes.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -4.4,
+     5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": -20
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w2+0.2"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -0.6,
+      0
+     ],
+     "scale": 3.6,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       "asleep"
+      ],
+      [
+       "w2+0.1",
+       ""
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "face",
+     "pos": [
+      0,
+      2,
+      1.6
+     ],
+     "size": [
+      6,
+      2,
+      5.4
+     ]
+    },
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      8,
+      7,
+      8.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:face",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 10,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w4",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "It rolled right past me and swallowed Mia.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -3,
+     4.4,
+     0
+    ],
+    "mia": [
+     9.6,
+     3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "gulped",
+     "at": "w6+0.25",
+     "to": [
+      7,
+      2.2,
+      2
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      -10,
+      -0.8,
+      0
+     ],
+     "scale": 3.0,
+     "roll": true,
+     "walk": [
+      [
+       0.1,
+       4.6,
+       -0.8
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w4",
+       "open"
+      ],
+      [
+       "w6+0.25",
+       ""
+      ]
+     ],
+     "speed": 11
+    }
+   ],
+   "frames": [
+    {
+     "name": "f1",
+     "pos": [
+      -1,
+      -0.8,
+      0
+     ],
+     "size": [
+      7,
+      6,
+      6.8
+     ]
+    },
+    {
+     "name": "f2",
+     "pos": [
+      4.6,
+      -0.8,
+      0
+     ],
+     "size": [
+      6.6,
+      6,
+      6.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:f1"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mia",
+      "prop:f2"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w6+0.25",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "\"Mia!\" I yelled. The meatball burped.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -4,
+     5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w5",
+     "name": "boing",
+     "gain": 0.8
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      2.4,
+      -0.8,
+      0
+     ],
+     "scale": 3.0,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w5",
+       "open"
+      ]
+     ],
+     "scale_keys": [
+      [
+       "w0",
+       1
+      ],
+      [
+       "w4",
+       1
+      ],
+      [
+       "w5",
+       1.12
+      ],
+      [
+       "w5+0.3",
+       1.04
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      2.4,
+      -0.8,
+      0
+     ],
+     "size": [
+      6.6,
+      6,
+      6.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 10,
+     "height": "chest",
+     "punch": 0.1
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w5",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "I ran. It rolled faster. It chased us down the hallway.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -12,
+     3.2,
+     -90
+    ],
+    "tess": [
+     -16,
+     5.4,
+     -90
+    ],
+    "jaxx": [
+     -15,
+     1.9,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      24,
+      3.2
+     ]
+    },
+    {
+     "who": "tess",
+     "do": "run",
+     "at": 0,
+     "to": [
+      17,
+      5.4
+     ]
+    },
+    {
+     "who": "jaxx",
+     "do": "run",
+     "at": 0,
+     "to": [
+      18,
+      1.9
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "jaxx",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      -24,
+      -1.2,
+      0
+     ],
+     "scale": 3.0,
+     "roll": true,
+     "walk": [
+      [
+       0,
+       18,
+       -1.2
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w5",
+       "open"
+      ]
+     ],
+     "speed": 11.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 8,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w2",
+     "on": "leo",
+     "size": "wide",
+     "az": 5,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "medium",
+     "az": 12,
+     "height": "chest",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "It swallowed the chess club.",
+   "set": "school_hall",
+   "place": {
+    "dexx": [
+     -1.9,
+     2.6,
+     -70
+    ],
+    "ivyy": [
+     1.9,
+     2.6,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "dexx",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "ivyy",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "dexx",
+     "do": "gulped",
+     "at": "w3+0.1",
+     "to": [
+      0,
+      0.6,
+      1.5
+     ]
+    },
+    {
+     "who": "ivyy",
+     "do": "gulped",
+     "at": "w3+0.2",
+     "to": [
+      0,
+      0.6,
+      1.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "chess_set",
+     "name": "chess",
+     "pos": [
+      0,
+      3.4,
+      0
+     ],
+     "hide": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      -14,
+      -2.2,
+      0
+     ],
+     "scale": 3.0,
+     "roll": true,
+     "walk": [
+      [
+       0,
+       0,
+       -2.2
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w4",
+       ""
+      ]
+     ],
+     "speed": 17
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "size": [
+      6.6,
+      6,
+      6.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dexx",
+      "prop:f",
+      "ivyy"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w3+0.1",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "It swallowed the whole soccer team.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -3.4,
+     3,
+     0
+    ],
+    "kai": [
+     0,
+     3.6,
+     0
+    ],
+    "rosa": [
+     3.4,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "rosa",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "gulped",
+     "at": "w3",
+     "to": [
+      0,
+      0.6,
+      1.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "gulped",
+     "at": "w4",
+     "to": [
+      0,
+      0.6,
+      1.5
+     ]
+    },
+    {
+     "who": "rosa",
+     "do": "gulped",
+     "at": "w5",
+     "to": [
+      0,
+      0.6,
+      1.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "soccer",
+     "pos": [
+      -1.7,
+      5,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -1.7,
+       5,
+       0,
+       0
+      ],
+      [
+       "w2",
+       -1.7,
+       5,
+       0,
+       0
+      ],
+      [
+       "w5",
+       1.7,
+       5.2,
+       180,
+       0
+      ]
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      12,
+      -2.2,
+      0
+     ],
+     "scale": 3.1,
+     "roll": true,
+     "walk": [
+      [
+       0,
+       0,
+       -2.2
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w5+0.1",
+       ""
+      ]
+     ],
+     "speed": 17
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "size": [
+      7,
+      6,
+      7
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "kai",
+      "rosa",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    },
+    {
+     "at": "w3+0.1",
+     "on": [
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w5",
+     "width": 0.82
+    }
+   ]
+  },
+  {
+   "text": "It even swallowed the substitute, and it was his first day.",
+   "set": "school_hall",
+   "place": {
+    "sub": [
+     0,
+     3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sub",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "sub",
+     "do": "shock",
+     "at": "w2+0.1"
+    },
+    {
+     "who": "sub",
+     "do": "gulped",
+     "at": "w4",
+     "to": [
+      0,
+      0.8,
+      1.6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      -14,
+      -2,
+      0
+     ],
+     "scale": 3.2,
+     "roll": true,
+     "walk": [
+      [
+       0,
+       0,
+       -2
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w4",
+       ""
+      ]
+     ],
+     "speed": 16
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -2,
+      0
+     ],
+     "size": [
+      7,
+      6,
+      7.3
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FIRST DAY!",
+     "pos": [
+      0,
+      1.4,
+      8.0
+     ],
+     "show": "w9",
+     "size": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "sub",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w4",
+     "width": 0.72
+    },
+    {
+     "at": "w6",
+     "on": "prop:f",
+     "size": "group",
+     "az": 15,
+     "height": "chest",
+     "width": 0.82
+    }
+   ]
+  },
+  {
+   "text": "And with every bite, it got bigger.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     3.6,
+     5.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": 30
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -1.6,
+      0
+     ],
+     "scale": 3.9,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       ""
+      ]
+     ],
+     "scale_keys": [
+      [
+       "w0",
+       0.7
+      ],
+      [
+       "w2",
+       0.7
+      ],
+      [
+       "w3",
+       0.82
+      ],
+      [
+       "w5",
+       0.82
+      ],
+      [
+       "w6",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "size": [
+      8,
+      7,
+      9
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "punch": "w5",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "The principal blocked the door. \"No rolling in the hallway!\" Gulp. No more principal.",
+   "set": "school_hall",
+   "place": {
+    "principal": [
+     0,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "angry"
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      -6,
+      8
+     ],
+     "face": "furious"
+    },
+    {
+     "who": "principal",
+     "do": "shock",
+     "at": "w9+0.1"
+    },
+    {
+     "who": "principal",
+     "do": "gulped",
+     "at": "w10+0.15",
+     "to": [
+      0,
+      0.8,
+      1.8
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      3.4,
+      1.6,
+      0
+     ],
+     "scale": 1.15,
+     "hide": "w8"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      -20,
+      -2.2,
+      0
+     ],
+     "scale": 3.4,
+     "roll": true,
+     "walk": [
+      [
+       "w5",
+       0,
+       -2.2
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       "open"
+      ],
+      [
+       "w10+0.2",
+       ""
+      ]
+     ],
+     "speed": 15
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "size": [
+      7.6,
+      6,
+      7.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "principal",
+     "size": "close",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": [
+      "principal",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w10+0.15",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "I hid on the playground. Theo had a plan.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -3,
+     2.6,
+     0
+    ],
+    "theo": [
+     3,
+     2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "terror"
+    },
+    {
+     "who": "theo",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      0,
+      10
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "turn": -30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      -11,
+      -6,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "theo"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"I'm the fastest eater in town,\" he said. \"Watch this.\"",
+   "set": "playground",
+   "place": {
+    "theo": [
+     0,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": "flex_r",
+     "face": "smug"
+    },
+    {
+     "who": "theo",
+     "do": "hold",
+     "at": "w6",
+     "item": "fork",
+     "face": "evil"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "theo",
+     "size": "close",
+     "az": -15,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "He took one giant bite. The meatball took a bigger one.",
+   "set": "playground",
+   "place": {
+    "theo": [
+     -3.6,
+     3.4,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "eat",
+     "at": 0,
+     "item": "fork",
+     "until": "w4"
+    },
+    {
+     "who": "theo",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "theo",
+     "do": "gulped",
+     "at": "w9",
+     "to": [
+      1.4,
+      1.4,
+      1.8
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      2.6,
+      0.4,
+      0
+     ],
+     "scale": 3.4,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w6",
+       "open"
+      ],
+      [
+       "w9",
+       ""
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      2.6,
+      0.4,
+      0
+     ],
+     "size": [
+      7.4,
+      6,
+      7.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": [
+      "theo",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w9",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "Zoe tried being nice. She waved at it. Gulp.",
+   "set": "playground",
+   "place": {
+    "zoe": [
+     3.8,
+     3.4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "wave",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
+     "do": "wave",
+     "at": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
+     "do": "gulped",
+     "at": "w8+0.1",
+     "to": [
+      -1.2,
+      1.6,
+      1.8
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      -2.6,
+      0.4,
+      0
+     ],
+     "scale": 3.4,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w7",
+       "open"
+      ],
+      [
+       "w8+0.15",
+       ""
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      -2.6,
+      0.4,
+      0
+     ],
+     "size": [
+      7.4,
+      6,
+      7.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "az": -15,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "zoe",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w8+0.1",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "Then the mayor came to give a speech. \"Dear Mr. Meatball,\" he said. Gulp.",
+   "set": "playground",
+   "place": {
+    "mayor": [
+     -3.2,
+     4.2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w3",
+     "pose": "ta-da",
+     "face": "talk"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w8",
+     "face": "talk"
+    },
+    {
+     "who": "mayor",
+     "do": "shock",
+     "at": "w13-0.35"
+    },
+    {
+     "who": "mayor",
+     "do": "gulped",
+     "at": "w13+0.1",
+     "to": [
+      2,
+      1.8,
+      1.8
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -4.4,
+      5.0,
+      0
+     ],
+     "scale": 0.85
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      3,
+      0.4,
+      0
+     ],
+     "scale": 3.7,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w12",
+       "open"
+      ],
+      [
+       "w13+0.15",
+       ""
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      3,
+      0.4,
+      0
+     ],
+     "size": [
+      8,
+      6,
+      8.5
+     ]
+    }
+   ],
+   "not_shown": {
+    "give": "giving a speech"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": [
+      "mayor",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w13+0.1",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "It was his shortest speech ever.",
+   "set": "playground",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      -3.4,
+      5.0,
+      0
+     ],
+     "scale": 0.85
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      3,
+      0.4,
+      0
+     ],
+     "scale": 3.7,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       ""
+      ]
+     ],
+     "scale_keys": [
+      [
+       "w0",
+       1
+      ],
+      [
+       "w2",
+       1.12
+      ],
+      [
+       "w3",
+       1.05
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      3,
+      0.4,
+      0
+     ],
+     "size": [
+      8,
+      6,
+      8.5
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:microphone",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "Now the meatball was bigger than a house. And it was rolling straight toward mine.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     12,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": 20
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hands_on_head",
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      -14,
+      -1,
+      0
+     ],
+     "scale": 5.6,
+     "roll": true,
+     "walk": [
+      [
+       "w0",
+       -6,
+       -1
+      ],
+      [
+       "w8",
+       -1,
+       -1
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w9",
+       "open"
+      ]
+     ],
+     "speed": 5
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      -3,
+      -1,
+      0
+     ],
+     "size": [
+      13,
+      10,
+      13
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w11",
+     "on": [
+      "leo",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "My mom was standing in the driveway. \"Leo, did you finish your lunch?\" she asked.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -2,
+     4,
+     0
+    ],
+    "leo": [
+     2.4,
+     5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "neutral"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w7",
+     "pose": "arms_crossed",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "not_shown": {
+    "lunch": "she only asks about it"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "mom",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "I had never been so scared of a question.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "terror",
+     "hold": 5
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "xclose",
+     "az": -8,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "I put my hand in my pocket. And there it was. Mia's half of the cookie.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "nod": 18
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w7",
+     "item": "cookie",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w9",
+     "name": "sparkle",
+     "gain": 0.7
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w11",
+     "face": "teary"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 15,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "az": -30,
+     "height": "chest"
+    },
+    {
+     "at": "w11",
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized something. I had never finished lunch on time. Not once.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie",
+     "arm": "down"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w2",
+     "name": "ding",
+     "gain": 0.7
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w11",
+     "turn": 20
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "not_shown": {
+    "lunch": "he thinks back; the next picture is the lunch table"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "az": -15,
+     "height": "chest"
+    },
+    {
+     "at": "w11",
+     "on": "leo",
+     "size": "xclose",
+     "az": 8,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "So why hadn't lunch ever eaten me?",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     -2.1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "table2"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2,
+      0.2,
+      3.05
+     ]
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -2,
+      0.2,
+      3.05
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "Because Mia always shared.",
+   "set": "cafeteria",
+   "place": {
+    "mia": [
+     -1.7,
+     3,
+     -60
+    ],
+    "leo": [
+     1.7,
+     3,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "give",
+     "at": "w2",
+     "to": "leo",
+     "item": "cookie"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "That's why the meatball rolled right past me.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     4.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      -11,
+      -0.8,
+      0
+     ],
+     "scale": 3.0,
+     "roll": true,
+     "walk": [
+      [
+       0,
+       11,
+       -0.8
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       ""
+      ]
+     ],
+     "speed": 10
+    }
+   ],
+   "frames": [
+    {
+     "name": "f1",
+     "pos": [
+      0,
+      -0.8,
+      0
+     ],
+     "size": [
+      8,
+      6,
+      6.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:f1"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "It wasn't manners. It was the rule.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "close",
+     "az": 12,
+     "height": "chest",
+     "punch": "w6"
+    }
+   ]
+  },
+  {
+   "text": "So I ran back to school, and the meatball chased me all the way.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -10,
+     3.4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      26,
+      3.4
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie",
+     "arm": "down"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      -24,
+      -1.2,
+      0
+     ],
+     "scale": 3.6,
+     "roll": true,
+     "walk": [
+      [
+       0,
+       20,
+       -1.2
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       "open"
+      ]
+     ],
+     "speed": 11
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 12,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "wide",
+     "az": 8,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w11",
+     "on": "leo",
+     "size": "medium",
+     "az": 15,
+     "height": "chest",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I jumped on a table and yelled, \"Who wants a bite?\" Nobody moved.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": "w1",
+     "height": 4.6,
+     "dy": -3.0
+    },
+    {
+     "who": "leo",
+     "do": "sink",
+     "at": "w1+0.25",
+     "to": -3.05,
+     "dur": 0.3
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:table"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w10",
+     "on": [
+      "leo",
+      "prop:table"
+     ],
+     "size": "group",
+     "az": -15,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "The meatball opened its mouth.",
+   "set": "cafeteria",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -0.6,
+      0
+     ],
+     "scale": 3.8,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w2",
+       "open"
+      ]
+     ],
+     "scale_keys": [
+      [
+       "w0",
+       0.94
+      ],
+      [
+       "w2",
+       0.94
+      ],
+      [
+       "w4",
+       1.02
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      7.4,
+      6,
+      8.7
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:f",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "punch": "w2",
+     "width": 0.82
+    }
+   ]
+  },
+  {
+   "text": "\"Please,\" I said. \"I can't finish it alone.\"",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0,
+     -3.05
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "Then my mom picked up a fork. Then Grandma. Then the whole town.",
+   "set": "cafeteria",
+   "place": {
+    "mom": [
+     -3.6,
+     4,
+     0
+    ],
+    "grandma": [
+     0,
+     4,
+     0
+    ],
+    "lead": [
+     3.6,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": "w4",
+     "item": "fork",
+     "face": "angry"
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": "w8",
+     "item": "fork",
+     "face": "angry"
+    },
+    {
+     "who": "lead",
+     "do": "hold",
+     "at": "w11",
+     "item": "fork",
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "at": "w5",
+     "name": "metal",
+     "gain": 0.4
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "at": "w8",
+     "name": "metal",
+     "gain": 0.4
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "at": "w12",
+     "name": "metal",
+     "gain": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "followers": [
+    {
+     "avatars": [
+      "remy",
+      "skye",
+      "pizza_guy",
+      "doctor_suit",
+      "fogg",
+      "milo",
+      "dex",
+      "ivy",
+      "ben",
+      "kai",
+      "lily",
+      "rosa"
+     ],
+     "leader": "grandma",
+     "n": 8,
+     "cols": 4,
+     "gap": 3.5,
+     "row": 2.6,
+     "back": 2.6,
+     "appear": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "grandma",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": [
+      "mom",
+      "grandma",
+      "lead"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "high",
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Chomp. Chomp. Chomp.",
+   "set": "cafeteria",
+   "place": {
+    "mom": [
+     -6,
+     4.2,
+     -25
+    ],
+    "grandma": [
+     6,
+     4.2,
+     25
+    ],
+    "leo": [
+     -2.3,
+     5.4,
+     -10
+    ],
+    "tess": [
+     2.3,
+     5.4,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "eat",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "grandma",
+     "do": "eat",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "tess",
+     "do": "eat",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "at": "w0",
+     "name": "hit_soft",
+     "gain": 0.8
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "at": "w1",
+     "name": "hit_soft",
+     "gain": 0.8
+    },
+    {
+     "who": "mom",
+     "do": "sfx",
+     "at": "w2",
+     "name": "hit_soft",
+     "gain": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -0.6,
+      0
+     ],
+     "scale": 3.8,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w1",
+       "worried"
+      ]
+     ],
+     "scale_keys": [
+      [
+       "w0",
+       1
+      ],
+      [
+       "w1",
+       0.9
+      ],
+      [
+       "w2",
+       0.8
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      8,
+      6,
+      8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "grandma",
+      "leo",
+      "tess",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w1",
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "The meatball stopped smiling. It tried to roll away. Now we were chasing lunch.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -10,
+     3.6,
+     -90
+    ],
+    "mom": [
+     -14.5,
+     1.2,
+     -90
+    ],
+    "grandma": [
+     -16,
+     4.9,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": "w8",
+     "to": [
+      10,
+      3.6
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "run",
+     "at": "w8",
+     "to": [
+      6,
+      1.2
+     ]
+    },
+    {
+     "who": "grandma",
+     "do": "run",
+     "at": "w8",
+     "to": [
+      4.5,
+      4.9
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -1.4,
+      0
+     ],
+     "scale": 2.8,
+     "roll": true,
+     "walk": [
+      [
+       "w5",
+       24,
+       -1.4
+      ]
+     ],
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w2",
+       "worried"
+      ]
+     ],
+     "speed": 8
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "size": [
+      6.4,
+      5,
+      6.4
+     ]
+    },
+    {
+     "name": "f2",
+     "pos": [
+      3,
+      -1.4,
+      0
+     ],
+     "size": [
+      9,
+      5,
+      6.4
+     ]
+    }
+   ],
+   "not_shown": {
+    "lunch": "the meatball IS the lunch"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:f",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "width": 0.82
+    },
+    {
+     "at": "w4",
+     "on": "prop:f2",
+     "size": "group",
+     "az": 10,
+     "height": "chest",
+     "width": 0.82
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "medium",
+     "az": 12,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w10",
+     "on": "leo",
+     "size": "wide",
+     "az": 8,
+     "height": "chest",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "It got smaller, and smaller, and smaller.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -3.4,
+     3.4,
+     -15
+    ],
+    "mom": [
+     3.4,
+     3.4,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "mom",
+     "do": "eat",
+     "at": 0,
+     "item": "fork"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -0.6,
+      0
+     ],
+     "scale": 2.8,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       "worried"
+      ]
+     ],
+     "scale_keys": [
+      [
+       "w0",
+       1
+      ],
+      [
+       "w2",
+       0.85
+      ],
+      [
+       "w3",
+       0.85
+      ],
+      [
+       "w4",
+       0.7
+      ],
+      [
+       "w5",
+       0.7
+      ],
+      [
+       "w6",
+       0.55
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      6,
+      5,
+      6.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:f",
+      "mom"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    }
+   ]
+  },
+  {
+   "text": "Out popped the principal. Out popped the mayor, still giving his speech.",
+   "set": "school_hall",
+   "place": {
+    "principal": [
+     0,
+     -0.6,
+     0
+    ],
+    "mayor": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "burst",
+     "at": "w1",
+     "from": [
+      0,
+      -0.6,
+      2
+     ],
+     "to": [
+      -3.4,
+      3.4
+     ]
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": "w1",
+     "face": "dizzy"
+    },
+    {
+     "who": "mayor",
+     "do": "burst",
+     "at": "w5",
+     "from": [
+      0,
+      -0.6,
+      2
+     ],
+     "to": [
+      3.4,
+      3.4
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w8",
+     "pose": "ta-da",
+     "face": "talk"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -1.2,
+      0
+     ],
+     "scale": 2.2,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       "worried"
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "size": [
+      10,
+      5,
+      6.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:all",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "kick": "w1",
+     "width": 0.82
+    },
+    {
+     "at": "w7",
+     "on": "mayor",
+     "size": "medium",
+     "az": -12,
+     "height": "chest",
+     "pose_at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Out popped Jax and Nora, and nobody knows how.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     -0.6,
+     0
+    ],
+    "nora": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "burst",
+     "at": "w1",
+     "from": [
+      0,
+      -0.6,
+      2
+     ],
+     "to": [
+      -3.2,
+      3.4
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "burst",
+     "at": "w4",
+     "from": [
+      0,
+      -0.6,
+      2
+     ],
+     "to": [
+      3.2,
+      3.4
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w7",
+     "pose": "shrug",
+     "face": "sus"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w7",
+     "pose": "shrug",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -1.2,
+      0
+     ],
+     "scale": 2.0,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       "worried"
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "size": [
+      9.6,
+      5,
+      6.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:all",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "kick": "w1",
+     "width": 0.82
+    }
+   ]
+  },
+  {
+   "text": "And out popped Mia, covered in sauce.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     -0.6,
+     0
+    ],
+    "leo": [
+     -3.4,
+     3.2,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sauce",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "burst",
+     "at": "w2",
+     "from": [
+      0,
+      -0.6,
+      2
+     ],
+     "to": [
+      1.2,
+      3.6
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4",
+     "pose": "ta-da",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball",
+     "at": [
+      0,
+      -1.2,
+      0
+     ],
+     "scale": 1.8,
+     "roll": true,
+     "walk": [],
+     "faces": [
+      [
+       "w0",
+       "worried"
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      1,
+      1,
+      0
+     ],
+     "size": [
+      5,
+      5,
+      6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:all"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "kick": "w2",
+     "width": 0.72
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "medium",
+     "az": 10,
+     "height": "chest",
+     "pose_at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "I gave her half of my cookie.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -1.7,
+     3,
+     -60
+    ],
+    "mia": [
+     1.7,
+     3,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sauce",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "give",
+     "at": "w2",
+     "to": "mia",
+     "item": "cookie"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "love"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "close",
+     "az": -50,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "But there was still one bite left. The bell was about to ring. Everybody looked at me.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     -2.1,
+     0
+    ],
+    "mia": [
+     -4.8,
+     3.4,
+     -20
+    ],
+    "mom": [
+     4.8,
+     3.4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "table2"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "fork"
+    },
+    {
+     "who": "mia",
+     "do": "sauce",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w13"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "school_bell",
+     "name": "bell",
+     "pos": [
+      -9,
+      1,
+      6
+     ],
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -9,
+       1,
+       0,
+       6
+      ],
+      [
+       "w9+0.00",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w9+0.08",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w9+0.16",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w9+0.24",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w9+0.32",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w9+0.40",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w9+0.48",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w9+0.56",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w9+0.64",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w9+0.72",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w9+0.80",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w9+0.88",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w9+0.96",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w9+1.04",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ],
+      [
+       "w9+1.12",
+       -9,
+       1,
+       -9,
+       6,
+       0
+      ],
+      [
+       "w9+1.20",
+       -9,
+       1,
+       9,
+       6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "plate",
+     "pos": [
+      0,
+      0.2,
+      3.05
+     ],
+     "scale": 1.0
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "mb",
+     "style": "meatball:asleep",
+     "at": [
+      0,
+      0.2,
+      0
+     ],
+     "scale": 0.36,
+     "z": 3.55
+    }
+   ],
+   "frames": [
+    {
+     "name": "bite",
+     "pos": [
+      0,
+      0.2,
+      3.1
+     ],
+     "size": [
+      1.6,
+      1.6,
+      1.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bite",
+     "size": "medium",
+     "az": 0,
+     "height": "high"
+    },
+    {
+     "at": "w7",
+     "on": "prop:bell",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w13",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "I took a deep breath. Nine minutes later, I finished it.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     -2.1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "table2"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "cover",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": "w5",
+     "item": "fork",
+     "until": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w9+0.1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w9",
+     "name": "sparkle",
+     "gain": 0.8
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "lunch_table",
+     "name": "table",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "plate",
+     "pos": [
+      0,
+      0.6,
+      3.05
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "9 MINUTES LATER",
+     "pos": [
+      0,
+      -1.5,
+      6.4
+     ],
+     "show": "w5",
+     "hide": "w8",
+     "size": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "close",
+     "az": -12,
+     "height": "chest",
+     "punch": "w9"
+    }
+   ]
+  },
+  {
+   "text": "The whole town cheered.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     5,
+     0
+    ],
+    "mia": [
+     -4.2,
+     4.6,
+     0
+    ],
+    "mom": [
+     4.2,
+     4.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sauce",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": 0.1
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": 0.22
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0.33999999999999997
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "followers": [
+    {
+     "avatars": [
+      "remy",
+      "skye",
+      "pizza_guy",
+      "doctor_suit",
+      "fogg",
+      "milo",
+      "dex",
+      "ivy",
+      "ben",
+      "kai",
+      "lily",
+      "rosa"
+     ],
+     "leader": "leo",
+     "n": 10,
+     "cols": 5,
+     "gap": 3.7,
+     "row": 2.6,
+     "back": 3.2
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "leo",
+      "mom"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "high",
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then the lunch lady smiled and rang the bell. \"Who's ready for dessert?\"",
+   "set": "cafeteria",
+   "place": {
+    "lady": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "at": 0,
+     "item": "bell"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    },
+    {
+     "who": "lady",
+     "do": "loop",
+     "at": "w6",
+     "kind": "scrub",
+     "until": "w9"
+    },
+    {
+     "who": "lady",
+     "do": "sfx",
+     "at": "w6",
+     "name": "ding",
+     "gain": 1.0
+    },
+    {
+     "who": "lady",
+     "do": "sfx",
+     "at": "w8",
+     "name": "ding",
+     "gain": 1.0
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": "w9",
+     "face": "evil"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "pd",
+     "style": "pudding:asleep",
+     "at": [
+      3.4,
+      0,
+      0
+     ],
+     "scale": 2.6
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      3.4,
+      0,
+      0
+     ],
+     "size": [
+      5,
+      4,
+      4.8
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "az": -15,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "lady",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    },
+    {
+     "at": "w9",
+     "on": "lady",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
+    }
+   ]
+  },
+  {
+   "text": "Behind her, the pudding blinked.",
+   "set": "cafeteria",
+   "place": {
+    "lady": [
+     -3.2,
+     3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "lady",
+     "do": "hold",
+     "at": 0,
+     "item": "bell"
+    },
+    {
+     "who": "lady",
+     "do": "sfx",
+     "at": "w4",
+     "name": "boing",
+     "gain": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "pd",
+     "style": "pudding",
+     "at": [
+      2,
+      0,
+      0
+     ],
+     "scale": 2.8,
+     "faces": [
+      [
+       "w0",
+       "asleep"
+      ],
+      [
+       "w3+0.2",
+       ""
+      ],
+      [
+       "w4",
+       "asleep"
+      ],
+      [
+       "w4+0.14",
+       ""
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "f",
+     "pos": [
+      2,
+      0,
+      0
+     ],
+     "size": [
+      6,
+      4,
+      5.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lady",
+      "prop:f"
+     ],
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "world_az": true,
+     "width": 0.72
+    },
+    {
+     "at": "w3",
+     "on": "prop:f",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "punch": "w4",
+     "width": 0.82
+    }
+   ]
+  }
+ ]
+}

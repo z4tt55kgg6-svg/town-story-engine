@@ -117,9 +117,11 @@ def give(giver, taker, t, item, hold_from=None, hold_to=None):
     taker.held.append([item, round(t, 3), round(hold_to if hold_to is not None else t + 2.0, 3)])
     gx, gy = giver.value("root.x", t), giver.value("root.y", t)
     tx, ty = taker.value("root.x", t), taker.value("root.y", t)
-    face_g = math.degrees(math.atan2(-(tx - gx), (ty - gy)))
+    cheat = 1.8                                       # both turn a little toward the camera side (+y): faces read
+    face_g = math.degrees(math.atan2(-(tx - gx), (ty + cheat - gy)))
+    face_t = math.degrees(math.atan2(-(gx - tx), (gy + cheat - ty)))
     giver.move(t - 0.7, 0.25, {"root.yaw": face_g}, ease="smooth")          # turn to each other first
-    taker.move(t - 0.6, 0.25, {"root.yaw": face_g + 180.0}, ease="smooth")
+    taker.move(t - 0.6, 0.25, {"root.yaw": face_t}, ease="smooth")
     reach = {"rarm.swing": 88.0, "rarm.raise": -6.0}
     giver.move(t - 0.4, 0.3, reach, ease="smooth")
     taker.move(t - 0.2, 0.25, reach, ease="smooth")
