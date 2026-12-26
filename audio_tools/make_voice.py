@@ -16,6 +16,7 @@ import argparse
 import asyncio
 import json
 import os
+import subprocess
 import sys
 import urllib.request
 
@@ -81,10 +82,12 @@ def elevenlabs(text, voice, speed, out_dir):
     key = settings.key("ELEVENLABS_API_KEY")
     if not key:
         raise RuntimeError("no ELEVENLABS_API_KEY in keys.env")
+    cfg = settings.load()["voice"]
     req = urllib.request.Request(
         "https://api.elevenlabs.io/v1/text-to-speech/%s" % voice,
         data=json.dumps(dict(text=text, model_id="eleven_multilingual_v2",
-                             voice_settings=dict(stability=0.45, similarity_boost=0.8,
+                             voice_settings=dict(stability=float(cfg.get("elevenlabs_stability", 0.45)),
+                                                 similarity_boost=0.8, style=float(cfg.get("elevenlabs_style", 0.0)),
                                                  speed=max(0.7, min(1.2, speed))))).encode(),
         headers={"xi-api-key": key, "Content-Type": "application/json", "Accept": "audio/mpeg"})
     path = os.path.join(out_dir, "vo_raw.mp3")
@@ -93,6 +96,21 @@ def elevenlabs(text, voice, speed, out_dir):
     except urllib.error.HTTPError as e:
         raise RuntimeError("ElevenLabs said no (HTTP %d): %s" % (e.code, e.read()[:300].decode("utf8", "replace")))
     open(path, "wb").write(data)
+    return path
+
+
+def polish(path, tempo, pitch):
+    """Speed the finished recording up by `tempo` and raise its pitch by `pitch` semitones (settings.json "tempo",
+    "pitch"). Goes past the voice makers' own speed limits (ElevenLabs stops at 1.2)."""
+    if abs(tempo - 1) < 0.005 and abs(pitch) < 0.01:
+        return path
+    import soundfile as sf
+    sr = sf.info(path).samplerate
+    k = 2 ** (pitch / 12.0)
+    tmp = path + ".polish" + os.path.splitext(path)[1]
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-af",
+                    "asetrate=%d,aresample=%d,atempo=%.5f" % (round(sr * k), sr, tempo / k), tmp], check=True)
+    os.replace(tmp, path)
     return path
 
 
@@ -115,10 +133,14 @@ def make(clip, provider=None, voice=None, speed=None):
         v = (v or DEFAULT_VOICE[p]).split(" ")[0]
         try:
             path = PROVIDERS[p](text, v, speed, out_dir)
+            polish(path, float(cfg.get("tempo", 1.0)), float(cfg.get("pitch", 0.0)))
             print("voice made with %s (%s) -> %s" % (p, v, path))
             return path
         except Exception as e:  # noqa: BLE001  (try the next free one)
             print("the %s voice did not work: %s" % (p, e))
+            for old in ("vo_raw.mp3", "vo_raw.wav"):        # no half-made file may shadow the next voice
+                if os.path.exists(os.path.join(out_dir, old)):
+                    os.remove(os.path.join(out_dir, old))
     sys.exit("No voice could be made. Check your internet, or record yourself and save it as "
              + os.path.join(out_dir, "vo_raw.mp3"))
 
