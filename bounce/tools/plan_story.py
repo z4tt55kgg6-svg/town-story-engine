@@ -27,7 +27,7 @@ plan.json
 
 "at": "wN" = start of the beat's N-th word (0-based), "wN+0.3" / "wN-0.2" offsets, or seconds from the beat start.
 Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face, direction), fall_back,
-drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur, "run": true = a fast
+drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), ghost / unghost (h, quiet: see-through + floating), slide (dist, after a fall), backwards (dist, dur, "run": true = a fast
 backwards sprint), get_up,
 help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
@@ -748,6 +748,21 @@ def build_beat(plan, i):
         elif verb == "fly":                          # {"h": 5 (studs), "dur"}: hover with a buzz bob
             fly_to(a, t, d.get("h", 5.0), d.get("dur", 0.6))
             S.effect(t, "sfx", name="whoosh", gain=0.5)
+        elif verb in ("ghost", "unghost"):           # see-through, pale and floating ("h" studs) / solid, feet back down
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            if verb == "ghost":
+                a.ghost = getattr(a, "ghost", []) + [[round(t, 3), 1e6]]
+                if not d.get("quiet"):               # "quiet": already a ghost when the beat starts (use "flying" too)
+                    fly_to(a, t, d.get("h", 1.5), d.get("dur", 0.45))
+            else:
+                a.ghost[-1][1] = round(t, 3)
+                fly_to(a, t, 0.0, 0.2)
+            if not d.get("quiet"):
+                S.effect(t, "dust", pos=(px, py, 0.0), n=10, spread=2.0)
+                S.effect(t, "sparkle", pos=(px, py, 3.0), n=4, area=1.6)
+                S.effect(t, "sfx", name="ui_pop", gain=0.7)
+                S.effect(t, "sfx", name="whoosh", gain=0.45)
+                reactions.append((t, a))
         elif verb == "land":
             fly_to(a, t, 0.0, d.get("dur", 0.45))
         elif verb == "hide":

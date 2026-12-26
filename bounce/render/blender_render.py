@@ -171,6 +171,49 @@ for aname, items in (data.get("held") or {}).items():
     for kind, t0, t1 in items:
         HELD.setdefault(aname, []).append((_hand_item(kind, arm), t0, t1))
 
+# ghosts (baked "ghost" windows [t0, t1]): the whole body turns pale blue and see-through between t0 and t1
+GHOST = {}
+
+
+def _ghost_kit(aname, rig):
+    nodes, seen = [], set()
+    for ob in rig["collection"].objects:
+        for m in (ob.data.materials if ob.type == "MESH" else []):
+            if m is None or m.name in seen:
+                continue
+            seen.add(m.name)
+            nt = m.node_tree
+            out = next((n for n in nt.nodes if n.type == "OUTPUT_MATERIAL"), None)
+            if out is None or not out.inputs["Surface"].is_linked:
+                continue
+            old = out.inputs["Surface"].links[0].from_socket
+            glow = nt.nodes.new("ShaderNodeEmission")
+            glow.inputs[0].default_value = (0.42, 0.75, 1.0, 1.0)
+            glow.inputs[1].default_value = 0.9
+            tint = nt.nodes.new("ShaderNodeMixShader")
+            clear = nt.nodes.new("ShaderNodeBsdfTransparent")
+            mix = nt.nodes.new("ShaderNodeMixShader")
+            nt.links.new(old, tint.inputs[1])
+            nt.links.new(glow.outputs[0], tint.inputs[2])
+            nt.links.new(tint.outputs[0], mix.inputs[1])
+            nt.links.new(clear.outputs[0], mix.inputs[2])
+            nt.links.new(mix.outputs[0], out.inputs["Surface"])
+            m.surface_render_method = "DITHERED"
+            nodes.append((tint, mix))
+    return nodes
+
+
+def _ghost_update(name, t_now):
+    nodes, wins = GHOST[name]
+    on = any(t0 <= t_now < t1 for t0, t1 in wins)
+    for tint, mix in nodes:
+        tint.inputs[0].default_value = 0.4 if on else 0.0
+        mix.inputs[0].default_value = 0.16 if on else 0.0
+
+
+for aname, wins in (data.get("ghost") or {}).items():
+    GHOST[aname] = (_ghost_kit(aname, rigs[aname]), wins)
+
 for aname, rig in rigs.items():
     if any("girth" in fr["actors"].get(aname, {}) for fr in frames[:: max(1, len(frames) // 40)] + frames[-1:]):
         tor = rig["parts"]["Torso"]
@@ -588,6 +631,8 @@ def _apply_frame(scn, *_):
                 rad = 1.35 + 0.25 * min(1.0, depth / 2.0) + 0.25 * st.get("girth", 0.0)
                 root.location = (st["loc"][0], st["loc"][1], HOLE_Z.get((name, scn.frame_current), 0.0))
                 root.scale = (rad, rad, 1.0)
+        if name in GHOST:
+            _ghost_update(name, t_now)
         if name in BUGS:
             _bug_update(name, st, vis, t_now)
         if name in BELLY:
