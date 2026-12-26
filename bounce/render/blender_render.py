@@ -189,7 +189,7 @@ def _ghost_kit(aname, rig):
             old = out.inputs["Surface"].links[0].from_socket
             glow = nt.nodes.new("ShaderNodeEmission")
             glow.inputs[0].default_value = (0.42, 0.75, 1.0, 1.0)
-            glow.inputs[1].default_value = 0.9
+            glow.inputs[1].default_value = 0.65 if "night" in "%s %s" % (LOOK, SET_NAME) else 0.9
             tint = nt.nodes.new("ShaderNodeMixShader")
             clear = nt.nodes.new("ShaderNodeBsdfTransparent")
             mix = nt.nodes.new("ShaderNodeMixShader")

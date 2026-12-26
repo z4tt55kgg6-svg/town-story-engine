@@ -389,9 +389,9 @@
      90
     ],
     "nora": [
-     -3.8,
-     -1.6,
-     -30
+     2.6,
+     -1.9,
+     -15
     ]
    },
    "do": [
@@ -428,7 +428,7 @@
      "at": 0,
      "on": "skye",
      "size": "medium",
-     "az": 48,
+     "az": 40,
      "height": "chest",
      "follow": true
     }
@@ -592,8 +592,8 @@
     }
    ],
    "life": [
-    2,
-    2
+    0,
+    3
    ]
   },
   {
@@ -1133,7 +1133,8 @@
      "show": 0,
      "color": "#7dd3fc",
      "over": "leo",
-     "hide": "w1"
+     "hide": "w1",
+     "size": 0.7
     },
     {
      "text": "SURVEY",
@@ -1141,14 +1142,16 @@
      "show": "w1",
      "color": "#7dd3fc",
      "over": "leo",
-     "hide": "w2"
+     "hide": "w2",
+     "size": 0.7
     },
     {
      "text": "WINDOWS!",
      "z": 7.4,
      "show": "w2",
      "color": "#7dd3fc",
-     "over": "leo"
+     "over": "leo",
+     "size": 0.65
     }
    ],
    "sfx": [
@@ -2301,7 +2304,8 @@
      "z": 7.4,
      "show": "w2",
      "color": "#ef4444",
-     "over": "leo"
+     "over": "leo",
+     "size": 0.7
     }
    ],
    "sfx": [
@@ -2365,9 +2369,10 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "wide",
+     "size": "medium",
      "az": 12,
-     "height": "chest"
+     "height": "chest",
+     "pose_at": 0.7
     }
    ],
    "life": [
@@ -2452,9 +2457,9 @@
      90
     ],
     "zoe": [
-     -4,
-     -1.6,
-     -20
+     2.6,
+     -1.9,
+     -15
     ]
    },
    "do": [
@@ -3255,7 +3260,7 @@
       "mia",
       "leo"
      ],
-     "size": "wide",
+     "size": "medium",
      "az": 0,
      "height": "chest",
      "world_az": true
@@ -3564,7 +3569,7 @@
       "mia",
       "leo"
      ],
-     "size": "wide",
+     "size": "medium",
      "az": 0,
      "height": "chest",
      "world_az": true
@@ -3771,7 +3776,7 @@
     {
      "at": 0,
      "on": "mia",
-     "size": "wide",
+     "size": "medium",
      "az": 12,
      "height": "chest"
     }
@@ -3966,7 +3971,7 @@
       "mia",
       "leo"
      ],
-     "size": "wide",
+     "size": "medium",
      "az": 0,
      "height": "chest",
      "world_az": true
