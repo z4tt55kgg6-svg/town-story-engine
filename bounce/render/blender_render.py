@@ -595,6 +595,9 @@ for i, fr in enumerate(frames):
         r = rig["root"]
         r.location = st["loc"]
         r.rotation_euler = (0, 0, st["yaw"])
+        if "size" in st:                             # babies, tiny old ladies: the body scales about the feet
+            r.scale = (st["size"],) * 3
+            r.keyframe_insert("scale", frame=f)
         r.keyframe_insert("location", frame=f)
         r.keyframe_insert("rotation_euler", frame=f)
         r.hide_render = not st.get("vis", True)

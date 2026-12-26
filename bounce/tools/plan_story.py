@@ -473,6 +473,9 @@ def build_beat(plan, i):
             _sink_layer(actors[name])
             if BELLY:
                 girth_to(actors[name], 0.0, pl[3] / GIRTH_AT, 0.0)
+    for name, k_ in (b.get("sizes") or {}).items():    # "sizes": {"leo": 0.5} = starts the beat that big (1 = normal)
+        if name in actors:
+            actors[name].size_keys = [(-1.0, float(k_), 0.0)]
     for name, st in (b.get("bugs") or {}).items():      # "bugs": {"lily": 2} = starts the beat at that bug stage
         if name in actors:
             actors[name].bug_start = float(st)
@@ -688,6 +691,10 @@ def build_beat(plan, i):
                 S.effect(t, "sfx", name="boing" if st_ < 3 else "whoosh", gain=0.6)
                 S.effect(t, "sparkle", pos=(px, py, 5.2 if st_ < 3 else 3.5), n=2, area=0.8)
             reactions.append((t, a))
+        elif verb == "size":                         # {"to": 0.5, "dur": 0.3}: grows or shrinks about the feet
+            a.size_keys = getattr(a, "size_keys", []) + [(t, float(d.get("to", 1.0)), d.get("dur", 0.3))]
+            if not d.get("quiet"):
+                S.effect(t, "sfx", name=d.get("sfx", "boing"), gain=0.5)
         elif verb == "cure":                         # drawn cootie shot: spots/antennae/wings gone, lands
             bug_to(a, t, 0.0, 0.15)
             if getattr(a, "fly_keys", None):
@@ -829,6 +836,10 @@ def build_beat(plan, i):
         if not sg.get("quiet"):
             S.effect(show, "sfx", name=sg.get("sfx", "ding"), gain=0.5)
     for pr in b.get("props", []):
+        if pr.get("bus"):                            # {"bus": true, "pos", "yaw"}: a parked (broken down) school bus
+            S.props.append(dict(kind="bus", pos=tuple(pr["pos"]), yaw=pr.get("yaw", 0), name="bus", said=False,
+                                size=(28, 8, 10)))
+            continue
         if pr.get("prop"):                           # prop library: {"prop": "cookie_jar", "on": "dining_table", "x"}
             if pr.get("on"):
                 px, py, pz = propinfo.place_on(b.get("set", "baseplate"), pr["on"], pr.get("x"), pr.get("y"))

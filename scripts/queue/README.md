@@ -7,17 +7,13 @@ make multiple parts until it loses enough engagement".
 1. never_yawn - POSTED Dec 26, 3:40 PM Eastern: https://www.youtube.com/shorts/MpEGUNvEUMQ (no_mirrors posted Dec 26, noon: https://www.youtube.com/shorts/-sSd6cKeOaQ)
 2. ghosting - drawing since Dec 26, 3:10 PM Eastern
 3. crush_sign - voice, plan and test pictures done, ready to draw (tools/auto/crushplan.py)
-4. 03_late_age - script written
+4. late_age - voice (free Adam), plan and test pictures done, ready to draw (tools/auto/lateplan.py)
 5. 04_literally - script written
 6. 05_battery - script written
 
-**Voice credits: OUT since Dec 26** (ElevenLabs 10,000 a month, 475 left; a script needs about 1,700). ghosting and
-crush_sign already have their voices. Do NOT record 03, 04 or 05 with another voice unless the user says so. The voice
-program now stops instead of swapping voices. The user was told on Dec 26.
-
-The user asked (Dec 26) for a new voice closest to Adam: free Kokoro `am_adam`, settings.json `kokoro_voice` am_adam,
-`kokoro_tempo` 0.98, `kokoro_pitch` 1.5 (similarity 0.88; next best voice 0.36). Sample sent. If the user is
-happy with it, set `provider` to `kokoro` in settings.json and record as usual.
+**Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
+`provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 0.98, `kokoro_pitch` 1.5 (similarity to the old Adam 0.88).
+ghosting and crush_sign keep their ElevenLabs recordings. Do not swap to any other voice without asking.
 
 ## Ideas, no script yet
 - Copy someone's homework and you turn into them (swap avatars)

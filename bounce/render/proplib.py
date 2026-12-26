@@ -373,6 +373,93 @@ def carpet_sample(k):
             k.box((1.7, 0.03, 0.12), (0, side * 0.13, 0.5 + i * 0.4), "#cfae7c", rough=0.95, bevel=0.0)
 
 
+def dog(k):
+    # a friendly blocky dog; nose toward +y
+    c, d = "#c98a4b", "#7a4a22"
+    k.box((1.1, 2.3, 1.0), (0, 0, 1.25), c, bevel=0.12)
+    k.box((1.15, 0.8, 0.5), (0, -0.4, 1.6), d, bevel=0.1)
+    for x in (-0.35, 0.35):
+        for y in (-0.85, 0.85):
+            k.box((0.32, 0.34, 0.85), (x, y, 0.42), c, bevel=0.06)
+    k.box((1.15, 1.05, 1.05), (0, 1.45, 2.15), c, bevel=0.14)
+    k.box((0.6, 0.6, 0.45), (0, 2.15, 1.95), "#f3dfc1", bevel=0.08)
+    k.box((0.26, 0.16, 0.18), (0, 2.46, 2.1), "#111827", bevel=0.04)
+    for x in (-0.28, 0.28):
+        k.box((0.17, 0.05, 0.24), (x, 1.99, 2.36), "#111827", bevel=0.0)
+        k.box((0.24, 0.5, 0.75), (x * 2.35, 1.35, 2.25), d, bevel=0.07)
+    k.box((0.24, 0.9, 0.24), (0, -1.4, 1.95), d, rot=(-45, 0, 0), bevel=0.06)
+
+
+def sneaker(k):
+    k.box((0.75, 1.5, 0.22), (0, 0, 0.11), "#f8fafc", bevel=0.05)
+    k.box((0.7, 1.4, 0.35), (0, 0, 0.38), "#ef4444", bevel=0.08)
+    k.box((0.7, 0.75, 0.4), (0, -0.33, 0.7), "#ef4444", bevel=0.08)
+    k.box((0.4, 0.4, 0.06), (0, 0.18, 0.57), "#f8fafc", bevel=0.0)
+
+
+def dog_shoe(k):
+    # the dog with a stolen shoe in its mouth
+    dog(k)
+    k.box((1.5, 0.62, 0.2), (0, 2.6, 1.62), "#f8fafc", bevel=0.05)
+    k.box((1.4, 0.58, 0.34), (0, 2.6, 1.86), "#ef4444", bevel=0.07)
+    k.box((0.7, 0.58, 0.35), (0.35, 2.6, 2.14), "#ef4444", bevel=0.07)
+
+
+def alarm_clock(k):
+    # classic round clock with two bells; the face looks toward +y
+    k.cyl(0.75, 0.45, (0, 0, 0.95), "#ef4444", rot=(90, 0, 0), sides=28, bevel=0.05)
+    k.cyl(0.62, 0.05, (0, 0.24, 0.95), "#f8fafc", rot=(90, 0, 0), sides=28, bevel=0.0)
+    k.box((0.07, 0.03, 0.42), (0, 0.28, 1.12), "#111827", bevel=0.0)
+    k.box((0.34, 0.03, 0.07), (-0.14, 0.28, 0.95), "#111827", bevel=0.0)
+    for x in (-0.42, 0.42):
+        k.sphere(0.27, (x, 0, 1.72), "#facc15", rough=0.3)
+        k.box((0.12, 0.2, 0.35), (x, 0, 0.14), "#374151", bevel=0.03)
+    k.box((0.12, 0.12, 0.3), (0, 0, 1.8), "#374151", bevel=0.03)
+
+
+def false_teeth(k):
+    for z, s in ((0.2, 1), (0.72, -1)):
+        k.box((1.3, 0.75, 0.24), (0, 0, z - s * 0.1), "#f472b6", bevel=0.08)
+        for i in range(6):
+            k.box((0.18, 0.16, 0.26), (-0.5 + i * 0.2, 0.33, z + s * 0.1), "#f8fafc", bevel=0.03)
+    k.box((1.3, 0.2, 0.7), (0, -0.33, 0.46), "#f472b6", bevel=0.08)
+
+
+def purse(k):
+    k.box((1.5, 0.55, 1.0), (0, 0, 0.5), "#a21caf", bevel=0.1)
+    k.box((1.52, 0.6, 0.4), (0, 0, 0.85), "#86198f", bevel=0.08)
+    k.box((0.24, 0.66, 0.22), (0, 0, 0.68), "#facc15", rough=0.3, bevel=0.04)
+    for x in (-0.5, 0.5):
+        k.box((0.12, 0.14, 0.8), (x, 0, 1.4), "#86198f", bevel=0.03)
+    k.box((1.12, 0.14, 0.12), (0, 0, 1.78), "#86198f", bevel=0.03)
+
+
+def disco_ball(k):
+    k.cyl(0.04, 3.0, (0, 0, 2.9), "#9ca3af", bevel=0.0)
+    k.sphere(0.95, (0, 0, 0.95), "#9ca3af", rough=0.2)
+    cols = ("#f8fafc", "#f472b6", "#38bdf8", "#facc15", "#a78bfa")
+    for r in range(1, 7):
+        th = math.pi * r / 7
+        n = max(4, int(14 * math.sin(th)))
+        for i in range(n):
+            ph = 2 * math.pi * i / n
+            k.box((0.26, 0.26, 0.26), (0.88 * math.sin(th) * math.cos(ph), 0.88 * math.sin(th) * math.sin(ph),
+                  0.95 + 0.88 * math.cos(th)), cols[(i + r) % 5], rot=(0, math.degrees(th), math.degrees(ph)),
+                  rough=0.15, bevel=0.02)
+
+
+def smoke_puff(k):
+    for i, (x, y, z, r) in enumerate(((0, 0, 0.8, 0.8), (0.75, 0.1, 1.0, 0.6), (-0.7, 0.1, 1.1, 0.6), (0.1, 0, 1.7, 0.65))):
+        k.sphere(r, (x, y, z), ("#6b7280", "#9ca3af")[i % 2], rough=0.95)
+
+
+def beard_loose(k):
+    # a white beard that fell off
+    for x, l in ((-0.45, 0.8), (-0.22, 1.2), (0, 1.5), (0.22, 1.2), (0.45, 0.8)):
+        k.box((0.3, 0.24, l), (x, 0, 1.6 - l / 2), "#f1f5f9", rot=(0, x * 22, 0), rough=0.95, bevel=0.1)
+    k.box((1.25, 0.28, 0.35), (0, 0.03, 1.55), "#f8fafc", rough=0.95, bevel=0.12)
+
+
 def party_hat(k):
     # a striped cone with a pom-pom; the open bottom sits on a head
     for i, c in enumerate(("#ef4444", "#facc15", "#3b82f6", "#f472b6")):
@@ -667,7 +754,7 @@ def finish_ribbon(k):
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box pizza_whole nest night_light console skateboard bike "
-    "swing_set bleachers stairs marker hand_mirror carpet_sample party_hat phone_loose school_desk pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
+    "swing_set bleachers stairs marker hand_mirror carpet_sample party_hat phone_loose dog dog_shoe sneaker alarm_clock false_teeth purse disco_ball smoke_puff beard_loose school_desk pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
 

@@ -202,6 +202,14 @@ Preview models with `python bounce/tools/model_preview.py out.png <id> ...`; the
 from its place), `"yaw"` (turn it to the camera on follow shots, about 38), `"pole": [x, length]` (a fake sign on a stick)
 and `"quiet": true` (no ding). New props: `party_hat`, `phone_loose` (a phone that falls).
 
+### Body sizes, old and baby people (2026-12-26)
+
+`"sizes": {"leo": 0.5}` starts a beat with a small person (1 = normal); `{"do": "size", "to": 0.55, "dur": 0.9}` grows or
+shrinks them. The camera and checks follow. To age someone, put both versions on one spot: `vanish` one and `show` the
+other at the same word, and cut to the new one. Versions (`tools/auto/age_variants.py`): red_45, red_60, red_80, red_baby,
+mia_old, mia_baby, kai_21, pizza_old, dex_old, fogg_baby. New props: dog, dog_shoe, sneaker, alarm_clock, false_teeth,
+purse, disco_ball, smoke_puff, beard_loose; `{"bus": true, "pos", "yaw"}` parks a school bus.
+
 ### Sound in the story
 
 Only the accents go in the story: `sfx(S, t, "sparkle" | "ding" | "boing" | "rise" | "thud" | "fire_alarm", gain, dur=None)`.

@@ -346,6 +346,18 @@ class Actor:
             z = z - g * lowest_point(eul)
         return dict(loc=(x, y, z), yaw=math.radians(p["root.yaw"]), eul=eul, pose=p)
 
+    def size_at(self, t):
+        """Body size at t (1 = normal): size_keys [(t, size, dur)] from plan_story "size" / "sizes"."""
+        g = 1.0
+        for (t0, val, dur) in sorted(getattr(self, "size_keys", None) or []):
+            if t >= t0 + dur:
+                g = val
+            elif t > t0:
+                return g + (val - g) * (t - t0) / dur
+            else:
+                break
+        return g
+
     def bounds(self, t, hair=0.6):
         """World-space box of the posed body at t: dict(min=(x,y,z), max=(x,y,z), head=(x,y,z) head centre,
         top=z of the head top incl. a hair/hat allowance). For camera framing of sitting/lying/jumping bodies."""
@@ -354,12 +366,15 @@ class Actor:
         yw = w["yaw"]
         c, s_ = math.cos(yw), math.sin(yw)
         lx, ly, lz = w["loc"]
+        k_ = self.size_at(t)
+        if k_ != 1.0:                                # small / big people: everything scales about the feet
+            pts, head, lz = [(a * k_, b_ * k_, c_ * k_) for a, b_, c_ in pts], tuple(v * k_ for v in head), lz * k_
         wp = [(lx + px * c - py * s_, ly + px * s_ + py * c, lz + pz) for px, py, pz in pts]
         hx, hy, hz = head
         hw = (lx + hx * c - hy * s_, ly + hx * s_ + hy * c, lz + hz)
         mn = tuple(min(q[i] for q in wp) for i in range(3))
         mx = tuple(max(q[i] for q in wp) for i in range(3))
-        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + 0.6 + hair))
+        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + (0.6 + hair) * k_))
 
     def event(self, t, name, **data):
         """Record a key moment of a move (e.g. "land", "impact", "contact", "sit", "stop") so cameras and
@@ -654,6 +669,9 @@ class Scene:
                     loc=(x, y, z), yaw=w["yaw"],
                     joints={k: [round(x, 5) for x in v] for k, v in eul.items()},
                     face=a.face_at(t), vis=a.visible_at(t))
+                if getattr(a, "size_keys", None):
+                    k_ = a.size_at(t)
+                    fr["actors"][a.name].update(size=round(k_, 4), loc=(x, y, z * k_))
                 if getattr(a, "sink_keys", None) is not None:        # really in the floor (falls and crouches also
                     d = getattr(a, "sink_start", 0.0)                # dip root z, but must not open a hole)
                     for (t0, depth, dur) in sorted(a.sink_keys):
