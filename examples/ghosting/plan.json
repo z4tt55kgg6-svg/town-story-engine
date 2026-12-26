@@ -710,6 +710,9 @@
    "flying": {
     "dad": 1.5
    },
+   "not_shown": {
+    "room": "it is the dining room"
+   },
    "life": [
     0,
     0
@@ -2735,10 +2738,51 @@
    "sfx": [
     [
      "thud",
-     "w4",
+     "w3+0.38",
      0.5
     ]
    ],
+   "props": [
+    {
+     "prop": "marker",
+     "name": "marker",
+     "pos": [
+      1.5,
+      2.6,
+      0.3
+     ],
+     "show": "w3",
+     "path": [
+      [
+       "w3",
+       1.5,
+       2.4,
+       0,
+       3.6,
+       0
+      ],
+      [
+       "w3+0.12",
+       1.5,
+       2.5,
+       10,
+       3.0,
+       25
+      ],
+      [
+       "w3+0.38",
+       1.5,
+       2.7,
+       30,
+       0.3,
+       90
+      ]
+     ]
+    }
+   ],
+   "not_shown": {
+    "fell": "the marker itself drops"
+   },
    "life": [
     0,
     0

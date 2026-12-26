@@ -29,7 +29,7 @@ b("Now she floats around the hallway.",hall,{"skye":[5,.6,90],"nora":[2.6,-1.9,-
 b("Kai ignored the group chat.",hall,{"kai":[0,.4,0]},PH("kai",0,"sus")+[P("kai","w2",{"rarm.swing":10,"head.nod":0},"smug",keep=True)],[V("kai",0,-14)],signs=[T("99+ NEW","w3","kai","#ef4444")])
 b("Forty people watched it happen.",hall,{"kai":[0,1.2,0],"tess":[4.2,-1,25],"zoe":[-4.2,-1,-25]},G("kai","w2")+[F("kai","terror"),F("tess","shock"),F("zoe","shock"),D("tess","point","w3",xy=[0,1],face="shock")],[V(["tess","kai","zoe"],0,0)],life=[0,3])
 b("My own dad forgot to text my grandma back.",din,{"grandma":[2.3,3.4,15],"dad":[-2.3,3.4,-10]},[F("dad","happy"),F("grandma","angry"),D("dad","shock","w3")]+PH("grandma","w5","angry"),[V(["grandma","dad"],0,0)])
-b("Now he haunts the dining room.",din,{"dad":[0,3.4,0]},GQ("dad")+[P("dad",0,{"arms.swing":[95,95]},"evil",keep=True)],[V("dad",0,12)],flying=fl("dad"))
+b("Now he haunts the dining room.",din,{"dad":[0,3.4,0]},GQ("dad")+[P("dad",0,{"arms.swing":[95,95]},"evil",keep=True)],[V("dad",0,12)],flying=fl("dad"),not_shown=dict(room="it is the dining room"))
 b("He says it's peaceful.",din,{"dad":[0,3.4,0]},GQ("dad")+[P("dad",0,{"arms.raise":[70,70]},"happy",keep=True)],[V("dad",0,-10,size="close")],flying=fl("dad"),sfx=[["sparkle","w2",.4]])
 # rule
 b("There's only one way back.",hall,{"mia":[0,.6,0]},[F("mia","sus"),P("mia","w2",{"rarm.swing":172,"rarm.raise":-10},"talk",keep=True)],[V("mia",0,-12)],signs=[T("1 WAY BACK","w2","mia","#facc15")])
@@ -66,7 +66,7 @@ b("The next day I floated into school.",hall,{"leo":[6.5,.6,90],"zoe":[2.6,-1.9,
 b("I yelled at Mia. She couldn't hear me.",hall,{"leo":[2.3,.6,40],"mia":[-2.3,.6,5]},GQ("leo")+[P("leo","w1",{"arms.swing":[60,60],"arms.raise":[25,25]},"scream",keep=True),F("mia","blank")],[V(["leo","mia"],0,0)],flying=dict(leo=.7))
 b("I waved right in her face. Nothing!",hall,{"leo":[1.7,.7,50],"mia":[-1.7,.6,0]},GQ("leo")+[D("leo","wave",.05,face="joy"),F("mia","blank"),F("leo","cry","w6")],[V(["leo","mia"],0,0)],flying=dict(leo=.7),contacts=[["leo","mia",0,"end"]])
 b("I tried to write her a note,",hall,{"leo":[0,.6,0]},GQ("leo")+[H("leo",0,item="marker",face="sus")],[V("leo",0,20)],flying=dict(leo=1))
-b("but the marker fell through my hand.",hall,{"leo":[0,.6,0]},GQ("leo")+[H("leo",0,item="marker",until="w3",face="worried"),F("leo","shock","w3"),D("leo","look","w4",nod=26)],[V("leo",0,16)],flying=dict(leo=1),sfx=[["thud","w4",.5]])
+b("but the marker fell through my hand.",hall,{"leo":[0,.6,0]},GQ("leo")+[H("leo",0,item="marker",until="w3",face="worried"),F("leo","shock","w3"),D("leo","look","w4",nod=26)],[V("leo",0,16)],flying=dict(leo=1),sfx=[["thud","w3+0.38",.5]],props=[dict(prop="marker",name="marker",pos=[1.5,2.6,.3],show="w3",path=[["w3",1.5,2.4,0,3.6,0],["w3+0.12",1.5,2.5,10,3.0,25],["w3+0.38",1.5,2.7,30,.3,90]])],not_shown=dict(fell="the marker itself drops"))
 b("And the worst part? I could see her phone.",hall,{"mia":[1.5,1.2,10],"leo":[-1.7,-.4,-35]},GQ("leo")+PH("mia",0,"worried")+[F("leo","sus"),F("leo","shock","w7")],[V(["mia","leo"],0,0)],flying=dict(leo=1.3))
 b("She was reading my message. Over and over.",hall,{"mia":[0,.6,0]},PH("mia",0,"love")+[F("mia","teary","w5")],[V("mia",0,14)],signs=[T("i like you","w2","mia",size=.85)])
 b("She typed. She deleted it. She typed again.",hall,{"mia":[0,.6,0]},PH("mia",0,"happy")+[F("mia","worried","w3"),F("mia","pain","w6")],[V("mia",0,-14)],signs=[T("• • •","w1","mia","#f472b6",until="w3"),T("• • •","w6","mia","#f472b6")],sfx=[["ui_toggle","w3",.5]])
