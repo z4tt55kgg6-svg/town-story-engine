@@ -1,5 +1,5 @@
 # Never Own a MIRROR (long version)
-length: 90 s | words: 357
+length: 92 s | words: 371
 rule: nobody may own a mirror; look in one and your reflection climbs out and takes your place forever
 loophole: reflections do everything backwards, and seeing a mirror sucks them back in -> Leo spots that the mayor is one, and beats him with Mia's tiny mirror
 cast: I (Leo = red), my reflection (also red), Mia = mia, Mom = mom, the mayor = mayor; small parts: Zoe = zoe, lunch lady, teacher, principal
@@ -15,7 +15,7 @@ I'm Leo, and I've never seen my own face. My best friend Mia says it's fine. But
 
 Then I found a mirror in my bedroom. I waved at it. My reflection didn't wave back. It climbed out, knocked me over, and ran to school as me. Mia hugged it. My own mom gave it my pizza!
 
-Then it showed my mom the mirror. Her reflection climbed out, and my real mom was stuck inside. She was banging on the glass, and I couldn't hear a thing.
+Then it showed my mom the mirror. Her reflection climbed out, and my real mom was stuck inside. She was banging on the glass, and I couldn't hear a thing. I had to get her out, fast.
 
 So I ran to my teacher for help. She nodded, and walked away backwards. I ran to the principal. He walked away backwards too! I counted nine reflections in one hallway.
 
@@ -29,7 +29,7 @@ Then Mia grabbed my hand. She was holding a tiny mirror. She'd been hiding it fo
 
 The mayor covered his eyes. So I yelled, "Nice hat!" And he looked. Poof!
 
-All the real people came back. My mom hugged me and gave me a whole pizza.
+All the real people came back. Even the real mayor. He high-fived me! My mom hugged me and gave me a whole pizza.
 
 Now everybody in this town is allowed to own mirrors. Last night, I waved at mine. It waved back. Then it winked.
 
