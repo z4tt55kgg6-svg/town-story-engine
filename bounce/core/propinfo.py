@@ -76,6 +76,7 @@ PROPS = {
     "corn":         dict(size=(0.45, 0.45, 1.3), hand=True),
     "umbrella":     dict(size=(4.0, 4.0, 4.2)),
     "paper_bag":    dict(size=(1.9, 1.8, 2.1)),
+    "pebble":       dict(size=(0.8, 0.65, 0.6), hand=True),
     "party_hat":    dict(size=(1.6, 1.6, 2.1)),
     "phone_loose":  dict(size=(0.75, 0.2, 1.4)),
     "school_desk":  dict(size=(3.2, 5.0, 3.6)),

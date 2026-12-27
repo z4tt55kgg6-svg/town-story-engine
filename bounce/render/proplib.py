@@ -655,6 +655,12 @@ def paper_bag(k):
         k.cyl(0.22, 0.06, (x, 0.9, 1.0), "#111827", rot=(90, 0, 0), sides=16, bevel=0.0)
 
 
+def pebble(k):
+    # a smooth little love rock
+    k.sphere(0.34, (0, 0, 0.3), "#94a3b8", scale=(1.15, 0.9, 0.8), rough=0.4)
+    k.sphere(0.1, (0.12, 0.24, 0.42), "#e2e8f0", rough=0.3)
+
+
 def party_hat(k):
     # a striped cone with a pom-pom; the open bottom sits on a head
     for i, c in enumerate(("#ef4444", "#facc15", "#3b82f6", "#f472b6")):
@@ -949,7 +955,7 @@ def finish_ribbon(k):
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box pizza_whole nest night_light console skateboard bike "
-    "umbrella paper_bag cake_slice cat cash_pile cash_rain backpack corn note power_cord flip_phone penguin flame horse mop soup_splash melt_puddle king_poster homework_monster "
+    "pebble umbrella paper_bag cake_slice cat cash_pile cash_rain backpack corn note power_cord flip_phone penguin flame horse mop soup_splash melt_puddle king_poster homework_monster "
     "swing_set bleachers stairs marker hand_mirror carpet_sample party_hat phone_loose dog dog_shoe sneaker alarm_clock false_teeth purse disco_ball smoke_puff beard_loose school_desk pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}

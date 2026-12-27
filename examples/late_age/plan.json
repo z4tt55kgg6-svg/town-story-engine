@@ -375,7 +375,7 @@
    "set": "school_hall",
    "place": {
     "zoe": [
-     4.5,
+     3.2,
      0.6,
      90
     ]
@@ -400,7 +400,7 @@
     {
      "who": "zoe",
      "do": "turn",
-     "at": "w3",
+     "at": "w2",
      "yaw": 0
     },
     {
@@ -761,13 +761,18 @@
     },
     {
      "who": "remy",
-     "do": "run",
-     "at": "w5",
-     "to": [
-      -10,
-      0.6
-     ],
-     "stop": false
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "remy",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "remy",
+     "do": "hop",
+     "at": "w7"
     }
    ],
    "shots": [
@@ -777,15 +782,28 @@
      "size": "medium",
      "az": 8,
      "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "remy",
+     "size": "close",
+     "az": -8,
+     "height": "chest"
     }
    ],
-   "sfx": [
-    [
-     "whoosh",
-     "w5",
-     0.5
-    ]
+   "signs": [
+    {
+     "text": "BATHROOM",
+     "z": 7.4,
+     "show": "w7",
+     "color": "#facc15",
+     "over": "remy",
+     "size": 0.6
+    }
    ],
+   "not_shown": {
+    "bathroom": "he runs off to it"
+   },
    "life": [
     0,
     0
@@ -801,13 +819,13 @@
      0
     ],
     "lily": [
-     2.7,
-     1.2,
+     3.7,
+     1.4,
      10
     ],
     "milo": [
-     -2.7,
-     1.2,
+     -3.7,
+     1.4,
      -10
     ]
    },
@@ -1828,6 +1846,79 @@
    ]
   },
   {
+   "text": "He called me sir. I liked it.",
+   "set": "school_hall",
+   "place": {
+    "milo": [
+     -2.3,
+     0.8,
+     -15
+    ],
+    "leo45": [
+     2.3,
+     0.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.twist": 60,
+      "rarm.raise": 15
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "leo45",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo45",
+     "do": "face",
+     "at": "w4",
+     "face": "smug"
+    },
+    {
+     "who": "leo45",
+     "do": "nod",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo45",
+      "milo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sizes": {
+    "milo": 0.8
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
    "text": "I tried to fix it. I got to school a whole hour early.",
    "set": "school_front",
    "place": {
@@ -2604,6 +2695,9 @@
      "size": 0.75
     }
    ],
+   "not_shown": {
+    "breakfast": "cold pizza in bed counts as breakfast"
+   },
    "life": [
     0,
     0
@@ -3320,6 +3414,9 @@
      "size": 0.7
     }
    ],
+   "not_shown": {
+    "lunch": "he only talks about it"
+   },
    "life": [
     1,
     1
@@ -4556,13 +4653,13 @@
    "set": "school_hall",
    "place": {
     "leo80": [
-     1.9,
+     2.6,
      0.8,
      10
     ],
     "kai": [
-     -2,
-     0.6,
+     -2.6,
+     0.4,
      -25
     ]
    },
@@ -4578,7 +4675,7 @@
      "do": "point",
      "at": "w2",
      "xy": [
-      1.9,
+      2.6,
       0.8
      ],
      "face": "worried"
@@ -4801,13 +4898,13 @@
    "set": "school_hall",
    "place": {
     "leo80": [
-     1.6,
+     2,
      1,
      0
     ],
     "nora": [
-     -2,
-     1,
+     -2.9,
+     0.6,
      -25
     ]
    },
@@ -4885,7 +4982,7 @@
     },
     {
      "pos": [
-      1.6,
+      2,
       2.6,
       1.1
      ],
@@ -4901,7 +4998,10 @@
    "life": [
     0,
     0
-   ]
+   ],
+   "not_shown": {
+    "fell": "fell asleep"
+   }
   },
   {
    "text": "Then the door opened, and in walked",
@@ -5678,6 +5778,9 @@
      ]
     }
    ],
+   "not_shown": {
+    "home": "the DJ walks out"
+   },
    "life": [
     0,
     0
@@ -6112,8 +6215,8 @@
     "miao": 0.75
    },
    "life": [
-    1,
-    1
+    0,
+    0
    ]
   },
   {
@@ -7030,6 +7133,13 @@
      "az": 0,
      "height": "chest",
      "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "leob",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
     }
    ],
    "sizes": {
