@@ -807,16 +807,85 @@
    ]
   },
   {
+   "text": "Tess turns her brightness down to save power. Now nobody can find her.",
+   "set": "school_hall",
+   "place": {
+    "tess": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "tess",
+     "do": "ghost",
+     "at": "w4",
+     "h": 0,
+     "dur": 0.6
+    },
+    {
+     "who": "tess",
+     "do": "wave",
+     "at": "w8",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "medium",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": "tess",
+     "size": "wide",
+     "az": 10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "5% BRIGHT",
+     "z": 7.4,
+     "show": "w4",
+     "color": "#facc15",
+     "over": "tess",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
    "text": "My uncle keeps himself on airplane mode. You can talk to him. He just can't hear you.",
    "set": "driveway",
    "place": {
     "uncle": [
-     1.9,
+     2.6,
      2,
      0
     ],
     "leo": [
-     -2.3,
+     -3.2,
      2,
      -30
     ]
@@ -2410,6 +2479,9 @@
      0.6
     ]
    ],
+   "not_shown": {
+    "give": "the little rock slides over to the other penguin"
+   },
    "life": [
     0,
     0
@@ -2545,6 +2617,58 @@
    ],
    "not_shown": {
     "wall": "the bedroom wall gets its own number"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I was jealous of a wall.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.2,
+     "nod": 16
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "6%",
+     "z": 7.4,
+     "show": 0,
+     "color": "#ef4444",
+     "over": "leo",
+     "quiet": true,
+     "size": 0.85
+    }
+   ],
+   "not_shown": {
+    "wall": "a close look at how sad he is about it"
    },
    "life": [
     0,
@@ -2936,17 +3060,11 @@
     },
     {
      "who": "leo",
-     "do": "turn",
-     "at": "w12",
-     "yaw": 160
-    },
-    {
-     "who": "leo",
      "do": "walk",
      "at": "w13",
      "to": [
-      0,
-      -4
+      -9,
+      2
      ],
      "stop": false
     }
@@ -2982,7 +3100,8 @@
     ]
    ],
    "not_shown": {
-    "tree": "the trees next to the house"
+    "tree": "the trees next to the house",
+    "picture": "he snaps it with his phone"
    },
    "life": [
     0,
@@ -6603,8 +6722,8 @@
      90
     ],
     "kai": [
-     1.6,
-     1,
+     1.4,
+     -1.2,
      90
     ],
     "nora": [
@@ -6663,8 +6782,8 @@
      "do": "walk",
      "at": 0,
      "to": [
-      -9.8,
-      1
+      -10,
+      -1.2
      ],
      "stop": false
     },
