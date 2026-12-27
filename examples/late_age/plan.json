@@ -4060,7 +4060,7 @@
   },
   {
    "text": "Eight twenty. I stopped to feed some pigeons. I don't know why.",
-   "set": "park",
+   "set": "school_front",
    "place": {
     "leo60": [
      2,
@@ -4176,8 +4176,8 @@
     }
    ],
    "life": [
-    0,
-    0
+    1,
+    1
    ]
   },
   {
