@@ -253,7 +253,7 @@ def school_hall(rng, lk):
     cutaway(groups["s"], (0, -WY + 1.6, 0), (0, 1, 0))
     cutaway(groups["n"], (0, WY - 1.6, 0), (0, -1, 0))
     # end walls: double doors with daylight windows + EXIT signs
-    sky_c = "#cfeaff" if not night else "#24346e"
+    sky_c = lk.get("window") or ("#cfeaff" if not night else "#24346e")
     win = emit_mat("end_window", sky_c, 1.6 if not night else 0.5)
     exitm = emit_mat("exit", "#ff3030", 3.0)
     blue_door = mat("end_door", "#3a6fd8", 0.45)

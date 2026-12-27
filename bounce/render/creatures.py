@@ -16,6 +16,9 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
               "floor" grins shut, "floor:open" gapes, "floor:sick" has a tummy ache, "floor:asleep"
   clock       the Town Clock (five_minutes): a big round clock with arms, legs and a toothy grin, about 5.7 tall at
               scale 1. "clock:open" (mouth wide open), "clock:worried", "clock:asleep"
+  lostbox     the hungry Lost and Found box (lost_found): a chunky orange crate, 5.4 wide, 4.9 tall at scale 1, hollow
+              (a person can stand inside when it is open). Its lid is the top jaw and holds the eyes. Options: "open",
+              "half" (closing), "locked" (padlock), "burp", "worried", "left" / "right" (looks that way), "grin"
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
 Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "style": "queen", "scale": 4, ...}].
@@ -25,7 +28,7 @@ import math
 import proplib
 
 STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper",
-          "meatball", "cookie", "pizza", "sandwich", "pudding", "floor", "clock")
+          "meatball", "cookie", "pizza", "sandwich", "pudding", "floor", "clock", "lostbox")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -398,6 +401,71 @@ def clock(k, opt=""):
             k.box((0.27, 0.05, 0.46), (u * 0.8, 0.64, cz - 1.02 + 0.30 * u * u), "#3a0712", rot=(0, -30 * u, 0), bevel=0.0)
 
 
+def lostbox(k, opt=""):
+    import bpy
+    import sets_school
+    wood, dark, trim, inside = "#f07f22", "#b9530f", "#ffd23f", "#4a0d1c"
+    W, D, z0, H, T = 5.4, 3.6, 0.35, 2.9, 0.28
+    yf = D / 2
+    for sx in (-1, 1):                                                                     # stubby feet
+        k.box((1.1, 1.5, 0.45), (sx * 1.7, 0.6, 0.22), "#5b2a0c", bevel=0.15)
+    k.box((W, D, T), (0, 0, z0 + T / 2), dark, bevel=0.05)                                 # hollow crate: floor + 4 walls
+    for sy in (-1, 1):
+        k.box((W, T, H), (0, sy * (yf - T / 2), z0 + H / 2), wood, bevel=0.08)
+        k.box((W - 0.5, 0.05, H - 0.2), (0, sy * (yf - T - 0.02), z0 + H / 2), inside, bevel=0.0)
+    for sx in (-1, 1):
+        k.box((T, D, H), (sx * (W / 2 - T / 2), 0, z0 + H / 2), wood, bevel=0.08)
+        k.box((0.05, D - 0.5, H - 0.2), (sx * (W / 2 - T - 0.02), 0, z0 + H / 2), inside, bevel=0.0)
+        k.box((0.55, 0.16, H + 0.04), (sx * (W / 2 - 0.27), yf + 0.03, z0 + H / 2), dark, bevel=0.05)   # corner posts
+    k.box((W, 0.14, 0.3), (0, yf + 0.03, z0 + 0.17), dark, bevel=0.05)
+    k.box((4.2, 0.12, 1.55), (0, yf + 0.06, z0 + 1.2), "#fff7e0", bevel=0.08)              # the sign
+    for body, z, size in (("LOST &", 1.62, 0.62), ("FOUND", 0.93, 0.62)):
+        t = sets_school.text(body, (0, yf + 0.14, z0 + z), size, "#c81e1e", extrude=0.03)
+        t.parent = k.root
+    shut = not any(o in opt for o in ("open", "half", "burp"))
+    tilt = 4 if "locked" in opt else 9 if shut else 20 if "half" in opt else 26 if "burp" in opt else 46
+    top = z0 + H
+    n = 9
+    for i in range(n):                                                                     # bottom teeth on the rim
+        k.cyl(0.24, 0.5, (-2.2 + i * 4.4 / (n - 1), yf - 0.16, top + (0.2 if not shut else 0.05)), "#ffffff", r2=0.03, sides=4, bevel=0.0)
+    if not shut:                                                                           # tongue hanging over the rim
+        k.box((1.5, 2.6, 0.24), (0.9, 0.5, top - 0.12), "#f0567a", rot=(-6, 0, 0), bevel=0.1)
+        k.box((1.5, 0.24, 1.0), (0.9, yf + 0.24, top - 0.5), "#f0567a", bevel=0.1)
+    lid = bpy.data.objects.new("lid", None)                                                # hinge at the back edge
+    bpy.context.scene.collection.objects.link(lid)
+    lid.parent = k.root
+    lid.location = (0, -yf, top)
+    lid.rotation_euler = (math.radians(tilt), 0, 0)
+    before = set(k.root.children)
+    k.box((W + 0.3, D + 0.3, 0.75), (0, yf, 0.42), wood, bevel=0.14)
+    k.box((W + 0.42, 0.5, 0.85), (0, D - 0.05, 0.42), dark, bevel=0.1)
+    k.box((W - 0.4, D - 0.4, 0.06), (0, yf, 0.02), inside, bevel=0.0)
+    for sx in (-1, 1):
+        k.box((0.5, D + 0.4, 0.85), (sx * 1.9, yf, 0.44), trim, bevel=0.08)
+    for i in range(n - 1):
+        k.cyl(0.24, 0.5, (-1.93 + i * 3.86 / (n - 2), D - 0.1, -0.2), "#ffffff", r2=0.03, sides=4, rot=(180, 0, 0), bevel=0.0)
+    for o in set(k.root.children) - before:
+        o.parent = lid
+    a = math.radians(tilt)                                                                 # eyes ride on the lid, facing front
+    ey, ez = -yf + D * math.cos(a) - 0.75 * math.sin(a), top + D * math.sin(a) + 0.8 * math.cos(a)
+    before = set(k.root.children)
+    r = 0.78
+    look = 1 if "left" in opt else -1 if "right" in opt else 0      # the viewer's left = +x
+    for sx in (-1, 1):
+        k.sphere(r * 1.15, (sx * 1.05, ey - 0.5, ez + 0.3), wood, scale=(1, 0.8, 1.05), rough=0.5)
+        k.sphere(r, (sx * 1.05, ey - 0.12, ez + 0.36), "#ffffff", scale=(1, 0.6, 1.1), rough=0.3)
+        k.sphere(r * 0.46, (sx * 1.05 * (1 if look else 0.86) + look * 0.36, ey + 0.27, ez + 0.3), "#111111", scale=(1, 0.5, 1), rough=0.2)
+        k.sphere(r * 0.13, (sx * 1.05 * (1 if look else 0.86) + look * 0.36 + 0.1, ey + 0.44, ez + 0.42), "#ffffff", rough=0.2)
+        soft = "worried" in opt or look
+        k.box((1.5, 0.34, 0.27), (sx * 1.05, ey + 0.12, ez + (1.3 if soft else 1.08)), "#3b1404", rot=(0, sx * (20 if soft else -22), 0), bevel=0.06)
+    if "worried" in opt or look:
+        k.sphere(0.2, (2.1, ey + 0.1, ez + 0.75), "#7dd3fc", scale=(0.8, 0.6, 1.4))         # sweat
+    if "locked" in opt:
+        k.box((1.15, 0.45, 1.0), (0, yf + 0.36, top - 0.42), "#facc15", bevel=0.12)
+        k.torus(0.38, 0.1, (0, yf + 0.36, top + 0.1), "#9ca3af", rot=(90, 0, 0))
+        k.box((0.18, 0.1, 0.4), (0, yf + 0.6, top - 0.45), "#1f1720", bevel=0.03)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -420,6 +488,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         floor_mouth(k, arg)
     elif style == "clock":
         clock(k, arg)
+    elif style == "lostbox":
+        lostbox(k, arg)
     elif style in ("meatball", "cookie", "pizza", "sandwich", "pudding"):
         {"meatball": meatball, "cookie": cookie_monster, "pizza": pizza_monster,
          "sandwich": sandwich, "pudding": pudding}[style](k, arg)

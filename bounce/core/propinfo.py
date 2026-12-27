@@ -97,6 +97,14 @@ PROPS = {
     "wrist_clock":  dict(size=(1.2, 1.6, 1.2), hand=True, grip=(0.0, 0.0, -0.95), hold_rot=(0.0, 0.0, 0.0)),
     "wrist_sundial": dict(size=(1.2, 1.6, 1.2), hand=True, grip=(0.0, 0.0, -0.95), hold_rot=(0.0, 0.0, 0.0)),
     "clock_tower":  dict(size=(6.4, 5.2, 20.0)),
+    # lost and found (2026-12-27)
+    "backpack":     dict(size=(1.9, 1.5, 2.5), hand=True),
+    "shoe":         dict(size=(1.1, 1.95, 1.2), hand=True),
+    "shoe_on":      dict(size=(1.16, 1.9, 1.1)),
+    "sock_on":      dict(size=(1.14, 1.5, 1.4)),
+    "smartphone":   dict(size=(0.95, 0.2, 1.7)),
+    "burp_cloud":   dict(size=(2.9, 1.6, 2.3)),
+    "setting_sun":  dict(size=(18.0, 0.6, 18.0)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

@@ -234,7 +234,7 @@ def _turkey_keys(start, legs, pecks, dur, speed=5.5, z0=0.0):
 
 
 SOLID = {"meatball": (1.05, 2.25), "cookie": (1.3, 2.8), "pizza": (1.4, 3.1), "sandwich": (1.3, 2.4),
-         "pudding": (1.2, 1.8), "clock": (1.9, 5.7)}         # food creatures: half width, height at scale 1 (checks, line of sight)
+         "pudding": (1.2, 1.8), "clock": (1.9, 5.7), "lostbox": (2.7, 4.6)}         # food creatures: half width, height at scale 1 (checks, line of sight)
 
 
 def _roll_keys(tk, legs, dur, z0):
@@ -323,7 +323,7 @@ def add_turkeys(S, b, at, actors):
         extra = {}
         if kind == "floor":                          # flat in the ground: never hides, never blocks
             extra = dict(half=(0.2, 0.2, 0.05))
-        if kind in SOLID:
+        if kind in SOLID and tk.get("solid", True):  # "solid": false = someone stands inside it on purpose
             hw, ht = SOLID[kind]
             extra = dict(half=(hw, hw, ht / 2), pivot=ht / 2, solid=True)
         # "faces": [["w0", "asleep"], ["w4", ""], ["w9", "open"]]: swap the creature's face on cues
@@ -544,6 +544,8 @@ def build_beat(plan, i):
     for name, off in (b.get("stash") or {}).items():    # "stash": {"leo": "w3"} = mustache until w3 (true = all beat)
         if name in actors:
             actors[name].stash = 999.0 if off is True else at(off)
+    for name in b.get("inside", []):                    # "inside": ["theo"] = stands inside a creature on purpose
+        S.gulps = getattr(S, "gulps", []) + [(name, 0.0, 999.0)]
     dur = S.duration
     busy, falls, walkers, reactions = set(), [], [], []
     for d in b.get("do", []):

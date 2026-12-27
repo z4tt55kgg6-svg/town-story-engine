@@ -832,6 +832,61 @@ def chess_set(k):                                            # small table with 
         k.sphere(0.11, (x, y, 2.68 + h), c)
 
 
+def backpack(k):
+    k.box((1.9, 1.0, 2.2), (0, 0, 1.15), "#7c3aed", bevel=0.3)
+    k.box((1.5, 0.5, 1.0), (0, 0.6, 0.75), "#6d28d9", bevel=0.18)                 # front pocket
+    k.box((1.7, 0.1, 0.1), (0, 0.52, 1.6), "#facc15", bevel=0.02)                  # zip
+    k.box((1.1, 0.06, 0.07), (0, 0.86, 1.05), "#facc15", bevel=0.02)
+    k.torus(0.28, 0.08, (0, 0, 2.3), "#4c1d95", rot=(90, 0, 0))
+    for sx in (-1, 1):
+        k.box((0.28, 0.2, 1.7), (sx * 0.55, -0.58, 1.2), "#4c1d95", bevel=0.06)
+
+
+def shoe(k):                                                 # Leo's left shoe: red high-top with a white sole
+    k.box((1.1, 1.95, 0.26), (0, 0.22, 0.13), "#ffffff", bevel=0.08)
+    k.box((1.02, 1.0, 0.95), (0, -0.2, 0.68), "#e11d2e", bevel=0.14)
+    k.box((1.02, 1.0, 0.5), (0, 0.62, 0.47), "#e11d2e", bevel=0.16)
+    k.box((0.9, 0.35, 0.34), (0, 1.0, 0.38), "#ffffff", bevel=0.12)                # toe cap
+    for i in range(3):
+        k.box((0.62, 0.09, 0.08), (0, 0.32 + i * 0.2, 0.86 - i * 0.07), "#ffffff", rot=(-20, 0, 0), bevel=0.02)
+    k.sphere(0.2, (0.52, -0.2, 0.8), "#ffffff", scale=(0.25, 1, 1))
+
+
+def shoe_on(k):                                              # the same shoe worn over an R6 foot (1 x 1 stud)
+    k.box((1.16, 1.7, 0.24), (0, 0.2, 0.12), "#ffffff", bevel=0.06)
+    k.box((1.12, 1.12, 0.95), (0, 0, 0.62), "#e11d2e", bevel=0.08)
+    k.box((1.1, 0.6, 0.5), (0, 0.72, 0.45), "#e11d2e", bevel=0.14)
+    k.box((0.98, 0.26, 0.3), (0, 0.98, 0.36), "#ffffff", bevel=0.1)
+    for i in range(3):
+        k.box((0.66, 0.09, 0.08), (0, 0.6 + i * 0.13, 0.76 - i * 0.05), "#ffffff", rot=(-20, 0, 0), bevel=0.02)
+
+
+def sock_on(k):                                              # a bare sock over an R6 foot
+    k.box((1.1, 1.12, 1.35), (0, 0, 0.7), "#f8fafc", bevel=0.1, rough=0.9)
+    k.box((1.04, 0.62, 0.5), (0, 0.62, 0.27), "#f8fafc", bevel=0.18, rough=0.9)
+    for z, c in ((1.2, "#2563eb"), (0.98, "#22c55e")):
+        k.box((1.14, 1.16, 0.14), (0, 0, z), c, bevel=0.02, rough=0.9)
+    k.sphere(0.24, (0.2, 0.9, 0.36), "#e0a27e", scale=(1, 0.4, 0.8))               # toe poking through a hole
+
+
+def smartphone(k):
+    k.box((0.95, 0.14, 1.7), (0, 0, 0.85), "#111827", bevel=0.08)
+    k.box((0.82, 0.04, 1.45), (0, 0.07, 0.87), "#38bdf8", emit=0.8, bevel=0.02)
+    for i in range(6):
+        k.box((0.16, 0.03, 0.16), (-0.25 + (i % 3) * 0.25, 0.1, 1.3 - (i // 3) * 0.3),
+              ("#f43f5e", "#facc15", "#22c55e", "#ffffff", "#a855f7", "#f97316")[i], bevel=0.02)
+
+
+def burp_cloud(k):
+    for x, y, z, r in ((0, 0, 1.1, 0.85), (-0.75, 0.1, 0.9, 0.6), (0.8, 0, 0.95, 0.65), (0.3, 0.1, 1.7, 0.6), (-0.4, 0, 1.6, 0.55)):
+        k.sphere(r, (x, y, z), "#9be15d", rough=0.9, emit=0.15)
+
+
+def setting_sun(k):                                          # huge low sun behind the buildings; move it down with a path
+    k.cyl(9.0, 0.4, (0, 0, 9.0), "#ffd36b", rot=(90, 0, 0), sides=64, emit=2.2, bevel=0.0)
+    k.cyl(11.5, 0.2, (0, -0.4, 9.0), "#ff9a4d", rot=(90, 0, 0), sides=64, emit=1.0, bevel=0.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -840,7 +895,8 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon "
     "fork pea bell school_bell lunch_table chess_set "
     "mop mop_bucket glue poster_board trash_can dodgeball trophy tree "
-    "alarm_clock bathtub bingo_card bingo_cage minutes mustache wrist_clock wrist_sundial clock_tower").split()}
+    "alarm_clock bathtub bingo_card bingo_cage minutes mustache wrist_clock wrist_sundial clock_tower "
+    "backpack shoe shoe_on sock_on smartphone burp_cloud setting_sun").split()}
 
 
 def build(name, parent=None):

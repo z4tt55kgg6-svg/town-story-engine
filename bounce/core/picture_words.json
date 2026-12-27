@@ -481,7 +481,9 @@
    ],
    "need": [
     "verb:eat",
-    "verb:gulped", "verb:swallowed"
+    "verb:gulped",
+    "verb:swallowed",
+    "creature:lostbox"
    ]
   },
   {
@@ -533,7 +535,8 @@
     "hands"
    ],
    "need": [
-    "verb:give"
+    "verb:give",
+    "prop:backpack"
    ]
   },
   {
@@ -581,7 +584,8 @@
    "need": [
     "bug:antennae",
     "verb:pop",
-    "verb:burst", "verb:spat"
+    "verb:burst",
+    "verb:spat"
    ]
   },
   {
@@ -792,7 +796,8 @@
    "need": [
     "verb:fly",
     "verb:land",
-    "creature:firefly"
+    "creature:firefly",
+    "verb:burst"
    ]
   },
   {
@@ -1067,7 +1072,10 @@
     "swallow"
    ],
    "need": [
-    "verb:gulped", "verb:swallowed", "creature:floor"
+    "verb:gulped",
+    "verb:swallowed",
+    "creature:floor",
+    "creature:lostbox"
    ]
   },
   {
@@ -1079,17 +1087,134 @@
     "prop:chess_set"
    ]
   },
-    {"words": ["mop", "mopping"], "need": ["held:mop"]},
-    {"words": ["glue"], "need": ["held:glue", "prop:glue"]},
-    {"words": ["dodgeball"], "need": ["prop:dodgeball"]},
-    {"words": ["trash"], "need": ["prop:trash"]},
-    {"words": ["tree"], "need": ["prop:tree"]},
-    {"words": ["knees"], "need": ["verb:sink"]},
-  {"words": ["clock"], "need": ["creature:clock", "prop:alarm_clock", "prop:alarm"]},
-  {"words": ["sundial"], "need": ["held:wrist_sundial"]},
-  {"words": ["bathtub"], "need": ["prop:bathtub"]},
-  {"words": ["bingo"], "need": ["held:bingo_card"]},
-  {"words": ["taxes"], "need": ["held:homework"]},
-  {"words": ["tower"], "need": ["prop:tower"]}
+  {
+   "words": [
+    "mop",
+    "mopping"
+   ],
+   "need": [
+    "held:mop"
+   ]
+  },
+  {
+   "words": [
+    "glue"
+   ],
+   "need": [
+    "held:glue",
+    "prop:glue"
+   ]
+  },
+  {
+   "words": [
+    "dodgeball"
+   ],
+   "need": [
+    "prop:dodgeball"
+   ]
+  },
+  {
+   "words": [
+    "trash"
+   ],
+   "need": [
+    "prop:trash"
+   ]
+  },
+  {
+   "words": [
+    "tree"
+   ],
+   "need": [
+    "prop:tree"
+   ]
+  },
+  {
+   "words": [
+    "knees"
+   ],
+   "need": [
+    "verb:sink"
+   ]
+  },
+  {
+   "words": [
+    "clock"
+   ],
+   "need": [
+    "creature:clock",
+    "prop:alarm_clock",
+    "prop:alarm"
+   ]
+  },
+  {
+   "words": [
+    "sundial"
+   ],
+   "need": [
+    "held:wrist_sundial"
+   ]
+  },
+  {
+   "words": [
+    "bathtub"
+   ],
+   "need": [
+    "prop:bathtub"
+   ]
+  },
+  {
+   "words": [
+    "bingo"
+   ],
+   "need": [
+    "held:bingo_card"
+   ]
+  },
+  {
+   "words": [
+    "taxes"
+   ],
+   "need": [
+    "held:homework"
+   ]
+  },
+  {
+   "words": [
+    "tower"
+   ],
+   "need": [
+    "prop:tower"
+   ]
+  },
+  {
+   "words": [
+    "backpack"
+   ],
+   "need": [
+    "prop:backpack",
+    "held:backpack"
+   ]
+  },
+  {
+   "words": [
+    "shoe",
+    "shoes"
+   ],
+   "need": [
+    "prop:shoe",
+    "held:shoe",
+    "prop:leftfoot"
+   ]
+  },
+  {
+   "words": [
+    "burps",
+    "burp"
+   ],
+   "need": [
+    "prop:burp0"
+   ]
+  }
  ]
 }
