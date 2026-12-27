@@ -159,7 +159,7 @@ beat('The principal tried. "She\'s, um, a student?" Burp.', H, {"principal": [-2
      turkeys=[bx([["w0", "open"], ["w7", "burp"]])], frames=[fr("r", -1.0, 0, 9, 9.4, 8)], props=burp("w7"), sfx=[["boing", "w7", 0.8]])
 
 beat("The lid started to close.", H, {"mia": [0, BY, 0]}, [d("mia", "face", 0, face="terror"), d("mia", "pose", "w1", pose="both_arms_up", face="scream", hold=4)],
-     [shot(0, "prop:box", width=0.88, punch="w4")], look=D, flying=dict(mia=1.05), inside=["mia"], frames=[FULL],
+     [shot(0, "prop:box", width=0.88, punch="w4")], look=D, flying=dict(mia=1.3), inside=["mia"], frames=[FULL],
      turkeys=[bx([["w0", "open"], ["w3+0.1", "half"]], solid=False)], sfx=[["wood_knock", "w3+0.1", 0.8]])
 
 # ---- Leo steps up

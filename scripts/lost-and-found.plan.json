@@ -2769,7 +2769,7 @@
    ],
    "look": "hall_dusk",
    "flying": {
-    "mia": 1.05
+    "mia": 1.3
    },
    "inside": [
     "mia"
