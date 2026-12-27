@@ -1,5 +1,6 @@
 {
  "cast": {
+  "doc": "doctor",
   "leo": "red",
   "mia": "mia",
   "jax": "jax",
@@ -682,7 +683,7 @@
    }
   },
   {
-   "text": "Dex once hit zero on a roller coaster. He says it was his best nap ever.",
+   "text": "Dex once hit zero on a roller coaster. He said, \"Best nap ever.\"",
    "set": "park",
    "place": {
     "dex": [
@@ -804,6 +805,13 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "dex",
+     10,
+     12
+    ]
    ]
   },
   {
@@ -876,7 +884,7 @@
    ]
   },
   {
-   "text": "My uncle keeps himself on airplane mode. You can talk to him. He just can't hear you.",
+   "text": "My uncle keeps himself on airplane mode. I said, \"Happy birthday!\" He said, \"What?\"",
    "set": "driveway",
    "place": {
     "uncle": [
@@ -942,7 +950,7 @@
     {
      "who": "leo",
      "do": "face",
-     "at": "w14",
+     "at": "w13",
      "face": "tired"
     }
    ],
@@ -979,6 +987,18 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "leo",
+     9,
+     10
+    ],
+    [
+     "uncle",
+     13,
+     13
+    ]
    ]
   },
   {
@@ -1195,6 +1215,61 @@
    "life": [
     0,
     0
+   ]
+  },
+  {
+   "text": "She said, \"Sleep is for smartphones.\"",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "at": "w2",
+     "nod": 8,
+     "turn": 12
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w5",
+     "face": "wink"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "not_shown": {
+    "sleep": "she is wide awake"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "grandma",
+     2,
+     5
+    ]
    ]
   },
   {
@@ -2001,8 +2076,15 @@
      "on": "leo",
      "size": "medium",
      "az": 18,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "az": -10,
      "height": "chest",
-     "punch": "w6"
+     "punch": "w7"
     }
    ],
    "signs": [
@@ -2501,7 +2583,7 @@
    ]
   },
   {
-   "text": "My mom took my phone away for one hour. I just stared at a wall.",
+   "text": "My mom took my phone away for one hour. She said, \"Go play.\" I just stared at a wall.",
    "set": "bedroom",
    "place": {
     "mom": [
@@ -2537,13 +2619,13 @@
     {
      "who": "leo",
      "do": "face",
-     "at": "w9",
+     "at": "w13",
      "face": "blank"
     },
     {
      "who": "leo",
      "do": "turn",
-     "at": "w9",
+     "at": "w13",
      "yaw": -50
     }
    ],
@@ -2560,7 +2642,7 @@
      "world_az": true
     },
     {
-     "at": "w9",
+     "at": "w13",
      "on": "leo",
      "size": "close",
      "az": 20,
@@ -2573,6 +2655,13 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "mom",
+     11,
+     12
+    ]
    ]
   },
   {
@@ -3908,7 +3997,81 @@
    ]
   },
   {
-   "text": "I asked my teacher. He was at four percent. He'd been at four percent since September.",
+   "text": "He said, \"Tax.\"",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "punch": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TAX",
+     "z": 7.4,
+     "show": "w2",
+     "color": "#ef4444",
+     "over": "jax",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "jax",
+     2,
+     2
+    ]
+   ]
+  },
+  {
+   "text": "I asked my teacher. He was at four percent. He said, \"Since September.\"",
    "set": "school_hall",
    "place": {
     "teacher": [
@@ -4001,6 +4164,13 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "teacher",
+     11,
+     12
+    ]
    ]
   },
   {
@@ -4547,6 +4717,17 @@
      },
      "size": "medium",
      "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": {
+      "x": 1.1,
+      "y": 1.2
+     },
+     "size": "medium",
+     "az": 12,
      "height": "chest",
      "world_az": true
     }
@@ -5615,16 +5796,38 @@
    }
   },
   {
-   "text": "My doctor says you should never do that. I did it anyway.",
+   "text": "My doctor said, \"Never do that.\" I did it anyway.",
    "set": "school_hall",
    "place": {
     "leo": [
-     0,
+     2.2,
      0.6,
-     0
+     20
+    ],
+    "doc": [
+     -2.2,
+     0.8,
+     -20
     ]
    },
    "do": [
+    {
+     "who": "doc",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "doc",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "sus"
+    },
     {
      "who": "leo",
      "do": "face",
@@ -5664,13 +5867,17 @@
    "shots": [
     {
      "at": 0,
-     "on": "leo",
-     "size": "close",
-     "az": -10,
-     "height": "chest"
+     "on": [
+      "leo",
+      "doc"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
     },
     {
-     "at": "w8",
+     "at": "w6",
      "on": "leo",
      "size": "medium",
      "az": 10,
@@ -5691,9 +5898,13 @@
     0,
     0
    ],
-   "not_shown": {
-    "doctor": "Leo only quotes him"
-   }
+   "say": [
+    [
+     "doc",
+     3,
+     5
+    ]
+   ]
   },
   {
    "text": "She opened her eyes. We were both at twenty-five percent.",
@@ -6043,7 +6254,7 @@
    ]
   },
   {
-   "text": "We talked about school. We talked about penguins. She knew about the rocks.",
+   "text": "We talked about school. We talked about penguins. She said, \"I know about the rocks.\"",
    "set": "driveway",
    "place": {
     "leo": [
@@ -6145,6 +6356,13 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "mia",
+     10,
+     14
+    ]
    ]
   },
   {
@@ -6971,7 +7189,7 @@
    ]
   },
   {
-   "text": "Nobody's buying.",
+   "text": "He said, \"Fine. Nineteen.\" Nobody's buying.",
    "set": "school_hall",
    "place": {
     "jax": [
@@ -7021,8 +7239,15 @@
    "sfx": [
     [
      "thud",
-     "w1",
+     "w4",
      0.5
+    ]
+   ],
+   "say": [
+    [
+     "jax",
+     2,
+     3
     ]
    ]
   },

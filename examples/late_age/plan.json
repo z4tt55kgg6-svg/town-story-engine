@@ -3437,6 +3437,14 @@
      "az": 0,
      "height": "chest",
      "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "leo45",
+     "size": "medium",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
     }
    ],
    "signs": [

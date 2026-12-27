@@ -3479,6 +3479,13 @@
      "az": 0,
      "height": "chest",
      "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "dex",
+     "size": "medium",
+     "az": -6,
+     "height": "chest"
     }
    ],
    "signs": [
@@ -4411,6 +4418,13 @@
      "az": 0,
      "height": "chest",
      "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
     }
    ],
    "signs": [
@@ -6488,7 +6502,7 @@
      0
     ],
     "jax": [
-     -2.4,
+     -3.3,
      0.4,
      0
     ]
