@@ -545,7 +545,7 @@ def power_cord(k):
         x0, x1 = -1.6 + 3.2 * i / n, -1.6 + 3.2 * (i + 1) / n
         z0, z1 = 0.2 + 0.5 * (x0 / 1.6) ** 2, 0.2 + 0.5 * (x1 / 1.6) ** 2
         L = math.hypot(x1 - x0, z1 - z0) + 0.04
-        k.box((L, 0.14, 0.14), ((x0 + x1) / 2, 0, (z0 + z1) / 2), "#4ade80", rot=(0, -math.degrees(math.atan2(z1 - z0, x1 - x0)), 0), emit=1.2, bevel=0.03)
+        k.box((L, 0.24, 0.24), ((x0 + x1) / 2, 0, (z0 + z1) / 2), "#4ade80", rot=(0, -math.degrees(math.atan2(z1 - z0, x1 - x0)), 0), emit=1.2, bevel=0.03)
     for x in (-1.75, 1.75):
         k.box((0.4, 0.3, 0.3), (x, 0, 0.72), "#f8fafc", bevel=0.05)
 
@@ -556,6 +556,16 @@ def flip_phone(k):
     k.box((0.55, 0.14, 0.7), (0, 0.1, 1.02), "#9ca3af", rot=(-16, 0, 0), bevel=0.05)
     k.box((0.4, 0.04, 0.4), (0, 0.0, 1.04), "#86efac", rot=(-16, 0, 0), emit=0.8, bevel=0.0)
     k.cyl(0.04, 0.5, (0.22, 0.2, 1.55), "#4b5563", sides=8, bevel=0.0)
+    k.box((0.36, 0.04, 0.2), (0, 0.24, 1.1), "#86efac", rot=(-16, 0, 0), emit=0.8, bevel=0.0)   # little outside screen
+    for i in range(9):
+        k.box((0.1, 0.04, 0.08), (-0.15 + (i % 3) * 0.15, 0.08, 0.5 - (i // 3) * 0.15), "#1f2937", bevel=0.0)
+
+
+def note(k):
+    # a little white note with handwriting; the writing faces +y
+    k.box((1.2, 0.04, 1.1), (0, 0, 0.55), "#fef9c3", rough=0.9, bevel=0.0)
+    for i, w in enumerate((0.8, 0.95, 0.6, 0.85)):
+        k.box((w, 0.02, 0.06), (-(0.95 - w) / 2, 0.03, 0.9 - i * 0.2), "#1d4ed8", bevel=0.0)
 
 
 def penguin(k):
@@ -866,7 +876,7 @@ def finish_ribbon(k):
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box pizza_whole nest night_light console skateboard bike "
-    "power_cord flip_phone penguin flame horse mop soup_splash melt_puddle king_poster homework_monster "
+    "note power_cord flip_phone penguin flame horse mop soup_splash melt_puddle king_poster homework_monster "
     "swing_set bleachers stairs marker hand_mirror carpet_sample party_hat phone_loose dog dog_shoe sneaker alarm_clock false_teeth purse disco_ball smoke_puff beard_loose school_desk pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}

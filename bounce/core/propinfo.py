@@ -66,6 +66,7 @@ PROPS = {
     "homework_monster": dict(size=(2.2, 0.9, 3.6)),
     "power_cord":   dict(size=(3.9, 0.3, 1.0)),
     "flip_phone":   dict(size=(0.55, 0.3, 1.7), hand=True),
+    "note":         dict(size=(1.2, 0.1, 1.1), hand=True),
     "penguin":      dict(size=(2.0, 1.8, 3.0)),
     "party_hat":    dict(size=(1.6, 1.6, 2.1)),
     "phone_loose":  dict(size=(0.75, 0.2, 1.4)),
