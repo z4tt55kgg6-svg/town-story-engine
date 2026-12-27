@@ -582,6 +582,62 @@ def penguin(k):
         k.box((0.18, 0.55, 1.3), (x, 0, 1.25), "#1f2937", rot=(0, -14 if x > 0 else 14, 0), bevel=0.08)
 
 
+def cake_slice(k):
+    # one big slice of layer cake with frosting and a cherry
+    for z, h, c in ((0.3, 0.6, "#d9a066"), (0.72, 0.24, "#f9a8d4"), (1.14, 0.6, "#d9a066"), (1.58, 0.28, "#fbcfe8")):
+        k.box((1.5, 2.0, h), (0, 0, z), c, bevel=0.05)
+    k.sphere(0.24, (0, 0.3, 1.9), "#dc2626", rough=0.2)
+
+
+def cat(k):
+    # a blocky orange cat; nose toward +y
+    c, d = "#f59e42", "#b45309"
+    k.box((0.8, 1.7, 0.8), (0, 0, 0.95), c, bevel=0.1)
+    for y in (-0.4, 0.1):
+        k.box((0.84, 0.2, 0.5), (0, y, 1.12), d, bevel=0.03)
+    for x in (-0.25, 0.25):
+        for y in (-0.6, 0.6):
+            k.box((0.22, 0.24, 0.6), (x, y, 0.3), c, bevel=0.04)
+    k.box((0.95, 0.8, 0.85), (0, 1.05, 1.6), c, bevel=0.12)
+    for x in (-0.3, 0.3):
+        k.cyl(0.2, 0.36, (x, 1.0, 2.15), d, r2=0.02, sides=4, bevel=0.0)
+        k.box((0.15, 0.05, 0.22), (x * 0.75, 1.46, 1.72), "#111827", bevel=0.0)
+    k.box((0.14, 0.08, 0.1), (0, 1.47, 1.5), "#f472b6", bevel=0.0)
+    k.box((0.16, 0.16, 1.1), (0, -0.95, 1.6), d, rot=(18, 0, 0), bevel=0.05)
+
+
+def cash_pile(k):
+    # a heap of green bills
+    r = random.Random(4)
+    for i in range(46):
+        a, q = r.uniform(0, 6.28), r.random() ** 0.6
+        z = 0.06 + (1 - q) * 1.0 * r.random()
+        k.box((1.0, 0.48, 0.05), (1.7 * q * math.cos(a), 1.1 * q * math.sin(a), z), ("#22c55e", "#86efac", "#16a34a")[i % 3], rot=(r.uniform(-14, 14), r.uniform(-14, 14), r.uniform(0, 180)), bevel=0.0)
+
+
+def cash_rain(k):
+    # bills in the air
+    r = random.Random(9)
+    for i in range(22):
+        k.box((0.9, 0.44, 0.05), (r.uniform(-2, 2), r.uniform(-0.6, 0.6), r.uniform(0, 4.5)), ("#22c55e", "#86efac")[i % 2], rot=(r.uniform(-50, 50), r.uniform(-50, 50), r.uniform(0, 180)), bevel=0.0)
+
+
+def backpack(k):
+    # a huge stuffed school backpack; pockets face +y
+    k.box((3.4, 2.2, 3.8), (0, 0, 1.9), "#db2777", bevel=0.4)
+    k.box((2.6, 0.7, 1.7), (0, 1.25, 1.1), "#9d174d", bevel=0.2)
+    k.box((2.2, 0.08, 0.1), (0, 1.62, 1.6), "#fbcfe8", bevel=0.0)
+    k.torus(0.5, 0.12, (0, 0, 3.95), "#9d174d", rot=(90, 0, 0))
+    k.box((1.6, 0.06, 0.7), (0, 1.12, 2.8), "#fef9c3", bevel=0.0)
+    k.box((1.2, 0.04, 0.12), (0, 1.16, 2.8), "#111827", bevel=0.0)
+
+
+def corn(k):
+    k.cyl(0.2, 1.1, (0, 0, 0.75), "#facc15", r2=0.1, sides=12)
+    for x in (-0.16, 0.16):
+        k.box((0.1, 0.24, 0.7), (x, 0, 0.35), "#16a34a", rot=(0, 14 if x > 0 else -14, 0), bevel=0.02)
+
+
 def party_hat(k):
     # a striped cone with a pom-pom; the open bottom sits on a head
     for i, c in enumerate(("#ef4444", "#facc15", "#3b82f6", "#f472b6")):
@@ -876,7 +932,7 @@ def finish_ribbon(k):
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box pizza_whole nest night_light console skateboard bike "
-    "note power_cord flip_phone penguin flame horse mop soup_splash melt_puddle king_poster homework_monster "
+    "cake_slice cat cash_pile cash_rain backpack corn note power_cord flip_phone penguin flame horse mop soup_splash melt_puddle king_poster homework_monster "
     "swing_set bleachers stairs marker hand_mirror carpet_sample party_hat phone_loose dog dog_shoe sneaker alarm_clock false_teeth purse disco_ball smoke_puff beard_loose school_desk pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
