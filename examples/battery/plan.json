@@ -3088,7 +3088,7 @@
      "at": "w12",
      "on": "leo",
      "size": "medium",
-     "az": -48,
+     "az": 48,
      "height": "chest",
      "follow": true
     }
