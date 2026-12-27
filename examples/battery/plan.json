@@ -5898,6 +5898,9 @@
     0,
     0
    ],
+   "not_shown": {
+    "doctor": "the doctor stands right there"
+   },
    "say": [
     [
      "doc",
@@ -6185,8 +6188,8 @@
     ]
    ],
    "life": [
-    1,
-    1
+    0,
+    0
    ]
   },
   {
@@ -7215,6 +7218,13 @@
    "shots": [
     {
      "at": 0,
+     "on": "jax",
+     "size": "close",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
      "on": "jax",
      "size": "wide",
      "az": 8,
