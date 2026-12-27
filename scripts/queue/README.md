@@ -8,8 +8,8 @@ make multiple parts until it loses enough engagement".
 2. ghosting - drawing (56 of 64 scenes at 9:30 PM Eastern, Dec 26)
 3. literally - 2:51, READY TO DRAW, goes first after ghosting (tools/auto/literalplan.py)
 4. crush_sign - 2:46, READY TO DRAW, after literally (tools/auto/crushplan.py)
-5. late_age - long version written, being recorded, then test pictures (tools/auto/lateplan.py)
-6. battery - long version written, being recorded, then test pictures (tools/auto/batteryplan.py)
+5. late_age - 2:45, READY TO DRAW (tools/auto/lateplan.py)
+6. battery - 2:45, last 5 test pictures being checked (tools/auto/batteryplan.py)
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
