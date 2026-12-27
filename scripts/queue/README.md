@@ -7,7 +7,7 @@ make multiple parts until it loses enough engagement".
 1. never_yawn - POSTED Dec 26, 3:40 PM Eastern: https://www.youtube.com/shorts/MpEGUNvEUMQ (no_mirrors posted Dec 26, noon: https://www.youtube.com/shorts/-sSd6cKeOaQ)
 2. ghosting - drawing (56 of 64 scenes at 9:30 PM Eastern, Dec 26)
 3. literally - 2:51, READY TO DRAW, goes first after ghosting (tools/auto/literalplan.py)
-4. crush_sign - long version written, voice being recorded, then test pictures (tools/auto/crushplan.py)
+4. crush_sign - 2:46, READY TO DRAW, after literally (tools/auto/crushplan.py)
 5. late_age - long version written, being recorded, then test pictures (tools/auto/lateplan.py)
 6. battery - long version written, being recorded, then test pictures (tools/auto/batteryplan.py)
 
