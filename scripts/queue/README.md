@@ -5,8 +5,8 @@ make multiple parts until it loses enough engagement".
 
 ## Order (one is drawn at a time: the computer can only draw one video in about 4-7 hours)
 1. never_yawn - POSTED Dec 26, 3:40 PM Eastern: https://www.youtube.com/shorts/MpEGUNvEUMQ (no_mirrors posted Dec 26, noon: https://www.youtube.com/shorts/-sSd6cKeOaQ)
-2. ghosting - drawing (56 of 64 scenes at 9:30 PM Eastern, Dec 26)
-3. literally - 2:51, READY TO DRAW, goes first after ghosting (tools/auto/literalplan.py)
+2. ghosting - DONE, scheduled for Dec 27, 10 AM Eastern (Metricool id 487705500)
+3. literally - DRAWING since 10:44 PM Eastern, Dec 26 (86 scenes, 2:51)
 4. crush_sign - 2:46, READY TO DRAW, after literally (tools/auto/crushplan.py)
 5. late_age - 2:45, READY TO DRAW (tools/auto/lateplan.py)
 6. battery - 2:45, READY TO DRAW (tools/auto/batteryplan.py)
@@ -16,8 +16,7 @@ make multiple parts until it loses enough engagement".
 Only ghosting keeps its ElevenLabs recording. Do not swap to any other voice without asking.
 
 **Length: 2:45 to 3:00 for every video after ghosting** (user, Dec 26). Never over 3:00 (YouTube Shorts limit); aim for about 2:50,
-which is about 690-710 words with the free Adam voice. The four stories planned at 1:36-1:42 (crush_sign, late_age, literally, battery) must be
-made longer BEFORE drawing. crush_sign gets a full new recording with the free Adam, so the voice doesn't change halfway.
+which is about 690-710 words with the free Adam voice. The four stories above are already that long.
 
 ## Ideas, no script yet
 - Copy someone's homework and you turn into them (swap avatars)
