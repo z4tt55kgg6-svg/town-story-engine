@@ -2025,6 +2025,19 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "leo",
+     3,
+     4,
+     "phone"
+    ],
+    [
+     "leo",
+     7,
+     7
+    ]
    ]
   },
   {
@@ -2843,6 +2856,13 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "mia",
+     6,
+     8
+    ]
    ]
   },
   {
@@ -2894,6 +2914,13 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "leo",
+     2,
+     5
+    ]
    ]
   },
   {
@@ -3304,6 +3331,13 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "leo",
+     8,
+     10
+    ]
    ]
   },
   {
@@ -3652,6 +3686,13 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "skye",
+     2,
+     4
+    ]
    ]
   },
   {
@@ -3764,7 +3805,14 @@
    ],
    "not_shown": {
     "give": "he holds out his hand for the money"
-   }
+   },
+   "say": [
+    [
+     "jax",
+     5,
+     12
+    ]
+   ]
   },
   {
    "text": "I paid him! He gave me half!",
@@ -4191,7 +4239,8 @@
    "life": [
     0,
     0
-   ]
+   ],
+   "say": []
   },
   {
    "text": "One percent. I wrote my name on the test.",
@@ -5339,7 +5388,15 @@
    "not_shown": {
     "phones": "the note says no phones",
     "walk": "the note says walk"
-   }
+   },
+   "say": [
+    [
+     "mia",
+     2,
+     9,
+     "mia"
+    ]
+   ]
   },
   {
    "text": "So I didn't share ten. I didn't share twenty.",

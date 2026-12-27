@@ -78,6 +78,10 @@ def cmd_voice(a):
     d = clip_dir(a.name)
     if not os.path.exists(os.path.join(d, "script.txt")):
         sys.exit("no script.txt in %s yet: run  python make_video.py new %s --script your_script.txt" % (d, a.name))
+    plan = os.path.join(d, "plan.json")
+    if os.path.exists(plan) and any(b.get("say") for b in json.load(open(plan, encoding="utf8")).get("beats", [])):
+        subprocess.run([sys.executable, os.path.join(ROOT, "audio_tools", "cast_voice.py"), d], check=True)
+        return                                   # story voice: a lively narrator + a voice for every character
     have = glob.glob(os.path.join(d, "audio", "vo_raw.*"))
     if not have or a.redo:
         make_voice(d)

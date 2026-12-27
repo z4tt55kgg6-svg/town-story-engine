@@ -15,6 +15,11 @@ make multiple parts until it loses enough engagement".
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
 Only ghosting keeps its ElevenLabs recording. Do not swap to any other voice without asking.
 
+**Story voices** (user, Dec 26: "make Adam a bit more expressive, give people short dialogue every now and then"): every new video
+has "say" lines, added in the plan script with `say.apply(...)` (tools/auto/say.py). `python make_video.py voice <name>` then uses
+audio_tools/cast_voice.py: a livelier Adam tells the story (he is Leo), each character has their own free voice (CAST list), the
+mouth moves (`<face>_m.png`) and the caption changes colour. Aim for 10-25 short spoken lines in a story. Check: "final" 165-179 s.
+
 **Length: 2:45 to 3:00 for every video after ghosting** (user, Dec 26). Never over 3:00 (YouTube Shorts limit); aim for about 2:50,
 which is about 690-710 words with the free Adam voice. The four stories above are already that long.
 

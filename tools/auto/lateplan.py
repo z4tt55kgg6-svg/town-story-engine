@@ -106,6 +106,9 @@ b("And how old would that make you?",hall,{"leob":[1.5,1.6,5],"miab":[-1.5,1.6,-
 for x in B_:
     x.pop("cast_note",None);x.pop("cut_music",None);x.pop("hidden",None)
     if x["text"].startswith("In this town"): x["place"].pop("kaio")
+# say
+import sys;sys.path.insert(0,'tools/auto');import say
+say.apply(B_,[('And I say things','leo45'),('She said, "Eight','mia'),('Please don','mia'),('I said, "I promise','leo'),('My mom said','mom'),('He said, "I took','dexo'),('I said, "Sorry','leo80'),('She said, "Leo?','miao'),('She said, "You look',['miao','leo80']),('"School starts','miao'),('"What if we','miao')])
 json.dump({"cast":cast,"belly":False,"beats":B_},open(R+'plan.json','w'),indent=1,ensure_ascii=False)
 if os.environ.get('SCRIPT'): open(R+'script.txt','w').write(' '.join(x["text"] for x in B_)+'\n')
 a=' '.join(x["text"] for x in B_).split();s=open(R+'script.txt').read().split()

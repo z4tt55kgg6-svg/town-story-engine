@@ -451,6 +451,9 @@ def _depth_at(a, t):
 
 # ------------------------------------------------------------------ build one beat
 
+OPEN_FACES = {"grin", "evil", "joy", "love", "scream", "shock", "sob", "talk", "yawn"}
+
+
 def build_beat(plan, i):
     global BELLY
     BELLY = plan.p.get("belly", True)
@@ -792,6 +795,25 @@ def build_beat(plan, i):
             for tk in b.get("turkeys", []):
                 if tk["id"] == d.get("id"):
                     tk.setdefault("hide", d.get("at", 0.0))
+    # "say": [["jax", 2, 9]] = that person says words 2..9 of the beat: the mouth opens and shuts on every word
+    # (each face has a second mouth, "<face>_m.png", see tools/auto/mouth_faces.py)
+    for name, k0, k1 in [q[:3] for q in b.get("say", []) if q[0] in actors]:
+        a = actors[name]
+        base = lambda t: (a.face_at(t) or "neutral").replace("_m", "")  # noqa: E731
+        new, n_words = [], len(b["text"].split())
+        for k in range(k0, k1 + 1):
+            t0 = at("w%d" % k)
+            t1 = at("w%d" % (k + 1)) if k + 1 < n_words else dur
+            n = max(1, min(4, round((t1 - t0) / 0.2)))
+            for j in range(n):
+                ta = t0 + (t1 - t0) * j / n
+                tb = ta + (t1 - t0) / n * 0.55
+                for t, o in ((ta, True), (tb, False)):
+                    fc = base(t + 1e-4)
+                    new.append((t, fc if (fc in OPEN_FACES) == o else fc + "_m"))
+        t0, t1 = new[0][0], new[-1][0]
+        keep = [(t, fc) for t, fc in a.face_keys if t < t0 or t > t1]
+        a.face_keys = sorted(keep + new + [(t1 + 0.02, base(t1 + 1e-4))], key=lambda q: q[0])
     for name, a in actors.items():
         if name not in busy:
             SI.hold(a, 0.0, dur, kind="alive")

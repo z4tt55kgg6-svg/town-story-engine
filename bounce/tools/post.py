@@ -144,7 +144,7 @@ def _draw_caps(img, live, t, fps):
     """live: [(t0, t1, text, style)] -> draws title(s) first, then subs under the last title line."""
     last_title_base = None
     order = {"title": 0, "big": 1, "voice": 2, "scream": 2, "sub": 3}
-    for t0, t1, text, style in sorted(live, key=lambda c: order.get(c[3], 9)):
+    for t0, t1, text, style, *tint in sorted(live, key=lambda c: order.get(c[3], 9)):
         style = style if style in STYLES else "title"
         st = STYLES[style]
         scale = 1.0
@@ -159,7 +159,7 @@ def _draw_caps(img, live, t, fps):
         items, lb = _layout(img, text, style, base, scale)
         if style == "title":
             last_title_base = lb
-        _render(img, items, st["color"])
+        _render(img, items, tuple(tint[0]) if tint else st["color"])
 
 
 def _flash_alpha(effects, t):

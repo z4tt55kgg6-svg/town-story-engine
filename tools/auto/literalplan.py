@@ -106,6 +106,9 @@ b("Mia looked at me and said, \"You literally saved everyone.\"",hall,{"leo":[2.
 b("And that one, we kept.",hall,{"leo":[2.3,.6,12],"mia":[-2.3,.6,-12]},[F("leo","joy"),F("mia","joy"),P("leo","w2",UP,"joy",keep=True),P("mia","w3",UP,"joy",keep=True)],[V(["leo","mia"],0,0,punch="w4")],signs=[C("HERO","leo","w2",size=.9)],sfx=[["sparkle","w4",.7]])
 b("Jax is really careful now. He says his hair is basically okay.",hall,{"jax":[0,.6,0]},[F("jax","worried"),D("jax","look","w1",turn=25),D("jax","look","w3",turn=-25),P("jax","w5",{"rarm.swing":150,"rarm.raise":20,"head.tilt":10},"blushing",keep=True),F("jax","grin","w10")],[V("jax",0,-12),V("jax","w5",10)],signs=[C("BASICALLY","jax","w9",size=.6)])
 b("So what did you say today that would literally ruin your life?",hall,{"leo":[0,.6,0]},[F("leo","sus"),D("leo","point","w2",xy=[0,9],face="sus"),P("leo","w7",ARMS,"grin",keep=True),F("leo","terror","w11")],[V("leo",0,-12),V("leo","w6",8,size="close",punch="w11")])
+# say
+import sys;sys.path.insert(0,'tools/auto');import say
+say.apply(B_,[('Skye said, "I','skye'),('You have to say','leo'),('And I said, "Hey','leo'),('She said, "Don','mia'),('She called the principal',None),('He said, "Bro','jax'),('He said, "Everybody','jax'),('He tried','jax'),('He said, "I literally never','jax'),('He looked at me','jax'),('Then Jax laughed','jax'),('Plan two','mia'),('It lasted five','jax'),('I said, "Hey, Jax','leo'),('He said, "I\'m literally on','jax'),('I said, "Are you tired','leo'),('He said, "No','jax'),('I said, "How',['leo','king']),('He pointed at me','jax'),('He said it so quietly','jax'),('Mia looked at me','mia')])
 json.dump({"cast":cast,"belly":False,"beats":B_},open(R+'plan.json','w'),indent=1,ensure_ascii=False)
 open(R+'script.txt','w').write(' '.join(x["text"] for x in B_)+'\n') if os.environ.get('SCRIPT') else None
 a=' '.join(x["text"] for x in B_).split();s=open(R+'script.txt').read().split()

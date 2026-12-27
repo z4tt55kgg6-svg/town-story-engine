@@ -104,6 +104,9 @@ W_={"We carried":{"carried":"two friends hold both ends of her"},"My grandma sti
 for x in B_:
     for k_,v_ in W_.items():
         if x["text"].startswith(k_): x["not_shown"]=dict(x.get("not_shown",{}),**v_)
+# say
+import sys;sys.path.insert(0,'tools/auto');import say
+say.apply(B_,[('My phone said',[('leo','phone'),'leo']),('I asked her how','mia'),('I said, "Is that','leo'),('Mia had told','leo'),('She said, "Sorry','skye'),('I asked Jax','jax'),('Question one',None),('It said, "You owe',('mia','mia'))])
 json.dump({"cast":cast,"belly":False,"beats":B_},open(R+'plan.json','w'),indent=1,ensure_ascii=False)
 if os.environ.get('SCRIPT'): open(R+'script.txt','w').write(' '.join(x["text"] for x in B_)+'\n')
 a=' '.join(x["text"] for x in B_).split();s=open(R+'script.txt').read().split()

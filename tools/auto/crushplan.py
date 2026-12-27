@@ -122,6 +122,9 @@ b("He has never been happier.",hall,{"jax":[0,.6,0]},[F("jax","joy"),P("jax",.1,
 b("So if there was a sign above your head right now,",hall,{"leo":[2.1,.6,10],"mia":[-2.1,.6,-10]},[F("leo","happy"),F("mia","happy"),D("leo","point","w7",xy=[1,9],face="sus")],[V(["leo","mia"],0,0)],signs=[T("MIA","leo",size=.9),T("LEO","mia",size=.9)])
 b("whose name would be on it?",hall,{"leo":[0,.8,0]},[F("leo","sus"),P("leo","w1",{"rarm.swing":168,"rarm.raise":-10},"sus",keep=True),F("leo","wink","w4")],[V("leo",0,0,size="medium",punch="w4")],signs=[T("YOU?","leo","w1",color=YEL)])
 cast["milo"]="milo";cast["holly"]="rosa";cast["lily"]="lily"
+# say
+import sys;sys.path.insert(0,'tools/auto');import say
+say.apply(B_,[('His sign said',None),('My math teacher',None),('A teacher said','teacher'),('I said, "What','leo'),('She said, "It says','mia'),('I asked my doctor','doc'),('but it\'s very','doc'),('I asked my grandma','grandma'),('She started crying',('holly','nora')),('I tried to trick','leo'),('He said, "Nice','jax'),('My own dog',('lily','lily')),('The whole hallway',('tess','crowd')),('"Jax."',None),('She said, "You never','mia'),('I said, "I can','leo'),('She said, "Leo. Jax','mia'),('He said, "It','jax'),('I said, "It','leo'),('It said',None),('I said, "How','leo'),('She said, "Since','mia'),('It just says',None)])
 json.dump({"cast":cast,"belly":False,"beats":B_},open(R+'plan.json','w'),indent=1,ensure_ascii=False)
 if os.environ.get('SCRIPT'): open(R+'script.txt','w').write(' '.join(x["text"] for x in B_)+'\n')
 a=' '.join(x["text"] for x in B_).split();s=open(R+'script.txt').read().split()
