@@ -1,6 +1,6 @@
 # If you say "literally," it literally happens
 
-Voice: free Adam (Kokoro am_adam), 1:41. 59 scenes. Test pictures being checked.
+Voice: free Adam (Kokoro am_adam), 1:41. 59 scenes. Ready to draw.
 
 In this town, if you say "literally," it literally happens.
 

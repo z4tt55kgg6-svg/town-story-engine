@@ -8,7 +8,7 @@ make multiple parts until it loses enough engagement".
 2. ghosting - drawing (50 of 64 scenes at 8:30 PM Eastern, Dec 26)
 3. crush_sign - voice, plan and test pictures done, ready to draw (tools/auto/crushplan.py)
 4. late_age - voice (free Adam), plan and test pictures done, ready to draw (tools/auto/lateplan.py)
-5. literally - voice (free Adam) and plan done, checking test pictures (tools/auto/literalplan.py)
+5. literally - voice (free Adam), plan and test pictures done, ready to draw (tools/auto/literalplan.py)
 6. 05_battery - script written
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs

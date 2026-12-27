@@ -102,11 +102,11 @@
     {
      "text": "I'M FLYING",
      "pos": [
-      1,
+      -0.9,
       -1.6,
       1.1
      ],
-     "size": 0.5,
+     "size": 0.42,
      "show": 0,
      "quiet": true,
      "color": "#facc15",
@@ -3199,18 +3199,54 @@
     },
     {
      "who": "kai",
-     "do": "hop",
-     "at": "w1"
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       62,
+       62
+      ],
+      "arms.twist": [
+       60,
+       60
+      ]
+     },
+     "keep": true,
+     "face": "love"
     },
     {
      "who": "leo",
-     "do": "hop",
-     "at": "w1+0.1"
+     "do": "pose",
+     "at": "w1+0.1",
+     "pose": {
+      "arms.swing": [
+       62,
+       62
+      ],
+      "arms.twist": [
+       60,
+       60
+      ]
+     },
+     "keep": true,
+     "face": "love"
     },
     {
      "who": "remy",
-     "do": "hop",
-     "at": "w1+0.2"
+     "do": "pose",
+     "at": "w1+0.2",
+     "pose": {
+      "arms.swing": [
+       62,
+       62
+      ],
+      "arms.twist": [
+       60,
+       60
+      ]
+     },
+     "keep": true,
+     "face": "love"
     }
    ],
    "shots": [
