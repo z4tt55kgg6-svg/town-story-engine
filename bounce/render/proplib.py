@@ -638,6 +638,23 @@ def corn(k):
         k.box((0.1, 0.24, 0.7), (x, 0, 0.35), "#16a34a", rot=(0, 14 if x > 0 else -14, 0), bevel=0.02)
 
 
+def umbrella(k):
+    # an open umbrella; the handle bottom is at z 0
+    k.cyl(0.07, 3.6, (0, 0, 1.8), "#374151", sides=10, bevel=0.0)
+    for i in range(8):
+        a = math.radians(i * 45)
+        k.box((1.5, 0.08, 0.08), (0.95 * math.cos(a), 0.95 * math.sin(a), 3.42), "#1f2937", rot=(0, 24, i * 45), bevel=0.0)
+    k.cyl(2.0, 0.9, (0, 0, 3.6), "#7c3aed", r2=0.05, sides=8, bevel=0.0)
+    k.sphere(0.12, (0, 0, 4.1), "#facc15")
+
+
+def paper_bag(k):
+    # a grocery bag with two eye holes, sits over a head; faces +y
+    k.box((1.9, 1.8, 2.1), (0, 0, 1.05), "#c8995f", rough=0.95, bevel=0.06)
+    for x in (-0.4, 0.4):
+        k.cyl(0.22, 0.06, (x, 0.9, 1.0), "#111827", rot=(90, 0, 0), sides=16, bevel=0.0)
+
+
 def party_hat(k):
     # a striped cone with a pom-pom; the open bottom sits on a head
     for i, c in enumerate(("#ef4444", "#facc15", "#3b82f6", "#f472b6")):
@@ -932,7 +949,7 @@ def finish_ribbon(k):
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box pizza_whole nest night_light console skateboard bike "
-    "cake_slice cat cash_pile cash_rain backpack corn note power_cord flip_phone penguin flame horse mop soup_splash melt_puddle king_poster homework_monster "
+    "umbrella paper_bag cake_slice cat cash_pile cash_rain backpack corn note power_cord flip_phone penguin flame horse mop soup_splash melt_puddle king_poster homework_monster "
     "swing_set bleachers stairs marker hand_mirror carpet_sample party_hat phone_loose dog dog_shoe sneaker alarm_clock false_teeth purse disco_ball smoke_puff beard_loose school_desk pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}

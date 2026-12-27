@@ -74,6 +74,8 @@ PROPS = {
     "cash_rain":    dict(size=(4.4, 1.6, 4.8)),
     "backpack":     dict(size=(3.4, 2.9, 4.5)),
     "corn":         dict(size=(0.45, 0.45, 1.3), hand=True),
+    "umbrella":     dict(size=(4.0, 4.0, 4.2)),
+    "paper_bag":    dict(size=(1.9, 1.8, 2.1)),
     "party_hat":    dict(size=(1.6, 1.6, 2.1)),
     "phone_loose":  dict(size=(0.75, 0.2, 1.4)),
     "school_desk":  dict(size=(3.2, 5.0, 3.6)),
