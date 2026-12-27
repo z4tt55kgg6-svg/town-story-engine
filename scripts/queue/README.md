@@ -5,10 +5,10 @@ make multiple parts until it loses enough engagement".
 
 ## Order (one is drawn at a time: the computer can only draw one video in about 4-7 hours)
 1. never_yawn - POSTED Dec 26, 3:40 PM Eastern: https://www.youtube.com/shorts/MpEGUNvEUMQ (no_mirrors posted Dec 26, noon: https://www.youtube.com/shorts/-sSd6cKeOaQ)
-2. ghosting - drawing since Dec 26, 3:10 PM Eastern
+2. ghosting - drawing (50 of 64 scenes at 8:30 PM Eastern, Dec 26)
 3. crush_sign - voice, plan and test pictures done, ready to draw (tools/auto/crushplan.py)
 4. late_age - voice (free Adam), plan and test pictures done, ready to draw (tools/auto/lateplan.py)
-5. 04_literally - script written
+5. literally - voice (free Adam) and plan done, checking test pictures (tools/auto/literalplan.py)
 6. 05_battery - script written
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs

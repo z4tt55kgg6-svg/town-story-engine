@@ -460,6 +460,84 @@ def beard_loose(k):
     k.box((1.25, 0.28, 0.35), (0, 0.03, 1.55), "#f8fafc", rough=0.95, bevel=0.12)
 
 
+def flame(k):
+    # a little cartoon fire: layered cones, glowing
+    for x, y, r, h in ((0, 0, 0.55, 1.9), (0.5, 0.05, 0.38, 1.3), (-0.5, 0.05, 0.38, 1.4), (0.2, 0.35, 0.3, 1.0), (-0.25, 0.35, 0.3, 0.9)):
+        k.cyl(r, h, (x, y, h / 2), "#f97316", r2=0.02, sides=14, emit=1.6, bevel=0.0)
+        k.cyl(r * 0.6, h * 0.6, (x, y + r * 0.55, h * 0.3), "#fde047", r2=0.02, sides=12, emit=2.2, bevel=0.0)
+
+
+def horse(k):
+    # a big friendly blocky horse; nose toward +y
+    c, d = "#8b5a2b", "#3f2412"
+    k.box((1.7, 4.2, 1.8), (0, 0, 3.4), c, bevel=0.2)
+    for x in (-0.55, 0.55):
+        for y in (-1.6, 1.6):
+            k.box((0.5, 0.55, 2.6), (x, y, 1.3), c, bevel=0.08)
+            k.box((0.56, 0.62, 0.4), (x, y, 0.2), d, bevel=0.05)
+    k.box((1.0, 1.1, 2.6), (0, 2.2, 5.0), c, rot=(-22, 0, 0), bevel=0.14)
+    k.box((1.1, 2.1, 1.1), (0, 3.3, 6.0), c, rot=(-14, 0, 0), bevel=0.14)
+    k.box((1.15, 0.6, 0.9), (0, 4.25, 5.75), "#e7cba9", rot=(-14, 0, 0), bevel=0.12)
+    k.box((0.35, 0.7, 2.7), (0, 1.6, 5.4), d, rot=(-22, 0, 0), bevel=0.08)
+    for x in (-0.56, 0.56):
+        k.box((0.06, 0.3, 0.36), (x, 3.4, 6.25), "#f8fafc", bevel=0.0)
+        k.box((0.08, 0.16, 0.22), (x, 3.47, 6.22), "#111827", bevel=0.0)
+        k.box((0.24, 0.24, 0.55), (x * 0.6, 2.5, 6.8), c, bevel=0.05)
+    k.box((0.4, 0.4, 2.0), (0, -2.25, 3.0), d, rot=(-12, 0, 0), bevel=0.1)
+
+
+def mop(k):
+    k.cyl(0.09, 4.4, (0, 0, 2.9), "#d9a066", sides=12, bevel=0.0)
+    k.box((1.0, 0.4, 0.25), (0, 0, 0.85), "#2563eb", bevel=0.05)
+    for i in range(7):
+        k.cyl(0.13, 0.85, (-0.45 + i * 0.15, 0.06 * (i % 2), 0.4), "#f1f5f9", sides=8, rough=0.95, bevel=0.0)
+
+
+def soup_splash(k):
+    # a flying blob of tomato soup with drops
+    for x, y, z, r in ((0, 0, 0.6, 0.6), (0.55, 0.1, 0.75, 0.38), (-0.5, 0.1, 0.5, 0.4), (0.2, 0, 1.2, 0.3), (-0.9, 0, 0.9, 0.2), (1.0, 0, 1.15, 0.17), (-0.3, 0, 1.55, 0.15)):
+        k.sphere(r, (x, y, z), "#e2571f", rough=0.15)
+
+
+def melt_puddle(k):
+    # what is left of somebody who melted: a bright flat puddle
+    for x, y, r in ((0, 0, 1.6), (1.2, 0.4, 0.9), (-1.2, 0.3, 1.0), (0.3, 0.9, 0.9)):
+        k.cyl(r, 0.08, (x, y, 0.05), "#7dd3fc", rough=0.05, bevel=0.0, sides=28)
+
+
+def king_poster(k):
+    # a gold-framed poster of King Jax; the picture faces +y
+    k.box((3.0, 0.14, 3.8), (0, 0, 1.9), "#facc15", rough=0.35, bevel=0.06)
+    k.box((2.6, 0.06, 3.4), (0, 0.08, 1.9), "#7c3aed", bevel=0.0)
+    k.box((1.7, 0.08, 0.7), (0, 0.13, 0.6), "#1f2937", bevel=0.0)
+    k.box((1.15, 0.08, 1.05), (0, 0.15, 1.45), "#f0c8a0", bevel=0.05)
+    k.box((1.35, 0.1, 0.4), (0, 0.17, 2.05), "#4a2c17", bevel=0.06)
+    for x in (-0.25, 0.25):
+        k.box((0.13, 0.05, 0.22), (x, 0.21, 1.58), "#111827", bevel=0.0)
+    k.box((0.5, 0.05, 0.1), (0, 0.21, 1.2), "#111827", bevel=0.0)
+    k.box((1.1, 0.08, 0.25), (0, 0.2, 2.35), "#fbbf24", bevel=0.0)
+    for x in (-0.42, 0, 0.42):
+        k.box((0.24, 0.08, 0.24), (x, 0.2, 2.5), "#fbbf24", rot=(0, 45, 0), bevel=0.0)
+
+
+def homework_monster(k):
+    # angry homework on little legs, with teeth; faces +y
+    for x in (-0.4, 0.4):
+        k.box((0.22, 0.22, 0.9), (x, 0, 0.45), "#1d4ed8", bevel=0.04)
+        k.box((0.36, 0.6, 0.2), (x, 0.12, 0.1), "#1d4ed8", bevel=0.05)
+    k.box((2.2, 0.3, 2.8), (0, 0, 2.2), "#2563eb", bevel=0.06)
+    k.box((2.0, 0.1, 2.6), (0, 0.16, 2.2), "#f8fafc", bevel=0.0)
+    for i in range(3):
+        k.box((1.7, 0.02, 0.05), (0, 0.22, 3.3 - i * 0.16), "#93c5fd", bevel=0.0)
+    for x in (-0.45, 0.45):
+        k.sphere(0.3, (x, 0.22, 2.6), "#fef08a", rough=0.3)
+        k.sphere(0.13, (x, 0.48, 2.57), "#111827", rough=0.3)
+        k.box((0.65, 0.1, 0.13), (x, 0.42, 2.98), "#111827", rot=(0, 22 if x > 0 else -22, 0), bevel=0.0)
+    k.box((1.4, 0.06, 0.7), (0, 0.22, 1.6), "#7f1d1d", bevel=0.0)
+    for i in range(5):
+        k.box((0.2, 0.08, 0.2), (-0.54 + i * 0.27, 0.27, 1.88), "#ffffff", rot=(0, 45, 0), bevel=0.0)
+
+
 def party_hat(k):
     # a striped cone with a pom-pom; the open bottom sits on a head
     for i, c in enumerate(("#ef4444", "#facc15", "#3b82f6", "#f472b6")):
@@ -754,6 +832,7 @@ def finish_ribbon(k):
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box pizza_whole nest night_light console skateboard bike "
+    "flame horse mop soup_splash melt_puddle king_poster homework_monster "
     "swing_set bleachers stairs marker hand_mirror carpet_sample party_hat phone_loose dog dog_shoe sneaker alarm_clock false_teeth purse disco_ball smoke_puff beard_loose school_desk pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
