@@ -701,14 +701,14 @@
     {
      "at": 0,
      "on": "remy",
-     "size": "wide",
+     "size": "medium",
      "az": 10,
      "height": "chest"
     },
     {
      "at": "w5",
      "on": "remy",
-     "size": "wide",
+     "size": "medium",
      "az": -8,
      "height": "chest"
     }
@@ -716,7 +716,7 @@
    "signs": [
     {
      "text": "TESS",
-     "z": 9.3,
+     "z": 7.5,
      "show": "w5",
      "color": "#f472b6",
      "over": "remy",
@@ -727,11 +727,11 @@
     {
      "prop": "umbrella",
      "name": "umbrella",
-     "scale": 0.9,
+     "scale": 1.05,
      "pos": [
-      1.15,
-      0.2,
-      2.6
+      0.75,
+      -1.7,
+      2.2
      ]
     }
    ],
@@ -1166,11 +1166,6 @@
      4.4,
      0.8,
      90
-    ],
-    "milo": [
-     -2.4,
-     -1.9,
-     0
     ]
    },
    "do": [
@@ -1259,7 +1254,7 @@
      "show": "w8",
      "color": "#f472b6",
      "over": "nora",
-     "size": 0.9
+     "size": 0.65
     },
     {
      "text": "NORA",
@@ -1267,7 +1262,7 @@
      "show": "w8",
      "color": "#f472b6",
      "over": "kai",
-     "size": 0.8
+     "size": 0.6
     }
    ],
    "sfx": [
@@ -3262,12 +3257,12 @@
    ],
    "signs": [
     {
-     "text": "_ _ _",
+     "text": "3 LETTERS",
      "z": 7.4,
      "show": "w5",
      "color": "#facc15",
      "over": "jax",
-     "size": 0.8
+     "size": 0.6
     }
    ],
    "sfx": [
@@ -4343,10 +4338,10 @@
     {
      "at": 0,
      "on": {
-      "x": -0.6,
+      "x": -0.8,
       "y": 1.6
      },
-     "size": "medium",
+     "size": "wide",
      "az": 0,
      "height": "chest",
      "world_az": true
