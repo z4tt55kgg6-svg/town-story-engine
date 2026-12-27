@@ -9,7 +9,7 @@ make multiple parts until it loses enough engagement".
 3. crush_sign - voice, plan and test pictures done, ready to draw (tools/auto/crushplan.py)
 4. late_age - voice (free Adam), plan and test pictures done, ready to draw (tools/auto/lateplan.py)
 5. literally - voice (free Adam), plan and test pictures done, ready to draw (tools/auto/literalplan.py)
-6. battery - voice (free Adam) and plan done, checking test pictures (tools/auto/batteryplan.py)
+6. battery - voice (free Adam), plan and test pictures done, ready to draw (tools/auto/batteryplan.py)
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).

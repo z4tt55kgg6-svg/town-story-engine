@@ -1,6 +1,6 @@
 # Your phone battery is your battery
 
-Voice: free Adam (Kokoro am_adam), 1:36. 54 scenes. Test pictures being checked.
+Voice: free Adam (Kokoro am_adam), 1:36. 54 scenes. Ready to draw.
 
 In this town, your phone battery is your battery. When it hits zero, so do you.
 
