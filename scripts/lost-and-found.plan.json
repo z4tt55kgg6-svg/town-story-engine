@@ -1501,11 +1501,11 @@
    "shots": [
     {
      "at": 0,
-     "on": "prop:box",
+     "on": "prop:l",
      "size": "group",
      "az": 0,
      "height": "chest",
-     "width": 0.92,
+     "width": 0.95,
      "world_az": true
     },
     {
@@ -1513,8 +1513,8 @@
      "on": "prop:l",
      "size": "group",
      "az": 0,
-     "height": "chest",
-     "width": 0.95,
+     "height": 2.5,
+     "width": 0.88,
      "kick": "w12",
      "world_az": true
     }
@@ -2259,14 +2259,14 @@
        0,
        -60,
        0,
-       12
+       25
       ],
       [
        "w5+0.5",
        0,
        -60,
        0,
-       2
+       13
       ]
      ]
     }
@@ -2769,7 +2769,7 @@
    ],
    "look": "hall_dusk",
    "flying": {
-    "mia": 1.5
+    "mia": 1.05
    },
    "inside": [
     "mia"
@@ -3235,80 +3235,28 @@
    ]
   },
   {
-   "text": "The box shook. Then it grinned. \"You forgot one thing,\" it said. \"What is she holding?\"",
+   "text": "The box shook. Then it grinned.",
    "set": "school_hall",
-   "place": {
-    "leo": [
-     3.0,
-     3.2,
-     -10
-    ]
-   },
-   "do": [
-    {
-     "who": "leo",
-     "do": "face",
-     "at": 0,
-     "face": "smug"
-    },
-    {
-     "who": "leo",
-     "do": "pose",
-     "at": 0,
-     "pose": "arms_crossed",
-     "face": "smug",
-     "hold": 2
-    },
-    {
-     "who": "leo",
-     "do": "shock",
-     "at": "w9",
-     "face": "shock"
-    },
-    {
-     "who": "leo",
-     "do": "face",
-     "at": "w12",
-     "face": "terror"
-    }
-   ],
+   "place": {},
+   "do": [],
    "shots": [
     {
      "at": 0,
-     "on": "prop:l",
+     "on": "prop:box",
      "size": "group",
      "az": 0,
      "height": "chest",
-     "width": 0.95,
-     "world_az": true
-    },
-    {
-     "at": "w4",
-     "on": "prop:face",
-     "size": "group",
-     "az": 0,
-     "height": 3,
      "width": 0.92,
-     "punch": "w5",
      "world_az": true
     },
     {
-     "at": "w8",
-     "on": "prop:l",
-     "size": "group",
-     "az": 0,
-     "height": "chest",
-     "width": 0.95,
-     "world_az": true
-    },
-    {
-     "at": "w11",
+     "at": "w3",
      "on": "prop:face",
      "size": "group",
      "az": 0,
      "height": 3,
-     "width": 0.86,
-     "punch": "w14",
+     "width": 0.9,
+     "punch": "w5",
      "world_az": true
     }
    ],
@@ -3333,44 +3281,13 @@
        "worried"
       ],
       [
-       "w3",
-       ""
-      ],
-      [
-       "w6",
-       "burp"
-      ],
-      [
-       "w7",
-       ""
-      ],
-      [
-       "w8",
-       "burp"
-      ],
-      [
-       "w9",
-       ""
-      ],
-      [
-       "w11",
-       "burp"
-      ],
-      [
-       "w12",
-       ""
-      ],
-      [
-       "w13",
-       "burp"
-      ],
-      [
-       "w14",
+       "w4",
        ""
       ]
      ],
      "solid": true,
      "face_yaw": 0,
+     "speed": 7,
      "walk": [
       [
        "w1+0",
@@ -3423,22 +3340,209 @@
        -3.4
       ],
       [
-       "w1+0.7",
-       -0.22,
-       -3.4
-      ],
-      [
-       "w1+0.77",
-       0.22,
-       -3.4
-      ],
-      [
-       "w1+0.9",
+       "w1+0.75",
        0,
        -3.4
       ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "box",
+     "pos": [
+      0,
+      -2.4,
+      0
      ],
-     "speed": 7
+     "size": [
+      9,
+      3,
+      9.4
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      0,
+      -2.4,
+      3.4
+     ],
+     "size": [
+      8.4,
+      3,
+      6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w1",
+     0.8
+    ],
+    [
+     "wood_knock",
+     "w2",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "\"You forgot one thing,\" it said.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     3.0,
+     3.2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "hold": 1
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:l",
+     "size": "group",
+     "az": 0,
+     "height": "chest",
+     "width": 0.95,
+     "punch": "w3",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_dusk",
+   "turkeys": [
+    {
+     "id": "box",
+     "style": "lostbox",
+     "at": [
+      0,
+      -3.4,
+      0
+     ],
+     "scale": 1.45,
+     "faces": [
+      [
+       "w0",
+       ""
+      ],
+      [
+       "w1",
+       "burp"
+      ],
+      [
+       "w2",
+       ""
+      ],
+      [
+       "w3",
+       "burp"
+      ],
+      [
+       "w4",
+       ""
+      ]
+     ],
+     "solid": true
+    }
+   ],
+   "frames": [
+    {
+     "name": "l",
+     "pos": [
+      1.2,
+      0,
+      0
+     ],
+     "size": [
+      9.4,
+      8,
+      9.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"What is she holding?\"",
+   "set": "school_hall",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:face",
+     "size": "group",
+     "az": 0,
+     "height": 3,
+     "width": 0.9,
+     "punch": "w3",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_dusk",
+   "turkeys": [
+    {
+     "id": "box",
+     "style": "lostbox",
+     "at": [
+      0,
+      -3.4,
+      0
+     ],
+     "scale": 1.45,
+     "faces": [
+      [
+       "w0",
+       "burp"
+      ],
+      [
+       "w1",
+       ""
+      ],
+      [
+       "w2",
+       "burp"
+      ],
+      [
+       "w3",
+       "open"
+      ],
+      [
+       "w3+0.3",
+       ""
+      ]
+     ],
+     "solid": true
     }
    ],
    "frames": [
@@ -3454,32 +3558,7 @@
       3,
       6
      ]
-    },
-    {
-     "name": "l",
-     "pos": [
-      1.2,
-      0,
-      0
-     ],
-     "size": [
-      9.4,
-      8,
-      9.2
-     ]
     }
-   ],
-   "sfx": [
-    [
-     "wood_knock",
-     "w1",
-     0.8
-    ],
-    [
-     "wood_knock",
-     "w2",
-     0.8
-    ]
    ]
   },
   {
@@ -3705,7 +3784,7 @@
        "open"
       ],
       [
-       "w1",
+       "w2+0.1",
        ""
       ],
       [
@@ -3753,42 +3832,42 @@
      "prop": "shoe",
      "name": "shoe",
      "pos": [
-      0.2,
-      3,
+      -0.4,
+      3.6,
       0.0
      ],
-     "scale": 1.3,
+     "scale": 1.6,
      "path": [
       [
        0,
-       0.2,
-       3,
+       -0.4,
+       3.6,
        0,
        0.0
       ],
       [
-       "w1+0.1-0.36",
-       0.2,
-       3,
+       "w2+0.1-0.36",
+       -0.4,
+       3.6,
        0,
        0.0
       ],
       [
-       "w1+0.1-0.18",
-       0.12,
-       0.4,
+       "w2+0.1-0.18",
+       -0.24,
+       0.7000000000000001,
        160,
        6.3
       ],
       [
-       "w1+0.1",
+       "w2+0.1",
        0,
        -3.4,
        330,
        5.2
       ]
      ],
-     "hide": "w1+0.1"
+     "hide": "w2+0.1"
     }
    ]
   },
@@ -3979,7 +4058,8 @@
       9.6
      ]
     }
-   ]
+   ],
+   "look": "hall_dusk"
   },
   {
    "text": "Then I described Theo.",
@@ -4086,7 +4166,8 @@
       9.6
      ]
     }
-   ]
+   ],
+   "look": "hall_dusk"
   },
   {
    "text": "Then I described everybody. Kids flew down the hallway.",
@@ -4333,7 +4414,8 @@
       9.6
      ]
     }
-   ]
+   ],
+   "look": "hall_dusk"
   },
   {
    "text": "\"Stop!\" yelled the box. \"I'll be empty!\"",
@@ -4450,7 +4532,8 @@
       6
      ]
     }
-   ]
+   ],
+   "look": "hall_dusk"
   },
   {
    "text": "And that's when Mia noticed something.",
@@ -4502,7 +4585,8 @@
    "life": [
     0,
     1
-   ]
+   ],
+   "look": "hall_dusk"
   },
   {
    "text": "\"Leo,\" she said, \"who's holding the box?\" Nobody.",
@@ -4625,7 +4709,8 @@
       9.4
      ]
     }
-   ]
+   ],
+   "look": "hall_dusk"
   },
   {
    "text": "The box looked left. The box looked right.",
@@ -4697,7 +4782,8 @@
       6
      ]
     }
-   ]
+   ],
+   "look": "hall_dusk"
   },
   {
    "text": "Gulp. It ate itself.",
@@ -4878,22 +4964,13 @@
      "w3+0.2",
      1.0
     ]
-   ]
+   ],
+   "look": "hall_dusk"
   },
   {
    "text": "Now nobody in this town gets lost anymore.",
    "set": "school_front",
    "place": {
-    "mom": [
-     -6.3,
-     0.4,
-     0
-    ],
-    "principal": [
-     7.1,
-     0.4,
-     0
-    ],
     "theo": [
      -5.1,
      4,
@@ -4909,20 +4986,20 @@
      4,
      0
     ],
-    "jax": [
-     -2.1,
-     0.4,
+    "mom": [
+     -2.4,
+     0.2,
      0
     ],
-    "zoe": [
-     2.1,
-     0.4,
+    "principal": [
+     2.4,
+     0.2,
      0
     ]
    },
    "do": [
     {
-     "who": "mom",
+     "who": "theo",
      "do": "pose",
      "at": 0.0,
      "pose": "both_arms_up",
@@ -4930,7 +5007,7 @@
      "hold": 3
     },
     {
-     "who": "principal",
+     "who": "mia",
      "do": "pose",
      "at": 0.06,
      "pose": "both_arms_up",
@@ -4938,7 +5015,7 @@
      "hold": 3
     },
     {
-     "who": "theo",
+     "who": "leo",
      "do": "pose",
      "at": 0.12,
      "pose": "both_arms_up",
@@ -4946,7 +5023,7 @@
      "hold": 3
     },
     {
-     "who": "mia",
+     "who": "mom",
      "do": "pose",
      "at": 0.18,
      "pose": "both_arms_up",
@@ -4954,7 +5031,7 @@
      "hold": 3
     },
     {
-     "who": "leo",
+     "who": "principal",
      "do": "pose",
      "at": 0.24,
      "pose": "both_arms_up",
@@ -4962,55 +5039,29 @@
      "hold": 3
     },
     {
-     "who": "jax",
-     "do": "pose",
-     "at": 0.3,
-     "pose": "both_arms_up",
-     "face": "joy",
-     "hold": 3
-    },
-    {
-     "who": "zoe",
-     "do": "pose",
-     "at": 0.36,
-     "pose": "both_arms_up",
-     "face": "joy",
-     "hold": 3
-    },
-    {
-     "who": "mom",
-     "do": "hop",
-     "at": "w1"
-    },
-    {
-     "who": "principal",
-     "do": "hop",
-     "at": "w2"
-    },
-    {
      "who": "theo",
      "do": "hop",
-     "at": "w3"
+     "at": "w1"
     },
     {
      "who": "mia",
      "do": "hop",
-     "at": "w4"
+     "at": "w2"
     },
     {
      "who": "leo",
      "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "principal",
+     "do": "hop",
      "at": "w5"
-    },
-    {
-     "who": "jax",
-     "do": "hop",
-     "at": "w6"
-    },
-    {
-     "who": "zoe",
-     "do": "hop",
-     "at": "w1"
     }
    ],
    "shots": [
@@ -5046,9 +5097,9 @@
       0
      ],
      "size": [
-      15,
+      13.4,
       3,
-      8.4
+      7
      ]
     }
    ],

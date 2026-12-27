@@ -117,7 +117,7 @@ beat("I've visited that box 211 times.", H, {"leo": [2.7, 3.2, 0]},
 # ---- the box's one rule
 beat("But the box has one rule. It has to give back anything you describe perfectly.", H, {"leo": [3.0, 3.0, -8]},
      [d("leo", "face", 0, face="sus"), d("leo", "point", "w5", xy=[0, 0]), d("leo", "face", "w6", face="talk"), d("leo", "pose", "w11", pose="hold_forward", face="joy", hold=4)],
-     [shot(0, "prop:box", width=0.92), shot("w6", "prop:l", width=0.95, kick="w12")],
+     [shot(0, "prop:l", width=0.95), shot("w6", "prop:l", width=0.88, height=2.5, kick="w12")],
      turkeys=[bx([["w0", ""], ["w5", "worried"], ["w9", "burp"], ["w12", "worried"]])], frames=[FULL, fr("l", 1.2, 0, 9.4, 9.2, 8)],
      props=[spit_item("backpack", "backpack", (3.0, 4.5, 2.4), "w10")], sfx=[["boing", "w10", 0.6], ["ding", "w12", 0.6]])
 
@@ -145,7 +145,7 @@ beat("Then I sneezed. Gulp. Mia was gone,", H, {"leo": [2.4, 3, 0], "mia": [-0.8
      turkeys=[bx([["w0", ""], ["w1", "open"], ["w3+0.05", ""]])], frames=[fr("l", 0.6, 0, 9, 9, 8)])
 
 beat("and the sun was going down.", "school_front", {}, [], [shot(0, "prop:sky", width=0.95)], look="dusk",
-     props=[dict(prop="setting_sun", name="sun", pos=[0, -60, 6], path=[[0, 0, -60, 0, 12], ["w5+0.5", 0, -60, 0, 2]])], frames=[fr("sky", 0, -8, 22, 26)])
+     props=[dict(prop="setting_sun", name="sun", pos=[0, -60, 6], path=[[0, 0, -60, 0, 25], ["w5+0.5", 0, -60, 0, 13]])], frames=[fr("sky", 0, -8, 22, 26)])
 
 # ---- nobody can describe her
 beat('Mom ran in. "She\'s small! She\'s cute!" Burp.', H, {"mom": [11, 3, 90]},
@@ -159,7 +159,7 @@ beat('The principal tried. "She\'s, um, a student?" Burp.', H, {"principal": [-2
      turkeys=[bx([["w0", "open"], ["w7", "burp"]])], frames=[fr("r", -1.0, 0, 9, 9.4, 8)], props=burp("w7"), sfx=[["boing", "w7", 0.8]])
 
 beat("The lid started to close.", H, {"mia": [0, BY, 0]}, [d("mia", "face", 0, face="terror"), d("mia", "pose", "w1", pose="both_arms_up", face="scream", hold=4)],
-     [shot(0, "prop:box", width=0.88, punch="w4")], look=D, flying=dict(mia=1.5), inside=["mia"], frames=[FULL],
+     [shot(0, "prop:box", width=0.88, punch="w4")], look=D, flying=dict(mia=1.05), inside=["mia"], frames=[FULL],
      turkeys=[bx([["w0", "open"], ["w3+0.1", "half"]], solid=False)], sfx=[["wood_knock", "w3+0.1", 0.8]])
 
 # ---- Leo steps up
@@ -183,11 +183,14 @@ beat('and she\'s scared of pigeons."', "park", {"mia": [1.6, 3.4, 0]},
      [shot(0, "prop:p", width=0.94, punch="w4")], frames=[fr("p", 0, 3, 8, 6.4)],
      turkeys=[dict(id="pg%d" % i, style="pigeon", at=[x, y, 0], scale=s, face_yaw=yw, pecks=["w%d" % p]) for i, (x, y, s, yw, p) in enumerate(((-1.7, 3.4, .5, -40, 2), (-3.3, 2.6, .4, -30, 3), (-2.4, 5.2, .35, -60, 4)))])
 
-beat('The box shook. Then it grinned. "You forgot one thing," it said. "What is she holding?"', H, {"leo": [3.0, 3.2, -10]},
-     [d("leo", "face", 0, face="smug"), d("leo", "pose", 0, pose="arms_crossed", face="smug", hold=2), d("leo", "shock", "w9", face="shock"), d("leo", "face", "w12", face="terror")],
-     [shot(0, "prop:l", width=0.95), shot("w4", "prop:face", width=0.92, height=3, punch="w5"), shot("w8", "prop:l", width=0.95), shot("w11", "prop:face", width=0.86, height=3, punch="w14")], look=D,
-     turkeys=[bx([["w0", "worried"], ["w3", ""], ["w6", "burp"], ["w7", ""], ["w8", "burp"], ["w9", ""], ["w11", "burp"], ["w12", ""], ["w13", "burp"], ["w14", ""]], face_yaw=0,
-                 walk=[["w1+%g" % (i * .07), (.22 if i % 2 else -.22), BY] for i in range(12)] + [["w1+0.9", 0, BY]], speed=7)], frames=[FACE, fr("l", 1.2, 0, 9.4, 9.2, 8)], sfx=[["wood_knock", "w1", 0.8], ["wood_knock", "w2", 0.8]])
+beat('The box shook. Then it grinned.', H, {}, [], [shot(0, "prop:box", width=0.92), shot("w3", "prop:face", width=0.9, height=3, punch="w5")], look=D,
+     turkeys=[bx([["w0", "worried"], ["w4", ""]], face_yaw=0, speed=7,
+                 walk=[["w1+%g" % (i * .07), (.22 if i % 2 else -.22), BY] for i in range(10)] + [["w1+0.75", 0, BY]])], frames=[FULL, FACE], sfx=[["wood_knock", "w1", 0.8], ["wood_knock", "w2", 0.8]])
+beat('"You forgot one thing," it said.', H, {"leo": [3.0, 3.2, -10]},
+     [d("leo", "face", 0, face="smug"), d("leo", "pose", 0, pose="arms_crossed", face="smug", hold=1), d("leo", "shock", "w3", face="shock")],
+     [shot(0, "prop:l", width=0.95, punch="w3")], look=D, turkeys=[bx([["w0", ""], ["w1", "burp"], ["w2", ""], ["w3", "burp"], ["w4", ""]])], frames=[fr("l", 1.2, 0, 9.4, 9.2, 8)])
+beat('"What is she holding?"', H, {}, [], [shot(0, "prop:face", width=0.9, height=3, punch="w3")], look=D,
+     turkeys=[bx([["w0", "burp"], ["w1", ""], ["w2", "burp"], ["w3", "open"], ["w3+0.3", ""]])], frames=[FACE])
 
 beat("I looked down. I was only wearing one shoe.", H, {"leo": [0, 3, 0]},
      [d("leo", "look", "w1", nod=34), d("leo", "face", 0, face="sus"), d("leo", "face", "w6", face="shock")],
@@ -199,8 +202,8 @@ beat("That's when I realized Mia didn't get lost.", H, {"leo": [0, 3, 0]},
 beat("She went in there to get my shoe.", H, {"mia": [2.6, 3, -20]},
      [d("mia", "face", 0, face="shock"), d("mia", "point", 0, xy=[0, 0]), d("mia", "face", "w2", face="furious"), d("mia", "gulped", "w5", to=MOUTH, dur=0.5)],
      [shot(0, "prop:l", width=0.95, kick="w5+0.05"), shot("w6-0.1", "prop:face", width=0.92)],
-     turkeys=[bx([["w0", "open"], ["w1", ""], ["w3", "open"], ["w5+0.1", ""]])], frames=[FACE, fr("l", 0.8, 0, 9, 9, 8)],
-     props=[gulp_item("shoe", "shoe", 0.2, 3, "w1+0.1", scale=1.3)])
+     turkeys=[bx([["w0", "open"], ["w2+0.1", ""], ["w3", "open"], ["w5+0.1", ""]])], frames=[FACE, fr("l", 0.8, 0, 9, 9, 8)],
+     props=[gulp_item("shoe", "shoe", -0.4, 3.6, "w2+0.1", scale=1.6)])
 
 beat('"She\'s holding my left shoe!"', H, {"leo": [0, 3, 0]},
      [d("leo", "face", 0, face="talk"), d("leo", "pose", "w3", pose="both_arms_up", face="scream", hold=3)], [shot(0, "leo", "medium", 8, height=2.2), shot("w3", "leo", "close", -8, punch="w4")], look=D,
@@ -241,10 +244,15 @@ beat("Gulp. It ate itself.", H, {"leo": [4.4, 2.6, -20], "mia": [-4.4, 2.6, 20]}
      props=[dict(prop="burp_cloud", name="puff", pos=[0, BY + 1, 0], scale=1.2, show="w3+0.15", path=[["w3+0.15", 0, BY + 1, 0, .4, 0, .6], ["w3+0.7", 0, BY + 1, 60, 3.4, 0, 1.5]], hide="w3+0.65")],
      sfx=[["boing", 0.05, 0.9], ["whoosh", "w2", 0.7], ["ui_pop", "w3+0.2", 1.0]])
 
-T = dict(mom=[-6.3, 0.4, 0], principal=[7.1, 0.4, 0], theo=[-5.1, 4, 0], mia=[0, 4, 0], leo=[5.1, 4, 0], jax=[-2.1, 0.4, 0], zoe=[2.1, 0.4, 0])
+DUSK_FROM = "The box spat"
+i0 = next(i for i, q in enumerate(B) if q["text"].startswith(DUSK_FROM))
+for q in B[i0:]:
+    q["look"] = D              # still sunset until the box is gone
+
+T = dict(theo=[-5.1, 4, 0], mia=[0, 4, 0], leo=[5.1, 4, 0], mom=[-2.4, 0.2, 0], principal=[2.4, 0.2, 0])
 beat("Now nobody in this town gets lost anymore.", "school_front", T,
      [d(n, "pose", 0.06 * i, pose="both_arms_up", face="joy", hold=3) for i, n in enumerate(T)] + [d(n, "hop", "w%d" % (1 + i % 6)) for i, n in enumerate(T)],
-     [shot(0, "prop:all", width=0.97), shot("w4", "prop:all", width=0.9, height=2)], frames=[fr("all", 0, 2.4, 15, 8.4)], look="day", life=(0, 1))
+     [shot(0, "prop:all", width=0.97), shot("w4", "prop:all", width=0.9, height=2)], frames=[fr("all", 0, 2.4, 13.4, 7)], look="day", life=(0, 1))
 
 beat("But has anyone seen my other shoe?", "school_front", {"leo": [0, 4, 0]},
      [d("leo", "face", 0, face="worried"), d("leo", "look", "w1", nod=28), d("leo", "face", "w3", face="sus"), d("leo", "pose", "w5", pose="shrug", face="worried", hold=3)],
