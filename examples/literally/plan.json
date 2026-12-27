@@ -43,8 +43,8 @@
      "who": "kai",
      "do": "fly",
      "at": 0,
-     "h": 3.6,
-     "dur": 0.35
+     "h": 4.4,
+     "dur": 0.4
     },
     {
      "who": "kai",
@@ -78,10 +78,14 @@
    "shots": [
     {
      "at": 0,
-     "on": "kai",
-     "size": "wide",
+     "on": [
+      "kai",
+      "tess"
+     ],
+     "size": "medium",
      "az": 0,
-     "height": "chest"
+     "height": "chest",
+     "world_az": true
     },
     {
      "at": "w3",
@@ -91,15 +95,18 @@
      "height": "chest"
     }
    ],
+   "flying": {
+    "kai": 1.2
+   },
    "signs": [
     {
-     "text": "LITERALLY FLYING",
+     "text": "I'M FLYING",
      "pos": [
-      0,
-      -3,
-      8.8
+      1,
+      -1.6,
+      1.1
      ],
-     "size": 0.55,
+     "size": 0.5,
      "show": 0,
      "quiet": true,
      "color": "#facc15",
@@ -726,11 +733,11 @@
     },
     {
      "at": "w6",
-     "on": [
-      "dad",
-      "prop:horse"
-     ],
-     "size": "medium",
+     "on": {
+      "x": 0.3,
+      "y": 1.5
+     },
+     "size": "wide",
      "az": 0,
      "height": "chest",
      "world_az": true
@@ -742,11 +749,11 @@
      "name": "horse",
      "scale": 0.8,
      "pos": [
-      -2.8,
-      0.4,
+      -2.2,
+      -0.2,
       0
      ],
-     "yaw": 25,
+     "yaw": -55,
      "show": "w6"
     }
    ],
@@ -2903,27 +2910,27 @@
    "signs": [
     {
      "text": "LITERALLY",
-     "z": 7,
+     "z": 6.4,
      "show": "w2",
      "color": "#facc15",
      "over": "jax",
-     "size": 0.65
+     "size": 0.45
     },
     {
      "text": "LITERALLY",
-     "z": 8,
+     "z": 7.15,
      "show": "w4",
      "color": "#facc15",
      "over": "jax",
-     "size": 0.65
+     "size": 0.45
     },
     {
      "text": "LITERALLY",
-     "z": 9,
+     "z": 7.9,
      "show": "w5",
      "color": "#facc15",
      "over": "jax",
-     "size": 0.65
+     "size": 0.45
     }
    ],
    "life": [
@@ -3137,17 +3144,17 @@
    "text": "Boom. Hearts in everyone's eyes.",
    "set": "school_hall",
    "place": {
-    "zoe": [
+    "kai": [
      4.2,
      -0.4,
      -10
     ],
-    "dex": [
+    "leo": [
      0,
      0.8,
      0
     ],
-    "tess": [
+    "remy": [
      -4.2,
      -0.4,
      10
@@ -3155,53 +3162,53 @@
    },
    "do": [
     {
-     "who": "zoe",
+     "who": "kai",
      "do": "face",
      "at": 0,
      "face": "sus"
     },
     {
-     "who": "dex",
+     "who": "leo",
      "do": "face",
      "at": 0,
      "face": "sus"
     },
     {
-     "who": "tess",
+     "who": "remy",
      "do": "face",
      "at": 0,
      "face": "sus"
     },
     {
-     "who": "zoe",
+     "who": "kai",
      "do": "face",
      "at": 0.1,
      "face": "love"
     },
     {
-     "who": "dex",
+     "who": "leo",
      "do": "face",
      "at": 0.15,
      "face": "love"
     },
     {
-     "who": "tess",
+     "who": "remy",
      "do": "face",
      "at": 0.2,
      "face": "love"
     },
     {
-     "who": "zoe",
+     "who": "kai",
      "do": "hop",
      "at": "w1"
     },
     {
-     "who": "dex",
+     "who": "leo",
      "do": "hop",
      "at": "w1+0.1"
     },
     {
-     "who": "tess",
+     "who": "remy",
      "do": "hop",
      "at": "w1+0.2"
     }
@@ -3210,9 +3217,9 @@
     {
      "at": 0,
      "on": [
-      "zoe",
-      "dex",
-      "tess"
+      "kai",
+      "leo",
+      "remy"
      ],
      "size": "medium",
      "az": 0,
@@ -3221,7 +3228,7 @@
     },
     {
      "at": "w3",
-     "on": "dex",
+     "on": "kai",
      "size": "close",
      "az": 0,
      "height": "chest"
@@ -4058,7 +4065,7 @@
     {
      "who": "king",
      "do": "fly",
-     "at": 0.05,
+     "at": 0.22,
      "h": 13,
      "dur": 0.45
     },
@@ -4122,14 +4129,11 @@
    "signs": [
     {
      "text": "2ND FLOOR",
-     "pos": [
-      0,
-      -3,
-      8.4
-     ],
-     "size": 0.6,
+     "z": 7.4,
      "show": "w5",
-     "color": "#facc15"
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.55
     }
    ],
    "sfx": [
