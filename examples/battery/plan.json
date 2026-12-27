@@ -6131,6 +6131,17 @@
     },
     {
      "who": "mia",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "torso.pitch": 0,
+      "rarm.swing": 0
+     },
+     "keep": true,
+     "face": "blushing"
+    },
+    {
+     "who": "mia",
      "do": "give",
      "at": "w11",
      "to": "leo",
