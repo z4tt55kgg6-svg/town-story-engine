@@ -426,8 +426,9 @@ def _age_kit(aname, rig, avatar):
         k["old"].append(_bx(head, (0.36, 0.14, 0.13), (c.x + sx * 0.25, y + 0.05, ez + 0.30), "#f3f4f6", (0, sx * 10, 0), 0.04))
     if avatar in BEARDS:
         k["old"] += _mustache(head, "#f3f4f6", 1.15)
-        k["old"] += [_bx(head, (0.95, 0.24, 0.42), (c.x, y - 0.03, lo.z + s * 0.10), "#f3f4f6", bevel=0.1),
-                     _bx(head, (0.55, 0.22, 0.45), (c.x, y - 0.03, lo.z - 0.18), "#f3f4f6", bevel=0.1)]
+        k["old"] += [_bx(head, (1.0, 0.24, 0.42), (c.x, y - 0.03, lo.z + s * 0.12), "#f3f4f6", bevel=0.12),
+                     _bx(head, (0.8, 0.25, 0.4), (c.x, y - 0.02, lo.z - 0.12), "#f3f4f6", bevel=0.12),
+                     _bx(head, (0.5, 0.22, 0.36), (c.x, y - 0.03, lo.z - 0.38), "#f3f4f6", bevel=0.1)]
     AGES[aname] = k
 
 

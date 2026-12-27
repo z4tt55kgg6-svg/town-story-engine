@@ -39,6 +39,8 @@ def beat(text, set_, place, do, shots, life=(0, 0), **k):
     b = dict(text=text, set=set_, place=place, do=do, shots=shots, life=list(life), **k)
     if set_ in (P, K):
         b["look"] = "day"
+    if text.startswith(("I talk", "That night", "Then a tiny")):
+        b["look"] = "bedroom_night"
     b["stash"] = dict({"leo": True} if "leo" in place else {}, **(k.get("stash") or {}))
     B.append(b)
 
@@ -54,7 +56,7 @@ beat('In this town, if you say "five more minutes," you get ten years older.', K
 
 beat("Theo said it in bed. Now his alarm clock calls him sir.", BED, {"theo": [-5.9, -3, -90]},
      [d("theo", "sit", 0, on="bed", face="happy"), d("theo", "wave", 0.1), d("theo", "age", "w4", to=80), d("theo", "face", "w4", face="shock"), d("theo", "look", "w8", turn=30), d("theo", "face", "w9", face="smug")],
-     [shot(0, "theo", "medium", 8), shot("w5", ["theo", "prop:alarm"], az=-90), shot("w9", "prop:alarm", az=-90, width=0.6)],
+     [shot(0, "theo", "medium", 8), shot("w5", ["theo", "prop:alarm"], az=-90), shot("w9", "prop:al", az=-90, width=0.8)], frames=[fr("al", -6.2, 0.9, 3.6, 3, 3.6, 2.2)],
      props=[dict(prop="alarm_clock", name="alarm", on="bed", x=-6.2, y=0.9, yaw=-90, scale=1.2)])
 
 beat("Zoe said it in the bathtub. She came out wrinkly, and it wasn't the water.", "bathroom", {"zoe": [0, 0, 0]},
@@ -77,8 +79,8 @@ beat("And me? I'm Leo. I'm ten, and I have a mustache.", "driveway", {"leo": [0,
      signs=[sign("AGE 10", "leo", "w4+0.1", size=0.5, z=7.0, hide="w8")])
 
 beat("I talk in my sleep.", BED, {"leo": [-8.6, -3.6, 0]}, [d("leo", "sleep", 0, on="bed")],
-     [shot(0, "prop:b", az=-50, height="high", width=0.86)], frames=[fr("b", -8.2, -3.2, 5, 5, 6, 2)],
-     signs=[dict(text="5 more minutes...", pos=[-8.4, -3.4, 5.6], show="w1", size=0.42)])
+     [shot(0, "prop:b", az=-12, height="high", width=0.86)], frames=[fr("b", -8.2, -3.2, 5, 5, 6, 2)],
+     signs=[dict(text="5 more minutes...", pos=[-8.4, -5.6, 6.6], show="w1", size=0.42)])
 
 beat("My best friend Mia never says it. She's too careful.", K, {"leo": [-1.9, 3, 0], "mia": [1.9, 3, 0]},
      [d("leo", "look", 0, turn=-25), d("mia", "wave", "w3", face="happy"), d("leo", "face", 0, face="happy"),
@@ -91,7 +93,7 @@ beat("The big town clock loves it. Every time somebody asks for more time, it gr
      turkeys=[ck(0, -4.6, [["w0", ""], ["w13+0.1", "open"], ["w17", ""], ["w18", "open"]], 1.15, z=9, scale_keys=[[0, 1], ["w4", 1], ["w4+0.2", 1.1], ["w5", 1], ["w16", 1], ["w17", 1.14], ["w17+0.25", 1]])],
      props=[tower()] + [coin([[0, 2.6, 4, 0, 5], ["w12+%g" % (i * .16), 2.6, 4, 0, 5], ["w13+%g" % (.35 + i * .3), 1.6 - i * .8, 0, 0, 13], ["w14+%g" % (.4 + i * .3), 0, -3.4, 0, 10.7]],
                              show="w12+%g" % (i * .16), hide="w14+%g" % (.42 + i * .3)) for i in range(3)],
-     frames=[fr("tw", 0, -5, 9, 20), fr("top", 0, -4.6, 7, 8.6, z=9)])
+     frames=[fr("tw", 0, -5, 11.5, 20), fr("top", 0, -4.6, 7, 8.6, z=9)])
 
 beat("But Grandma told me a secret.", D, {"grandma": [-2.3, 3, -14], "leo": [2.5, 3, 14]},
      [d("grandma", "look", "w1", turn=-15), d("grandma", "face", 0, face="sus"), d("leo", "face", 0, face="happy"), d("leo", "shock", "w5")],
@@ -135,32 +137,32 @@ beat('"Stop making me say five more minutes!" Poof. Forty.', K, {"mia": [0, 4.4,
 beat("Her knees cracked. She asked me about my taxes.", K, {"mia": [1.8, 4.4, 8], "leo": [-1.9, 4.4, -8]}, ages=Mi,
      do=[d("mia", "look", "w1", nod=30), d("mia", "sfx", "w1", name="wood_knock", gain=0.9), d("mia", "sfx", "w2", name="wood_knock", gain=0.9), d("mia", "hop", "w1"),
          d("mia", "hold", "w3", item="homework"), d("mia", "face", "w3", face="talk"), d("leo", "face", 0, face="worried"), d("leo", "face", "w8", face="dizzy")],
-     shots=[shot(0, "prop:kn", height=1.8, width=0.8, kick="w1"), shot("w3", ["mia", "leo"]), shot("w7", "leo", "close", -10)], frames=[fr("kn", 1.8, 4.4, 3.8, 3.4)],
+     shots=[shot(0, "prop:kn", height=1.8, width=0.8, kick="w1"), shot("w3", ["mia", "leo"]), shot("w7", "leo", "close", -10)], frames=[fr("kn", 1.8, 4.4, 2.6, 2.4)],
      not_shown={"knees": "close shot of her knees with a crack sound"})
 
 beat('The clock climbed down from its tower. "Delicious," it said.', K, {}, [],
      [shot(0, "prop:tw", width=0.95), shot("w6", "prop:lo", width=0.86, kick="w7", height=2)],
      turkeys=[ck(0, -4.6, [["w0", ""], ["w7", "open"], ["w8", ""]], 1.3, z=9, walk=[["w1", 0, 0.4], ["w6", 0, 1.6]], z_keys=[[0, 9], ["w2", 9], ["w5+0.2", 0], ["w9", 0]], pecks=[])],
-     props=[tower()], frames=[fr("tw", 0, -4, 9, 19), fr("lo", 0, 1, 7.4, 8.4)], sfx=[["thud", "w5+0.2", 0.9]], life=(0, 1))
+     props=[tower()], frames=[fr("tw", 0, -4, 13.5, 17), fr("lo", 0, 1, 7.4, 8.4)], sfx=[["thud", "w5+0.2", 0.9]], life=(0, 1))
 
 beat("It chased us across town. I ran. Mia power walked.", "school_front", {"leo": [-9, 3.4, -90], "mia": [-13, 0.6, -90]}, ages=Mi,
      do=[d("leo", "run", 0, to=[30, 3.4], stop=False), d("mia", "walk", 0, to=[14, 0.6], stop=False), d("leo", "face", 0, face="scream"), d("mia", "face", 0, face="furious")],
      shots=[shot(0, "prop:ch", width=0.95), shot("w5", "leo", "medium", 25, follow=True), shot("w7", "mia", "medium", 30, follow=True)],
-     turkeys=[ck(-23, -1.6, [["w0", "open"]], 1.2, walk=[["w0", 6, -1.6]], speed=8.0, face_yaw=-50)], frames=[fr("ch", -9, 1.5, 15, 8)], life=(0, 0))
+     turkeys=[ck(-19, -1.6, [["w0", "open"]], 1.2, walk=[["w0", 6, -1.6]], speed=8.0, face_yaw=-50)], frames=[fr("ch", -11, 1.5, 18, 8)], life=(0, 0))
 
 beat('The clock opened its mouth. "Go on," it said. "Beg me for more time."', K, {"leo": [-4.4, 5, -30], "mia": [4.4, 5, 30]}, ages=Mi,
      do=[d("leo", "face", 0, face="terror"), d("mia", "face", 0, face="terror"), d("leo", "shock", "w2"), d("mia", "shock", "w2"), d("leo", "pose", "w9", pose="hands_on_head", face="terror")],
      shots=[shot(0, "prop:c", width=0.95), shot("w5", "prop:f", width=0.8, height=2.5), shot("w9", "prop:c", width=0.95, punch="w13")],
      turkeys=[ck(0, -1, [["w0", ""], ["w2", "open"], ["w5", ""], ["w6", "open"], ["w7", ""], ["w9", "open"], ["w10", ""], ["w11", "open"]], 1.7)],
-     frames=[fr("c", 0, 2, 11.6, 10.4), fr("f", 0, -1, 7.4, 6, z=3.4)])
+     frames=[fr("c", 0, 2, 14, 10.4), fr("f", 0, -1, 7.4, 6, z=3.4)])
 
 beat("That's when I remembered", K, {"leo": [0, 4, 0]}, [d("leo", "face", 0, face="worried"), d("leo", "shock", "w3", face="shock")],
      [shot(0, "leo", "close", 8, punch="w3")])
 beat("Grandma.", D, {"grandma": [0, 3, 0]}, [d("grandma", "hold", 0, item="minutes"), d("grandma", "face", 0, face="happy")], [shot(0, "grandma", "medium", 10)])
 
 beat('I turned to Mia. "Here. Take five of my minutes." Ding. Mia was thirty.', K, {"leo": [-1.9, 4, 0], "mia": [1.9, 4, 0]}, ages=Mi,
-     do=[d("leo", "face", 0, face="smug"), d("mia", "face", 0, face="terror"), d("leo", "give", "w5", to="mia", item="minutes", until="w10"), d("mia", "age", "w10", to=30), d("mia", "face", "w10", face="joy")],
-     shots=[shot(0, ["leo", "mia"]), shot("w4", "leo", "close", -25), shot("w6", ["leo", "mia"]), shot("w10-0.15", "mia", "medium", 25, punch="w10")], signs=[sign("AGE 30", "mia", "w12", size=0.55)])
+     do=[d("leo", "face", 0, face="smug"), d("mia", "face", 0, face="terror"), d("leo", "give", "w5", to="mia", item="minutes", until="w10"), d("mia", "age", "w10", to=30), d("mia", "turn", "w10-0.1", yaw=0), d("mia", "face", "w10", face="joy")],
+     frames=[fr("m", 1.6, 4, 5, 7.4)], shots=[shot(0, ["leo", "mia"]), shot("w4", "leo", "close", -25), shot("w6", ["leo", "mia"]), shot("w10-0.15", "prop:m", width=0.86, punch="w10")], signs=[sign("AGE 30", "mia", "w12", size=0.55)])
 
 beat("The clock stopped smiling.", K, {}, [], [shot(0, "prop:f", width=0.84, punch="w2")], turkeys=[ck(0, 0, [["w0", ""], ["w2", "worried"]], 1.6)], frames=[fr("f", 0, 0, 8, 9)])
 
@@ -181,23 +183,23 @@ beat("Mia was ten again. Theo was ten again. My mustache fell off.", K, {"mia": 
      do=[d("mia", "age", "w2", to=10), d("mia", "pose", "w2", pose="both_arms_up", face="joy"), d("mia", "hide", "w4"), d("theo", "show", "w4"), d("theo", "age", "w6", to=10), d("theo", "face", "w4", face="happy"), d("theo", "pose", "w6", pose="both_arms_up", face="joy"),
          d("theo", "hide", "w8"), d("leo", "show", "w8"), d("leo", "face", "w8", face="happy"), d("leo", "face", "w10", face="shock"), d("leo", "look", "w10", nod=24), d("leo", "sfx", "w11", name="boing", gain=0.6)],
      shots=[shot(0, "mia", "medium", 8), shot("w4", "theo", "medium", -8), shot("w8", "prop:h", width=0.8)], frames=[fr("h", 0, 4.6, 3.4, 4.6, 1, 1.6)],
-     props=[dict(prop="mustache", name="mustache", pos=[0, 4.7, 4.3], scale=1.25, show="w9+0.1", path=[["w9+0.1", 0, 4.75, 0, 4.4], ["w10", 0, 5.0, 25, 4.3], ["w11", 0.2, 5.2, -30, 3.2], ["w11+0.3", 0, 5.3, 20, 0.1]])],
+     props=[dict(prop="mustache", name="mustache", pos=[0, 4.7, 4.02], scale=1.25, show="w9+0.1", path=[["w9+0.1", 0, 4.75, 0, 4.02], ["w10", 0, 4.95, 25, 3.8], ["w11", 0.2, 5.2, -30, 2.6], ["w11+0.3", 0, 5.3, 20, 0.1]])],
      not_shown={"mustache": "it is on Leo's face, then drops", "fell": "the mustache falls to the ground"})
 
 beat("And the clock got smaller, and smaller, until it fit on my wrist.", K, {"leo": [-3.4, 4, 0]}, stash=dict(leo=0),
-     do=[d("leo", "look", 0, turn=-28), d("leo", "face", 0, face="shock"), d("leo", "face", "w5", face="joy"), d("leo", "hold", "w7", item="wrist_clock", arm="down"), d("leo", "look", "w8", nod=20)],
-     shots=[shot(0, ["leo", "prop:c"], width=0.92), shot("w8", "prop:w", width=0.8, punch="w12")],
-     turkeys=[ck(3, 2, [["w0", "worried"]], 1.5, scale_keys=[[0, 1], ["w3", 1], ["w4", 0.6], ["w5", 0.6], ["w6", 0.25], ["w7", 0.02]], hide="w7+0.05")],
-     frames=[fr("c", 3, 2, 6.6, 8.6), fr("w", -2.0, 4.6, 2.6, 2.8, 2, 1.7)], sfx=[["boing", "w4", 0.6], ["boing", "w6", 0.6]])
+     do=[d("leo", "look", 0, turn=-28), d("leo", "face", 0, face="shock"), d("leo", "face", "w5", face="joy"), d("leo", "hold", "w8", item="wrist_clock", arm="down"), d("leo", "look", "w8", nod=20)],
+     shots=[shot(0, ["leo", "prop:c"], width=0.92), shot("w8", "prop:w", width=0.8)],
+     turkeys=[ck(3, 2, [["w0", "worried"]], 1.5, walk=[["w5", -1.0, 4.6]], speed=6, face_yaw=0, scale_keys=[[0, 1], ["w3", 1], ["w4", 0.6], ["w5", 0.6], ["w6", 0.3], ["w8", 0.18]], hide="w8")],
+     frames=[fr("c", 3, 2, 6.6, 8.6), fr("w", -2.1, 4.6, 2.8, 2.6, 2, 0.9)], sfx=[["boing", "w4", 0.6], ["boing", "w6", 0.6]])
 
 beat('That night, Mom said, "Bedtime, Leo." I didn\'t say a word.', BED, {"mom": [-1.9, 2.5, -10], "leo": [1.9, 2.5, 10]}, stash=dict(leo=0),
-     do=[d("mom", "face", "w3", face="talk"), d("mom", "point", "w4", xy=[-7, 6]), d("leo", "hold", 0, item="wrist_clock", arm="down"), d("leo", "face", 0, face="neutral"), d("leo", "pose", "w6", pose="cover", face="worried", hold=4)],
+     do=[d("mom", "face", "w3", face="talk"), d("mom", "point", "w4", xy=[-7, 6]), d("leo", "hold", 0, item="wrist_clock", arm="down"), d("leo", "face", 0, face="neutral"), d("leo", "face", "w6", face="sus"), d("leo", "look", "w9", turn=20)],
      shots=[shot(0, ["mom", "leo"]), shot("w6", "leo", "close", 8)])
 
 beat('Then a tiny voice on my wrist said, "Five more minutes?" Poof. Now it\'s a sundial.', BED, {"leo": [0, 2.5, 0]}, stash=dict(leo=0),
      do=[d("leo", "hold", 0, item="wrist_clock", arm="down", until="w11"), d("leo", "hold", "w11", item="wrist_sundial", arm="down"), d("leo", "look", 0, nod=22, turn=-14), d("leo", "face", 0, face="shock"), d("leo", "face", "w12", face="smug")],
-     shots=[shot(0, "leo", "medium", 6), shot("w4", "prop:w", width=0.8, punch="w8"), shot("w11-0.1", "prop:w", width=0.8, kick="w11+0.1")],
-     frames=[fr("w", 1.4, 3.1, 2.4, 2.6, 2, 1.8)], sfx=[["ui_pop", "w11", 0.8], ["whoosh", "w11", 0.5], ["ding", "w15", 0.6]])
+     shots=[shot(0, "leo", "medium", 6), shot("w4", "prop:w", width=0.8), shot("w11-0.1", "prop:w", width=0.8)],
+     frames=[fr("w", 1.4, 3.1, 2.8, 2.6, 2, 0.9)], sfx=[["ui_pop", "w11", 0.8], ["whoosh", "w11", 0.5], ["ding", "w15", 0.6]])
 
 cast = dict(leo="red", mia="mia", mom="mom", grandma="grandma", theo="theo", zoe="zoe", kai="kai", jax="jax", dex="dex", milo="milo", ben="ben")
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
