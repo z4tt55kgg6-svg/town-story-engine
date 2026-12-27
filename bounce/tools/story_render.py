@@ -36,6 +36,8 @@ ap.add_argument("--grade", default="vivid", help="colour grade preset from grade
 ap.add_argument("--music-db", default="21", help="music bed level under the voice, dB")
 ap.add_argument("--upscale", default=None, help="WxH: enlarge the drawn frames before the captions go on (slow computers: "
                 "draw at 540x960, deliver 1080x1920)")
+ap.add_argument("--caption-y", type=float, default=None, help="caption height as a share of the picture (default 0.61; 0.74 keeps "
+                "the words off faces in close-ups)")
 args = ap.parse_args()
 clip = os.path.abspath(args.clip)
 
@@ -130,6 +132,8 @@ for k, w in enumerate(words):
     if text:
         caps.append([t0, t1, text, "word"])
 data = dict(fps=FPS, captions=caps, effects=[])
+if args.caption_y:
+    post.STYLES["word"]["base"] = args.caption_y
 post.captions(fdir, data)
 
 # ------------------------------------------------------------------ 4. audio + encode
