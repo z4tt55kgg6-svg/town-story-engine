@@ -6,8 +6,8 @@ make multiple parts until it loses enough engagement".
 ## Order (one is drawn at a time: the computer can only draw one video in about 4-7 hours)
 1. never_yawn - POSTED Dec 26, 3:40 PM Eastern: https://www.youtube.com/shorts/MpEGUNvEUMQ (no_mirrors posted Dec 26, noon: https://www.youtube.com/shorts/-sSd6cKeOaQ)
 2. ghosting - DONE, scheduled for Dec 27, 10 AM Eastern (Metricool id 487705500)
-3. literally - DRAWING again with story voices since 11:45 PM Eastern, Dec 26 (86 scenes, 2:53)
-4. crush_sign - 2:46, READY TO DRAW, after literally (tools/auto/crushplan.py)
+3. literally - DONE, scheduled for Dec 27, 1 PM Eastern (Metricool id 488289889)
+4. crush_sign - DRAWING since 9:47 AM Eastern, Dec 27 (93 scenes, 2:50, tools/auto/crushplan.py)
 5. late_age - 2:45, READY TO DRAW (tools/auto/lateplan.py)
 6. battery - 2:45, READY TO DRAW (tools/auto/batteryplan.py)
 
