@@ -708,6 +708,116 @@ def tree(k):                                                 # a chunky tree tha
     k.box((0.16, 0.12, 0.6), (0, 0.64, 2.0), "#dc2626", bevel=0.01)
 
 
+def alarm_clock(k):                                          # saluting bedside clock
+    for sx in (-1, 1):
+        k.box((0.2, 0.3, 0.3), (sx * 0.4, 0, 0.15), "#1f2937", bevel=0.04)
+        k.sphere(0.26, (sx * 0.45, 0, 1.65), "#facc15", scale=(1, 1, 0.75), rough=0.2)
+    k.cyl(0.8, 0.5, (0, 0, 0.95), "#dc2626", rot=(90, 0, 0), sides=36, bevel=0.06)
+    k.cyl(0.66, 0.06, (0, 0.26, 0.95), "#ffffff", rot=(90, 0, 0), sides=36)
+    for sx in (-1, 1):
+        k.sphere(0.12, (sx * 0.24, 0.31, 1.12), "#111111", scale=(1, 0.4, 1.3))
+    k.box((0.42, 0.05, 0.08), (0, 0.31, 0.7), "#111111", bevel=0.02)
+    k.box((0.6, 0.16, 0.16), (-0.98, 0.05, 1.2), "#1f2937", rot=(0, -50, 0), bevel=0.04)       # saluting arm
+    k.box((0.55, 0.16, 0.14), (-0.93, 0.15, 1.58), "#ffffff", rot=(0, 20, 0), bevel=0.04)
+
+
+def bathtub(k):                                              # sit someone inside: the front hides their legs
+    w = "#ffffff"
+    for y in (-1.6, 1.6):
+        k.box((6.0, 0.4, 2.2), (0, y, 1.35), w, bevel=0.15, rough=0.2)
+    for x in (-2.9, 2.9):
+        k.box((0.4, 3.4, 2.2), (x, 0, 1.35), w, bevel=0.15, rough=0.2)
+    k.box((5.8, 3.2, 0.3), (0, 0, 0.45), w)
+    k.box((5.5, 2.9, 0.1), (0, 0, 1.9), "#7dd3fc", rough=0.1)
+    for x in (-2.4, 2.4):
+        for y in (-1.3, 1.3):
+            k.sphere(0.32, (x, y, 0.28), "#d4a017", rough=0.2)
+    rng = random.Random(4)
+    for i in range(34):
+        x = rng.uniform(-2.5, 2.5)
+        k.sphere(rng.uniform(0.2, 0.42), (x, rng.uniform(0.9, 1.35) if abs(x) < 1.4 else rng.uniform(-1.2, 1.3), 2.0),
+                 "#f5fbff", rough=0.15)
+    k.box((0.25, 0.25, 1.1), (2.75, 0, 2.9), "#cbd5e1", rough=0.15)
+    k.box((0.8, 0.25, 0.25), (2.4, 0, 3.4), "#cbd5e1", rough=0.15)
+
+
+def bingo_card(k):
+    k.box((1.3, 0.08, 1.5), (0, 0, 0.75), "#ffffff", bevel=0.02)
+    k.box((1.3, 0.1, 0.28), (0, 0, 1.38), "#2563eb", bevel=0.02)
+    for i in range(5):
+        for j in range(5):
+            k.box((0.2, 0.1, 0.18), (-0.48 + i * 0.24, 0.01, 0.16 + j * 0.23), "#ef4444" if i == j else "#e2e8f0", bevel=0.0)
+
+
+def bingo_cage(k):                                           # the spinning ball cage on a table
+    k.box((3.6, 2.2, 0.2), (0, 0, 2.4), "#166534", bevel=0.05)
+    for x in (-1.5, 1.5):
+        k.box((0.25, 1.8, 2.3), (x, 0, 1.15), "#78350f")
+    for a in range(0, 180, 30):
+        k.torus(0.95, 0.04, (0, 0, 3.65), "#d4a017", rot=(90, 0, a), rough=0.2)
+    rng = random.Random(3)
+    for i in range(12):
+        k.sphere(0.2, (rng.uniform(-0.55, 0.55), rng.uniform(-0.4, 0.4), 3.05 + rng.uniform(0, 0.4)),
+                 ("#ef4444", "#3b82f6", "#facc15", "#22c55e")[i % 4])
+
+
+def minutes(k):                                              # five golden minutes: a glowing coin with clock hands
+    k.cyl(0.62, 0.2, (0, 0, 0.62), "#f5b301", rot=(90, 0, 0), sides=36, rough=0.2, emit=0.5)
+    k.cyl(0.5, 0.24, (0, 0, 0.62), "#fff1b8", rot=(90, 0, 0), sides=36, emit=0.35)
+    for y in (-0.14, 0.14):
+        k.box((0.08, 0.05, 0.36), (0, y, 0.78), "#7c2d12", bevel=0.0)
+        k.box((0.28, 0.05, 0.08), (0.13, y, 0.62), "#7c2d12", bevel=0.0)
+
+
+def mustache(k):
+    for sx in (-1, 1):
+        k.box((0.36, 0.16, 0.18), (sx * 0.17, 0, 0.12), "#3b2417", rot=(0, sx * 10, 0), bevel=0.05)
+        k.box((0.2, 0.14, 0.12), (sx * 0.42, 0, 0.15), "#3b2417", rot=(0, sx * -32, 0), bevel=0.04)
+
+
+def _strap(k):
+    for y in (-0.56, 0.56):
+        k.box((1.16, 0.1, 0.3), (0, y, 0), "#7f1d1d", bevel=0.03)
+    for x in (-0.56, 0.56):
+        k.box((0.1, 1.16, 0.3), (x, 0, 0), "#7f1d1d", bevel=0.03)
+
+
+def wrist_clock(k):                                          # the villain, now a watch
+    _strap(k)
+    k.cyl(0.5, 0.2, (0, 0.68, 0), "#d99a1c", rot=(90, 0, 0), sides=32, rough=0.25)
+    k.cyl(0.42, 0.06, (0, 0.8, 0), "#fff4d6", rot=(90, 0, 0), sides=32)
+    for sx in (-1, 1):
+        k.sphere(0.17, (sx * 0.3, 0.68, 0.52), "#d99a1c", scale=(1, 1, 0.75))
+        k.sphere(0.12, (sx * 0.15, 0.83, 0.12), "#ffffff", scale=(1, 0.5, 1.15))
+        k.sphere(0.06, (sx * 0.14, 0.89, 0.1), "#111111", scale=(1, 0.5, 1))
+        k.box((0.25, 0.05, 0.05), (sx * 0.15, 0.88, 0.27), "#1f1720", rot=(0, sx * 20, 0), bevel=0.0)
+    k.box((0.34, 0.05, 0.11), (0, 0.84, -0.17), "#3a0712", bevel=0.02)
+
+
+def wrist_sundial(k):
+    _strap(k)
+    k.cyl(0.56, 0.22, (0, 0.7, 0), "#a8a29e", rot=(90, 0, 0), sides=12, rough=0.9)
+    k.cyl(0.42, 0.06, (0, 0.82, 0), "#d6d3d1", rot=(90, 0, 0), sides=24, rough=0.9)
+    for i in range(12):
+        a = math.radians(i * 30)
+        k.box((0.05, 0.05, 0.12), (0.34 * math.sin(a), 0.86, 0.34 * math.cos(a)), "#44403c", rot=(0, i * 30, 0), bevel=0.0)
+    k.box((0.06, 0.42, 0.36), (0, 0.98, 0.0), "#ca8a04", rot=(35, 0, 0), bevel=0.01)
+
+
+def clock_tower(k):                                          # the clock stands on the ledge at z = 9
+    k.box((5.6, 4.6, 0.8), (0, 0, 0.4), "#8b8f97", rough=0.9)
+    k.box((4.8, 3.8, 8.2), (0, 0, 4.6), "#b4533c", rough=0.9, bevel=0.1)
+    for i in range(7):
+        k.box((4.86, 3.86, 0.07), (0, 0, 1.6 + i * 1.05), "#d98a72", rough=0.9, bevel=0.0)
+    k.box((1.6, 0.2, 2.6), (0, 1.9, 2.0), "#5b3416", bevel=0.05)
+    k.box((6.2, 5.0, 0.5), (0, 0, 8.75), "#e7ded0", rough=0.8, bevel=0.1)
+    for x in (-2.7, 2.7):
+        k.box((0.5, 0.5, 7.4), (x, -1.9, 12.6), "#e7ded0", rough=0.8)
+    k.box((5.4, 0.4, 7.4), (0, -2.0, 12.6), "#7c3a2a", rough=0.9)
+    k.box((6.4, 5.2, 0.5), (0, 0, 16.4), "#e7ded0", rough=0.8, bevel=0.1)
+    k.cyl(4.2, 3.4, (0, 0, 18.3), "#33507a", rot=(0, 0, 45), r2=0.1, sides=4, rough=0.7, bevel=0.0)
+
+
 def chess_set(k):                                            # small table with a chess board and pieces
     k.box((2.6, 2.2, 0.2), (0, 0, 2.5), "#a16207", bevel=0.05)
     k.cyl(0.25, 2.4, (0, 0, 1.2), "#78350f")
@@ -729,7 +839,8 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon "
     "fork pea bell school_bell lunch_table chess_set "
-    "mop mop_bucket glue poster_board trash_can dodgeball trophy tree").split()}
+    "mop mop_bucket glue poster_board trash_can dodgeball trophy tree "
+    "alarm_clock bathtub bingo_card bingo_cage minutes mustache wrist_clock wrist_sundial clock_tower").split()}
 
 
 def build(name, parent=None):

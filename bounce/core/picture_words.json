@@ -1084,6 +1084,12 @@
     {"words": ["dodgeball"], "need": ["prop:dodgeball"]},
     {"words": ["trash"], "need": ["prop:trash"]},
     {"words": ["tree"], "need": ["prop:tree"]},
-    {"words": ["knees"], "need": ["verb:sink"]}
+    {"words": ["knees"], "need": ["verb:sink"]},
+  {"words": ["clock"], "need": ["creature:clock", "prop:alarm_clock", "prop:alarm"]},
+  {"words": ["sundial"], "need": ["held:wrist_sundial"]},
+  {"words": ["bathtub"], "need": ["prop:bathtub"]},
+  {"words": ["bingo"], "need": ["held:bingo_card"]},
+  {"words": ["taxes"], "need": ["held:homework"]},
+  {"words": ["tower"], "need": ["prop:tower"]}
  ]
 }

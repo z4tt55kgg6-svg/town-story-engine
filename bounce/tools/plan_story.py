@@ -234,7 +234,7 @@ def _turkey_keys(start, legs, pecks, dur, speed=5.5, z0=0.0):
 
 
 SOLID = {"meatball": (1.05, 2.25), "cookie": (1.3, 2.8), "pizza": (1.4, 3.1), "sandwich": (1.3, 2.4),
-         "pudding": (1.2, 1.8)}         # food creatures: half width, height at scale 1 (checks, line of sight)
+         "pudding": (1.2, 1.8), "clock": (1.9, 5.7)}         # food creatures: half width, height at scale 1 (checks, line of sight)
 
 
 def _roll_keys(tk, legs, dur, z0):
@@ -538,6 +538,12 @@ def build_beat(plan, i):
             actors[name].fly_start = float(h)
             fly_to(actors[name], 0.0, float(h), 0.0)
     at = lambda v: _at(b, v, T0)  # noqa: E731
+    for name, yrs in (b.get("ages") or {}).items():     # "ages": {"mia": 30} = looks this old from the start
+        if name in actors:
+            actors[name].age_keys = [(0.0, float(yrs))]
+    for name, off in (b.get("stash") or {}).items():    # "stash": {"leo": "w3"} = mustache until w3 (true = all beat)
+        if name in actors:
+            actors[name].stash = 999.0 if off is True else at(off)
     dur = S.duration
     busy, falls, walkers, reactions = set(), [], [], []
     for d in b.get("do", []):
@@ -681,7 +687,7 @@ def build_beat(plan, i):
             if on == "floor":
                 st_ = dict(h=0.0)
             else:
-                st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
+                st_ = propinfo.seat(b.get("set", "baseplate"), on, b.get("props", []))
             st_["box"] = False
             if d.get("already"):                     # seated since before the beat starts
                 t = -2.5
@@ -865,6 +871,18 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="boing", gain=0.8)
             S.effect(t, "sparkle", pos=(fx_, fy_, fz_ + 3), n=4, area=1.4)
             S.effect(t + d_, "dust", pos=(d["to"][0], d["to"][1], 0.0), n=8, spread=1.8)
+            reactions.append((t, a))
+        elif verb == "age":                          # {"to": 20}: POOF, they look that many years old (render: age kit)
+            if not getattr(a, "age_keys", None):
+                a.age_keys = [(0.0, 10.0)]
+            older = d.get("to", 20) > sorted(a.age_keys)[-1][1]
+            a.age_keys.append((t, float(d.get("to", 20))))
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            pz = max(0.0, a.value("root.z", t))
+            S.effect(t, "sparkle", pos=(px, py, pz + 3.0), n=5, area=1.6)
+            S.effect(t, "dust", pos=(px, py, pz), n=10, spread=2.4)
+            S.effect(t, "sfx", name="ui_pop" if older else "ding", gain=0.7)
+            S.effect(t, "sfx", name="whoosh" if older else "sparkle", gain=0.5)
             reactions.append((t, a))
         elif verb == "sauce":                        # tomato sauce splats all over the person (from "at")
             a.sauce = True

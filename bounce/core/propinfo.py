@@ -87,6 +87,16 @@ PROPS = {
     "dodgeball":    dict(size=(1.5, 1.5, 1.5)),
     "trophy":       dict(size=(2.3, 1.1, 2.3), hand=True),
     "tree":         dict(size=(4.6, 3.6, 7.0)),
+    # five more minutes (2026-12-27)
+    "alarm_clock":  dict(size=(2.2, 0.8, 1.9)),
+    "bathtub":      dict(size=(6.2, 3.6, 2.4)),
+    "bingo_card":   dict(size=(1.3, 0.1, 1.5), hand=True),
+    "bingo_cage":   dict(size=(3.6, 2.2, 4.6)),
+    "minutes":      dict(size=(1.24, 0.3, 1.24), hand=True),
+    "mustache":     dict(size=(1.0, 0.2, 0.3)),
+    "wrist_clock":  dict(size=(1.2, 1.6, 1.2), hand=True, grip=(0.0, 0.0, -0.95), hold_rot=(0.0, 0.0, 0.0)),
+    "wrist_sundial": dict(size=(1.2, 1.6, 1.2), hand=True, grip=(0.0, 0.0, -0.95), hold_rot=(0.0, 0.0, 0.0)),
+    "clock_tower":  dict(size=(6.4, 5.2, 20.0)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

@@ -14,6 +14,8 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   floor       the hungry floor (picked_last): a toothy mouth lying flat in the ground, two big eyes behind it.
               The person stands in the middle of the mouth; pair with the "swallowed" / "spat" verbs.
               "floor" grins shut, "floor:open" gapes, "floor:sick" has a tummy ache, "floor:asleep"
+  clock       the Town Clock (five_minutes): a big round clock with arms, legs and a toothy grin, about 5.7 tall at
+              scale 1. "clock:open" (mouth wide open), "clock:worried", "clock:asleep"
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
 Used through the turkey/creature system: plan beat "turkeys": [{"id": "q", "style": "queen", "scale": 4, ...}].
@@ -23,7 +25,7 @@ import math
 import proplib
 
 STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper",
-          "meatball", "cookie", "pizza", "sandwich", "pudding", "floor")
+          "meatball", "cookie", "pizza", "sandwich", "pudding", "floor", "clock")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -344,6 +346,58 @@ def floor_mouth(k, opt=""):
             k.box((1.55, 0.34, 0.26), (sx * 0.98, ey + 0.6, 1.78), "#111111", rot=(0, sx * -24, 0), bevel=0.06)
 
 
+def clock(k, opt=""):
+    gold, dgold, ink = "#d99a1c", "#a86f0c", "#1f1720"
+    cz, R = 3.35, 1.75
+    for sx in (-1, 1):                                                                     # legs + shoes
+        k.box((0.42, 0.42, 1.5), (sx * 0.75, 0, 1.0), ink, bevel=0.08)
+        k.box((0.85, 1.3, 0.45), (sx * 0.8, 0.25, 0.23), "#7f1d1d", bevel=0.15)
+        k.sphere(0.62, (sx * 1.05, -0.05, cz + 1.95), gold, scale=(1, 1, 0.75), rough=0.2)     # alarm bells
+        k.box((0.14, 0.14, 0.5), (sx * 0.95, -0.05, cz + 1.6), dgold, bevel=0.03)
+    k.box((0.2, 0.2, 0.8), (0, -0.05, cz + 1.9), dgold, bevel=0.03)
+    k.box((0.6, 0.3, 0.3), (0, -0.05, cz + 2.25), ink, bevel=0.06)
+    up = "open" in opt or "worried" in opt
+    for sx in (-1, 1):                                                                     # arms + white gloves
+        k.box((1.25, 0.36, 0.36), (sx * 2.15, 0.1, cz + (0.35 if up else -0.35)), ink, rot=(0, sx * (-38 if up else 38), 0), bevel=0.08)
+        k.sphere(0.46, (sx * 2.72, 0.2, cz + (0.85 if up else -0.85)), "#ffffff", rough=0.5)
+    k.cyl(R + 0.22, 1.1, (0, 0, cz), gold, rot=(90, 0, 0), sides=48, rough=0.25, bevel=0.12)
+    k.cyl(R, 0.1, (0, 0.56, cz), "#fff4d6", rot=(90, 0, 0), sides=48, rough=0.6)
+    for i in range(12):                                                                    # hour marks
+        a = math.radians(i * 30)
+        big = i % 3 == 0
+        k.box((0.14 if big else 0.08, 0.06, 0.34 if big else 0.2), (1.5 * math.sin(a), 0.63, cz + 1.5 * math.cos(a)), ink,
+              rot=(0, math.degrees(a), 0), bevel=0.01)
+    ez = cz + 0.55
+    if "asleep" in opt:
+        for sx in (-1, 1):
+            k.box((0.62, 0.1, 0.1), (sx * 0.55, 0.66, ez), ink, rot=(0, sx * 10, 0), bevel=0.02)
+    else:
+        _eyes(k, 0.55, 0.62, ez, r=0.42)
+        tilt = 20 if "worried" in opt else -22
+        for sx in (-1, 1):
+            k.box((0.95, 0.2, 0.17), (sx * 0.55, 0.85, ez + 0.52), ink, rot=(0, sx * tilt, 0), bevel=0.04)
+    for ang, L, w in ((305, 0.62, 0.13), (62, 0.9, 0.09)):                                 # the clock's own hands
+        a = math.radians(ang)
+        k.box((w, 0.07, L), (math.sin(a) * L / 2, 0.70, cz + math.cos(a) * L / 2), "#b91c1c", rot=(0, ang, 0), bevel=0.02)
+    k.sphere(0.17, (0, 0.72, cz), "#b91c1c")
+    if "open" in opt:
+        m = k.cyl(0.78, 0.08, (0, 0.65, cz - 0.86), "#3a0712", rot=(90, 0, 0), sides=32, bevel=0.0)
+        m.scale = (1.12, 0.8, 1)
+        k.sphere(0.45, (0, 0.68, cz - 1.18), "#f0567a", scale=(1.1, 0.25, 0.45))
+        for i in range(6):
+            k.box((0.2, 0.1, 0.22), (-0.55 + i * 0.22, 0.74, cz - 0.42 - 0.05 * abs(i - 2.5)), "#ffffff", bevel=0.03)
+    elif "worried" in opt:
+        for i in range(5):
+            k.box((0.26, 0.08, 0.12), (-0.44 + i * 0.22, 0.68, cz - 0.85 + (0.05 if i % 2 else -0.05)), ink,
+                  rot=(0, 25 if i % 2 else -25, 0), bevel=0.02)
+        k.sphere(0.13, (1.0, 0.75, ez + 0.35), "#7dd3fc", scale=(0.8, 0.6, 1.4))              # sweat
+    else:
+        for i in range(8):                                                                  # a wide curved grin
+            u = (i - 3.5) / 3.5
+            k.box((0.23, 0.09, 0.34), (u * 0.8, 0.67, cz - 1.02 + 0.30 * u * u), "#ffffff", rot=(0, -30 * u, 0), bevel=0.03)
+            k.box((0.27, 0.05, 0.46), (u * 0.8, 0.64, cz - 1.02 + 0.30 * u * u), "#3a0712", rot=(0, -30 * u, 0), bevel=0.0)
+
+
 def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
     style, _, arg = str(style_spec).partition(":")
     k = proplib.Kit("bug_" + style)
@@ -364,6 +418,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
     elif style == "floor":
         floor_mouth(k, arg)
+    elif style == "clock":
+        clock(k, arg)
     elif style in ("meatball", "cookie", "pizza", "sandwich", "pudding"):
         {"meatball": meatball, "cookie": cookie_monster, "pizza": pizza_monster,
          "sandwich": sandwich, "pudding": pudding}[style](k, arg)

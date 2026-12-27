@@ -1,0 +1,14 @@
+{
+  "use": "bathroom at home, bath time, brushing teeth, washing hands",
+  "look": "room",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [
+    -8,
+    -3,
+    8,
+    6
+  ],
+  "lanes": [],
+  "spots": []
+}

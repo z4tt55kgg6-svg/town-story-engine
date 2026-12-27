@@ -676,6 +676,8 @@ class Scene:
                         else:
                             break
                     fr["actors"][a.name]["bug"] = round(g, 4)
+                if getattr(a, "age_keys", None):                      # how old they look (plan_story "age" / "ages")
+                    fr["actors"][a.name]["age"] = [v for (tk, v) in sorted(a.age_keys) if tk <= t + 1e-6][-1]
             frames.append(fr)
         _hide_blocking_extras(self, frames)
         extra = {"look": self.look} if self.look else {}
@@ -685,6 +687,7 @@ class Scene:
                     sinkers=[a.name for a in self.actors if not getattr(a, "no_hole", False)
                              and (getattr(a, "sink_start", 0.0) > 0
                                   or any(k[1] > 0 for k in getattr(a, "sink_keys", [])))],
+                    stash={a.name: a.stash for a in self.actors if getattr(a, "stash", None) is not None},
                     sauce=[a.name for a in self.actors if getattr(a, "sauce", False)],
                     held={a.name: a.held for a in self.actors if getattr(a, "held", None)})
 

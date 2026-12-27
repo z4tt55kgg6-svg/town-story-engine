@@ -340,6 +340,116 @@ def _bug_update(name, st, vis, t_now):
             o.hide_render = (not vis) or w <= 0.02
 
 
+# age kit (baked "age"): 10 = a kid (nothing), 20 = taller + graduation cap, 30 = taller + glasses + tie,
+# 40 = also graying hair + wrinkles, 50 and up = white hair, bushy brows, wrinkles, "beard" for the boys, a bit shorter
+AGES, STASH = {}, {}
+BEARDS = ("theo", "kai", "jax", "milo", "ben")
+
+
+def _bb(ob):
+    cs = [Vector(c) for c in ob.bound_box]
+    return Vector([min(c[i] for c in cs) for i in range(3)]), Vector([max(c[i] for c in cs) for i in range(3)])
+
+
+def _bx(parent, size, loc, color, rot=(0, 0, 0), bevel=0.03, rough=0.6):
+    import proplib
+    k = proplib.Kit("age")
+    o = k.box(size, (0, 0, 0), color, bevel=bevel, rough=rough)
+    o.parent = parent
+    o.location = loc
+    o.rotation_euler = tuple(math.radians(a) for a in rot)
+    return o
+
+
+def _mustache(head, color, w=1.0):
+    lo, hi = _bb(head)
+    c, y, s = (lo + hi) / 2, hi.y + 0.02, (hi.z - lo.z)
+    z = lo.z + s * 0.40
+    out = []
+    for sx in (-1, 1):
+        out.append(_bx(head, (0.30 * w, 0.13, 0.15), (c.x + sx * 0.14 * w, y, z), color, (0, sx * 10, 0), 0.05))
+        out.append(_bx(head, (0.17 * w, 0.12, 0.10), (c.x + sx * 0.35 * w, y, z + 0.02), color, (0, sx * -32, 0), 0.04))
+    return out
+
+
+def _gray_mat(m, white):
+    """A copy of a hair material with its colour washed out to gray (or white)."""
+    m = m.copy()
+    for n in list(m.node_tree.nodes):
+        inp = n.inputs.get("Base Color") if hasattr(n, "inputs") else None
+        if inp is None:
+            continue
+        N, L = m.node_tree.nodes, m.node_tree.links
+        bw = N.new("ShaderNodeRGBToBW")
+        if inp.is_linked:
+            L.new(inp.links[0].from_socket, bw.inputs[0])
+        else:
+            bw.inputs[0].default_value = inp.default_value
+        mr = N.new("ShaderNodeMapRange")
+        mr.inputs["From Max"].default_value = 0.5
+        mr.inputs["To Min"].default_value = 0.46 if white else 0.14
+        mr.inputs["To Max"].default_value = 0.92 if white else 0.5
+        L.new(bw.outputs[0], mr.inputs["Value"])
+        L.new(mr.outputs[0], inp)
+    return m
+
+
+def _age_kit(aname, rig, avatar):
+    head, tor = rig["parts"]["Head"], rig["parts"]["Torso"]
+    lo, hi = _bb(head)
+    c, s, y = (lo + hi) / 2, hi.z - lo.z, hi.y + 0.03
+    k = dict(base=rig["root"].scale.copy(), hair=[], cap=[], glasses=[], tie=[], wrinkles=[], old=[])
+    for ob in rig["collection"].objects:
+        if ob.type == "MESH" and ob.parent == head and ob.data.materials and "_acc_" in ob.data.materials[0].name:
+            m = ob.data.materials[0]
+            ob.material_slots[0].link = "OBJECT"
+            k["hair"].append((ob, m, _gray_mat(m, False), _gray_mat(m, True)))
+    top = hi.z + 0.28
+    k["cap"] = [_bx(head, (1.25, 1.25, 0.35), (c.x, c.y, top), "#1f2a44"),
+                _bx(head, (2.0, 2.0, 0.12), (c.x, c.y, top + 0.24), "#1f2a44", (0, 0, 45)),
+                _bx(head, (0.08, 0.08, 0.7), (c.x + 1.0, c.y + 0.35, top - 0.05), "#facc15", bevel=0.02),
+                _bx(head, (0.2, 0.2, 0.25), (c.x + 1.0, c.y + 0.35, top - 0.45), "#facc15")]
+    ez = lo.z + s * 0.60
+    for sx in (-1, 1):                                       # square glasses
+        for dx, dz, w, h in ((0, 0.17, 0.42, 0.07), (0, -0.17, 0.42, 0.07), (0.2, 0, 0.07, 0.4), (-0.2, 0, 0.07, 0.4)):
+            k["glasses"].append(_bx(head, (w, 0.08, h), (c.x + sx * 0.25 + dx, y + 0.05, ez + dz), "#111111", bevel=0.015))
+    tl, th = _bb(tor)
+    tx = (tl.x + th.x) / 2
+    k["tie"] = [_bx(tor, (0.34, 0.1, 0.28), (tx, th.y + 0.04, th.z - 0.18), "#b91c1c"),
+                _bx(tor, (0.42, 0.08, 1.2), (tx, th.y + 0.04, th.z - 0.9), "#dc2626")]
+    line = "#6b3f2a"
+    for sx in (-1, 1):                                       # crow's feet and smile lines
+        for i, a in enumerate((-22, 0, 22)):
+            k["wrinkles"].append(_bx(head, (0.17, 0.04, 0.035), (c.x + sx * 0.52, y - 0.05, ez - 0.02 + 0.09 * (1 - i)),
+                                     line, (0, sx * a, sx * -28), 0.0))
+        k["wrinkles"].append(_bx(head, (0.035, 0.04, 0.26), (c.x + sx * 0.36, y, lo.z + s * 0.30), line, (0, sx * -18, 0), 0.0))
+        k["old"].append(_bx(head, (0.36, 0.14, 0.13), (c.x + sx * 0.25, y + 0.05, ez + 0.30), "#f3f4f6", (0, sx * 10, 0), 0.04))
+    if avatar in BEARDS:
+        k["old"] += _mustache(head, "#f3f4f6", 1.15)
+        k["old"] += [_bx(head, (0.95, 0.24, 0.42), (c.x, y - 0.03, lo.z + s * 0.10), "#f3f4f6", bevel=0.1),
+                     _bx(head, (0.55, 0.22, 0.45), (c.x, y - 0.03, lo.z - 0.18), "#f3f4f6", bevel=0.1)]
+    AGES[aname] = k
+
+
+def _age_update(name, st, vis):
+    k, g = AGES[name], st.get("age", 10.0)
+    show = dict(cap=15 <= g < 25, glasses=g >= 25, tie=25 <= g < 50, wrinkles=g >= 35, old=g >= 50)
+    for part, on in show.items():
+        for o in k[part]:
+            o.hide_render = not (vis and on)
+    for ob, m0, m1, m2 in k["hair"]:
+        ob.material_slots[0].material = m2 if g >= 50 else m1 if g >= 35 else m0
+    f = 1.0 if g < 15 else 1.1 if g < 25 else 1.16 if g < 50 else 1.04
+    rigs[name]["root"].scale = k["base"] * f
+
+
+for aname, rig in rigs.items():
+    if any(fr["actors"].get(aname, {}).get("age", 10) != 10 for fr in frames):
+        _age_kit(aname, rig, data["actors"][aname])
+    if aname in data.get("stash", {}):
+        STASH[aname] = (_mustache(rig["parts"]["Head"], "#3b2417", 1.2), data["stash"][aname])
+
+
 # holes: anyone below the floor stands in a visible pit (dark hole + cracked rim chunks) that follows them
 HOLES = {}
 
@@ -598,6 +708,11 @@ def _apply_frame(scn, *_):
                 root.scale = (rad, rad, 1.0)
         if name in BUGS:
             _bug_update(name, st, vis, t_now)
+        if name in AGES:
+            _age_update(name, st, vis)
+        if name in STASH:
+            for o in STASH[name][0]:
+                o.hide_render = (not vis) or t_now >= STASH[name][1]
         if name in BELLY:
             g = st.get("girth", 0.0)
             BELLY[name].hide_render = (not vis) or g < 0.03
