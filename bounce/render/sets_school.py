@@ -278,6 +278,8 @@ def school_hall(rng, lk):
         for gy in (-6.0, -3.0, 0.0, 3.0, 6.0):
             C.box((gx * 6.0 + 3.0, gy, HH - 0.02), (0.08, 18.0, 0.04), mat("grid", "#d9dbe2", 0.8))
     panel = emit_mat("panel", "#fffaf0", 3.5 * lights if lights > 0.2 else 0.25)
+    if night:                                    # after hours: the panels are off (the moonlight still shows the room)
+        panel = emit_mat("panel_off", "#3b4a86", 0.35)
     for k in range(-5, 6):
         C.box((k * 11.5, 0.0, HH - 0.05), (7.0, 2.2, 0.1), panel)
     cobjs = C.build(shadows=False)
