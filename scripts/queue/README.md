@@ -10,6 +10,7 @@ make multiple parts until it loses enough engagement".
 4. crush_sign - DONE, scheduled for Dec 28, 10 AM Eastern (Metricool id 489019908)
 5. late_age - DRAWING since 6:42 PM Eastern, Dec 27 (87 scenes, 2:50, tools/auto/lateplan.py)
 6. battery - 2:45, READY TO DRAW (tools/auto/batteryplan.py)
+7. customer - 2:50, checking test pictures (72 scenes, tools/auto/customerplan.py)
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
@@ -25,7 +26,6 @@ which is about 690-710 words with the free Adam voice. The four stories above ar
 
 ## Ideas, no script yet
 - Copy someone's homework and you turn into them (swap avatars)
-- The customer is always right: whatever a customer says becomes true (Leo's first job)
 - Do nothing in a group project and you shrink
 - Say "I'm fine" when you're not, and a rain cloud follows you
 - Leave the group chat and everybody forgets you exist
