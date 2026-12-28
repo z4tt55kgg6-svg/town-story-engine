@@ -609,7 +609,7 @@ def cat(k):
 def cash_pile(k):
     # a heap of green bills
     r = random.Random(4)
-    for i in range(46):
+    for i in range(90):
         a, q = r.uniform(0, 6.28), r.random() ** 0.6
         z = 0.06 + (1 - q) * 1.0 * r.random()
         k.box((1.0, 0.48, 0.05), (1.7 * q * math.cos(a), 1.1 * q * math.sin(a), z), ("#22c55e", "#86efac", "#16a34a")[i % 3], rot=(r.uniform(-14, 14), r.uniform(-14, 14), r.uniform(0, 180)), bevel=0.0)
@@ -983,10 +983,10 @@ def rainbow(k):
 
 def flood(k):
     """Water that fills a hallway: top at z 1.5; raise or lower it with a path."""
-    k.box((60.0, 11.0, 1.5), (0, 0, 0.75), "#2f86d6", rough=0.08, bevel=0.0)
+    k.box((60.0, 50.0, 1.5), (0, 0, 0.75), "#2f86d6", rough=0.08, bevel=0.0)
     r = random.Random(4)
-    for i in range(46):
-        k.box((r.uniform(1.0, 2.6), 0.12, 0.04), (r.uniform(-16, 16), r.uniform(-5, 5), 1.51), "#a5d8ff", rough=0.2, emit=0.2, bevel=0.0)
+    for i in range(90):
+        k.box((r.uniform(1.0, 2.6), 0.12, 0.04), (r.uniform(-16, 16), r.uniform(-5, 16), 1.51), "#a5d8ff", rough=0.2, emit=0.2, bevel=0.0)
 
 
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (

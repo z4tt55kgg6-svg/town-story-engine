@@ -110,7 +110,7 @@ PROPS = {
     "rain_drops":   dict(size=(3.4, 2.2, 7.5)),
     "lightning_bolt": dict(size=(1.4, 0.2, 3.1)),
     "rainbow":      dict(size=(12.8, 0.5, 6.4)),
-    "flood":        dict(size=(60.0, 11.0, 1.5)),
+    "flood":        dict(size=(60.0, 50.0, 1.5)),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
