@@ -21,6 +21,7 @@
   "jax": "jax"
  },
  "belly": false,
+ "seconds": 176,
  "beats": [
   {
    "text": "In this town, never say, \"I'll do it tomorrow.\"",
@@ -531,7 +532,7 @@
    ]
   },
   {
-   "text": "Now the other Nora chases her to school every morning.",
+   "text": "Now the other Nora chases her to school every morning. \"Huss. Huss. Huss.\"",
    "set": "school_front",
    "place": {
     "nora": [
@@ -563,7 +564,7 @@
      "do": "run",
      "at": 0,
      "to": [
-      -5.5,
+      -9,
       1
      ],
      "stop": false
@@ -573,7 +574,7 @@
      "do": "run",
      "at": 0,
      "to": [
-      -1.7,
+      -5.2,
       1
      ],
      "stop": false
@@ -584,6 +585,14 @@
      "at": 0,
      "on": "nora",
      "size": "wide",
+     "az": -48,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w10",
+     "on": "nora2",
+     "size": "medium",
      "az": -48,
      "height": "chest",
      "follow": true
@@ -599,6 +608,13 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "nora2",
+     10,
+     12
+    ]
    ]
   },
   {
@@ -2204,45 +2220,6 @@
    ]
   },
   {
-   "text": "I did say that.",
-   "set": "bedroom",
-   "place": {
-    "leo": [
-     0,
-     1,
-     0
-    ]
-   },
-   "do": [
-    {
-     "who": "leo",
-     "do": "face",
-     "at": 0,
-     "face": "blank"
-    },
-    {
-     "who": "leo",
-     "do": "look",
-     "at": 0.1,
-     "nod": 14
-    }
-   ],
-   "shots": [
-    {
-     "at": 0,
-     "on": "leo",
-     "size": "close",
-     "az": -8,
-     "height": "chest"
-    }
-   ],
-   "look": "hall_night",
-   "life": [
-    0,
-    0
-   ]
-  },
-  {
    "text": "On the third night, Thursday came. He was holding a mop.",
    "set": "bedroom",
    "place": {
@@ -3422,7 +3399,7 @@
    ]
   },
   {
-   "text": "His name is Steve. He's really patient.",
+   "text": "His name is Steve. He has so much aura.",
    "set": "bedroom",
    "place": {
     "leo": [
@@ -3486,7 +3463,19 @@
      ],
      "size": 0.7,
      "show": "w3",
+     "hide": "w7",
      "color": "#facc15"
+    },
+    {
+     "text": "+1000 AURA",
+     "pos": [
+      -0.6,
+      1.2,
+      7.6
+     ],
+     "size": 0.5,
+     "show": "w8",
+     "color": "#4ade80"
     }
    ],
    "sfx": [
@@ -3494,6 +3483,11 @@
      "sparkle",
      "w3",
      0.5
+    ],
+    [
+     "ding",
+     "w8",
+     0.6
     ]
    ],
    "life": [
@@ -4161,7 +4155,266 @@
    ]
   },
   {
-   "text": "Then the dishes. Then all the cards.",
+   "text": "Then the dishes. Everybody else was out partying.",
+   "set": "park",
+   "place": {
+    "skye": [
+     4.8,
+     1,
+     -15
+    ],
+    "jax": [
+     0,
+     0.4,
+     0
+    ],
+    "nora": [
+     -4.8,
+     1,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       150,
+       40
+      ],
+      "head.tilt": 12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       40,
+       150
+      ],
+      "head.tilt": -12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       150,
+       40
+      ],
+      "head.tilt": 12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "arms.swing": [
+       40,
+       150
+      ],
+      "head.tilt": -12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       40,
+       150
+      ],
+      "head.tilt": 12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       150,
+       40
+      ],
+      "head.tilt": -12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       40,
+       150
+      ],
+      "head.tilt": 12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "arms.swing": [
+       150,
+       40
+      ],
+      "head.tilt": -12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       150,
+       40
+      ],
+      "head.tilt": 12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       40,
+       150
+      ],
+      "head.tilt": -12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       150,
+       40
+      ],
+      "head.tilt": 12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "arms.swing": [
+       40,
+       150
+      ],
+      "head.tilt": -12
+     },
+     "keep": true,
+     "dur": 0.2,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "skye",
+      "jax",
+      "nora"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "PARTY!",
+     "z": 7.4,
+     "show": "w3",
+     "color": "#f472b6",
+     "over": "jax",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "dishes": "that is the next picture"
+   }
+  },
+  {
+   "text": "Except me. I was home. \"Huss. Huss. Huss.\"",
    "set": "bedroom",
    "place": {
     "leo": [
@@ -4175,25 +4428,52 @@
      "who": "leo",
      "do": "face",
      "at": 0,
-     "face": "happy"
-    },
-    {
-     "who": "leo",
-     "do": "hold",
-     "at": "w2",
-     "item": "tray",
-     "until": "w5"
+     "face": "tired"
     },
     {
      "who": "leo",
      "do": "face",
-     "at": "w3",
-     "face": "joy"
+     "at": "w5",
+     "face": "pain"
     },
     {
      "who": "leo",
-     "do": "hop",
-     "at": "w6"
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 95,
+      "larm.swing": 25,
+      "torso.pitch": 16
+     },
+     "dur": 0.16,
+     "keep": true,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "rarm.swing": 25,
+      "larm.swing": 95,
+      "torso.pitch": 6
+     },
+     "dur": 0.16,
+     "keep": true,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "rarm.swing": 95,
+      "larm.swing": 25,
+      "torso.pitch": 16
+     },
+     "dur": 0.16,
+     "keep": true,
+     "face": "pain"
     }
    ],
    "shots": [
@@ -4201,15 +4481,16 @@
      "at": 0,
      "on": "leo",
      "size": "medium",
-     "az": -12,
+     "az": -10,
      "height": "chest"
     },
     {
-     "at": "w3",
+     "at": "w5",
      "on": "leo",
-     "size": "medium",
-     "az": 12,
-     "height": "chest"
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w7"
     }
    ],
    "props": [
@@ -4218,39 +4499,59 @@
      "name": "dishes",
      "scale": 1.5,
      "pos": [
-      2.6,
+      3,
       0.6,
       0
-     ],
-     "hide": "w2"
+     ]
     },
     {
-     "prop": "mailbag",
-     "name": "cards",
+     "prop": "plate_stack",
+     "name": "dishes",
      "scale": 1.5,
      "pos": [
-      -2.4,
-      1.2,
+      -3,
+      0.6,
       0
-     ],
-     "hide": "w6"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "HUSS",
+     "z": 7.4,
+     "show": "w5",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.5
     }
    ],
    "sfx": [
     [
-     "ding",
-     "w2",
+     "thud",
+     "w5",
+     0.5
+    ],
+    [
+     "thud",
+     "w6",
      0.6
     ],
     [
-     "ding",
-     "w6",
-     0.7
+     "thud",
+     "w7",
+     0.8
     ]
    ],
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "leo",
+     5,
+     7
+    ]
    ]
   },
   {
@@ -4656,77 +4957,6 @@
    ]
   },
   {
-   "text": "Everybody gasped. He had been me for one day!",
-   "set": "school_hall",
-   "place": {
-    "leo": [
-     2.4,
-     0.6,
-     -10
-    ],
-    "mia": [
-     -2.4,
-     0.6,
-     10
-    ]
-   },
-   "do": [
-    {
-     "who": "leo",
-     "do": "face",
-     "at": 0,
-     "face": "shock"
-    },
-    {
-     "who": "mia",
-     "do": "face",
-     "at": 0,
-     "face": "shock"
-    },
-    {
-     "who": "leo",
-     "do": "shock",
-     "at": 0
-    },
-    {
-     "who": "mia",
-     "do": "shock",
-     "at": 0.1
-    },
-    {
-     "who": "leo",
-     "do": "face",
-     "at": "w6",
-     "face": "worried"
-    }
-   ],
-   "shots": [
-    {
-     "at": 0,
-     "on": [
-      "leo",
-      "mia"
-     ],
-     "size": "medium",
-     "az": 0,
-     "height": "chest",
-     "punch": "w8",
-     "world_az": true
-    }
-   ],
-   "sfx": [
-    [
-     "rise",
-     0,
-     0.6
-    ]
-   ],
-   "life": [
-    0,
-    0
-   ]
-  },
-  {
    "text": "And the door opened. It was a new guy. In orange. He was so mad.",
    "set": "school_hall",
    "place": {
@@ -4824,7 +5054,7 @@
    ]
   },
   {
-   "text": "He looked at Tuesday. He said, \"Hi. I'm Saturday.\"",
+   "text": "He looked at Tuesday. He said, \"Hi. I'm Saturday. You're cooked.\"",
    "set": "school_hall",
    "place": {
     "sat": [
@@ -4883,6 +5113,14 @@
      "height": "chest",
      "punch": "w8",
      "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "sat",
+     "size": "medium",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
     }
    ],
    "signs": [
@@ -4892,7 +5130,16 @@
      "show": "w8",
      "color": "#fb923c",
      "over": "sat",
+     "hide": "w9",
      "size": 0.5
+    },
+    {
+     "text": "COOKED",
+     "z": 7.4,
+     "show": "w10",
+     "color": "#ef4444",
+     "over": "sat",
+     "size": 0.55
     }
    ],
    "sfx": [
@@ -4900,6 +5147,11 @@
      "boing",
      "w8",
      0.8
+    ],
+    [
+     "thud",
+     "w10",
+     0.9
     ]
    ],
    "life": [
@@ -4910,7 +5162,7 @@
     [
      "sat",
      6,
-     8
+     10
     ]
    ]
   },
@@ -5246,7 +5498,169 @@
    }
   },
   {
-   "text": "I got a B. Steve got an A.",
+   "text": "I got a sixty-seven. The whole class screamed, \"Six seven!\"",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     4.8,
+     0.6,
+     -10
+    ],
+    "leo": [
+     0,
+     0.6,
+     0
+    ],
+    "nora": [
+     -4.8,
+     0.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "arms.swing": [
+       95,
+       60
+      ]
+     },
+     "keep": true,
+     "dur": 0.15,
+     "face": "scream"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.swing": [
+       60,
+       95
+      ]
+     },
+     "keep": true,
+     "dur": 0.15,
+     "face": "scream"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "arms.swing": [
+       95,
+       60
+      ]
+     },
+     "keep": true,
+     "dur": 0.15,
+     "face": "scream"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.swing": [
+       60,
+       95
+      ]
+     },
+     "keep": true,
+     "dur": 0.15,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "leo",
+      "nora"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "punch": "w7",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "67",
+     "z": 7.4,
+     "show": "w3",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ],
+    [
+     "thud",
+     "w7",
+     0.8
+    ],
+    [
+     "thud",
+     "w8",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "jax",
+     8,
+     9
+    ]
+   ]
+  },
+  {
+   "text": "Steve got an A.",
    "set": "school_front",
    "place": {
     "leo": [
@@ -5260,18 +5674,12 @@
      "who": "leo",
      "do": "face",
      "at": 0,
-     "face": "happy"
-    },
-    {
-     "who": "leo",
-     "do": "face",
-     "at": "w5",
      "face": "sus"
     },
     {
      "who": "leo",
      "do": "look",
-     "at": "w5",
+     "at": 0.2,
      "turn": -30
     }
    ],
@@ -5303,14 +5711,6 @@
    ],
    "signs": [
     {
-     "text": "B",
-     "z": 7.4,
-     "show": "w3",
-     "color": "#facc15",
-     "over": "leo",
-     "size": 1
-    },
-    {
      "text": "A",
      "pos": [
       -1.4,
@@ -5318,19 +5718,14 @@
       7.6
      ],
      "size": 1,
-     "show": "w7",
+     "show": "w3",
      "color": "#4ade80"
     }
    ],
    "sfx": [
     [
-     "ding",
-     "w3",
-     0.5
-    ],
-    [
      "sparkle",
-     "w7",
+     "w3",
      0.7
     ]
    ],
@@ -5338,81 +5733,6 @@
     0,
     0
    ]
-  },
-  {
-   "text": "Now I do everything today. My mom still asks if the green one is coming back.",
-   "set": "driveway",
-   "place": {
-    "mom": [
-     2.4,
-     2,
-     20
-    ],
-    "leo": [
-     -2.4,
-     2,
-     -20
-    ]
-   },
-   "do": [
-    {
-     "who": "leo",
-     "do": "hold",
-     "at": 0,
-     "item": "mop"
-    },
-    {
-     "who": "leo",
-     "do": "face",
-     "at": 0,
-     "face": "joy"
-    },
-    {
-     "who": "mom",
-     "do": "face",
-     "at": 0,
-     "face": "happy"
-    },
-    {
-     "who": "mom",
-     "do": "face",
-     "at": "w8",
-     "face": "sad"
-    },
-    {
-     "who": "leo",
-     "do": "face",
-     "at": "w11",
-     "face": "tired"
-    }
-   ],
-   "shots": [
-    {
-     "at": 0,
-     "on": [
-      "mom",
-      "leo"
-     ],
-     "size": "medium",
-     "az": 0,
-     "height": "chest",
-     "world_az": true
-    }
-   ],
-   "sfx": [
-    [
-     "thud",
-     "w14",
-     0.4
-    ]
-   ],
-   "life": [
-    0,
-    0
-   ],
-   "not_shown": {
-    "green": "Wednesday, the one who cleaned"
-   }
   },
   {
    "text": "And my uncle finally fixed his roof. With three thousand uncles, it took one minute.",

@@ -11493,7 +11493,7 @@
    ]
   },
   {
-   "text": "Jax said, \"Bro, are you okay?\" I said, \"It's just sweat.\"",
+   "text": "Jax said, \"Bro, you're so cooked.\" I said, \"It's just sweat.\"",
    "set": "cafeteria",
    "place": {
     "jax": [
@@ -13267,7 +13267,7 @@
    ]
   },
   {
-   "text": "Greg runs faster than me.",
+   "text": "Greg runs faster than me. \"Huss. Huss. Huss.\"",
    "set": "school_hall",
    "place": {
     "leo": [
@@ -13285,23 +13285,48 @@
     },
     {
      "who": "leo",
-     "do": "pose",
-     "at": 0,
-     "pose": {
-      "torso.pitch": 26,
-      "arms.swing": [
-       30,
-       30
-      ]
-     },
-     "keep": true,
-     "face": "tired"
+     "do": "face",
+     "at": "w5",
+     "face": "pain"
     },
     {
      "who": "leo",
-     "do": "look",
-     "at": "w2",
-     "nod": -14
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 95,
+      "larm.swing": 25,
+      "torso.pitch": 16
+     },
+     "dur": 0.16,
+     "keep": true,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "rarm.swing": 25,
+      "larm.swing": 95,
+      "torso.pitch": 6
+     },
+     "dur": 0.16,
+     "keep": true,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "rarm.swing": 95,
+      "larm.swing": 25,
+      "torso.pitch": 16
+     },
+     "dur": 0.16,
+     "keep": true,
+     "face": "pain"
     }
    ],
    "shots": [
@@ -13310,6 +13335,13 @@
      "on": "leo",
      "size": "medium",
      "az": 10,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "az": -6,
      "height": "chest"
     }
    ],
@@ -14103,6 +14135,21 @@
      "whoosh",
      0,
      0.6
+    ],
+    [
+     "thud",
+     "w5",
+     0.4
+    ],
+    [
+     "thud",
+     "w6",
+     0.5
+    ],
+    [
+     "thud",
+     "w7",
+     0.6
     ]
    ],
    "not_shown": {
@@ -14111,6 +14158,13 @@
    "life": [
     0,
     0
+   ],
+   "say": [
+    [
+     "leo",
+     5,
+     7
+    ]
    ]
   },
   {
@@ -17583,7 +17637,7 @@
    ]
   },
   {
-   "text": "And Greg hit him with lightning.",
+   "text": "And Greg hit him with lightning. Minus one thousand aura.",
    "set": "school_hall",
    "place": {
     "prin": [
@@ -17651,6 +17705,13 @@
      "height": "chest",
      "punch": "w5",
      "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "prin",
+     "size": "medium",
+     "az": -6,
+     "height": "chest"
     }
    ],
    "props": [
@@ -18471,6 +18532,16 @@
       5.0
      ],
      "show": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-1000 AURA",
+     "z": 8.4,
+     "show": "w8",
+     "color": "#ef4444",
+     "over": "prin",
+     "size": 0.5
     }
    ],
    "sfx": [
@@ -35223,7 +35294,7 @@
    ]
   },
   {
-   "text": "Jax floated by on a desk. He said, \"Boat rides, twenty dollars!\"",
+   "text": "Jax floated by on a desk. He said, \"Boat rides! Only six, seven dollars!\"",
    "set": "school_hall_night",
    "place": {
     "jax": [
@@ -35315,9 +35386,9 @@
    ],
    "signs": [
     {
-     "text": "$20",
+     "text": "$6 7",
      "z": 8.6,
-     "show": "w9",
+     "show": "w10",
      "color": "#facc15",
      "over": "jax",
      "size": 0.8
@@ -35331,7 +35402,7 @@
     ],
     [
      "ding",
-     "w9",
+     "w10",
      0.7
     ]
    ],
@@ -35349,7 +35420,7 @@
     [
      "jax",
      8,
-     11
+     13
     ]
    ]
   },

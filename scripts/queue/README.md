@@ -11,8 +11,8 @@ make multiple parts until it loses enough engagement".
 5. late_age - POSTED Dec 28, 1 PM Eastern: https://www.youtube.com/shorts/K2Tu01IMlmE
 6. battery - DONE, scheduled for Dec 28, 7 PM Eastern (Metricool id 490496215)
 7. customer - DRAWING since 12:50 PM Eastern, Dec 28 (72 scenes, 2:50, tools/auto/customerplan.py)
-8. tomorrow - 2:52, READY TO DRAW (67 scenes, tools/auto/tomorrowplan.py)
-9. fine - 2:50, READY TO DRAW (71 scenes, tools/auto/fineplan.py; all test pictures looked at)
+8. tomorrow - 2:56, memes added, READY TO DRAW (66 scenes, tools/auto/tomorrowplan.py)
+9. fine - 2:51, memes added, READY TO DRAW (71 scenes, tools/auto/fineplan.py; all test pictures looked at)
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
@@ -26,7 +26,15 @@ mouth moves (`<face>_m.png`) and the caption changes colour. Aim for 10-25 short
 **Length: 2:45 to 3:00 for every video after ghosting** (user, Dec 26). Never over 3:00 (YouTube Shorts limit); aim for about 2:50,
 which is about 690-710 words with the free Adam voice. The four stories above are already that long.
 
+**Memes** (user, Dec 28: "start adding popular memes into the videos, like huss huss huss"): every new story gets 3 to 5 current
+memes, written as jokes that fit the story, never pasted on top.
+- Look up what is popular when writing; drop old ones. Late Dec 2026: "huss huss huss" (everybody is out partying, one person is
+  home grinding and puffing "huss, huss, huss"; from a Roblox "in this town" video, Nov 2026), 6-7, aura (+1000 / -1000), "cooked", crash out.
+- Our own voices and drawings only: never copy the original clip, its sound or its music. Skip anything rude or about real people.
+- `HS(who,[w..])` in tomorrowplan.py / fineplan.py is the "huss" arm pump, one per word.
+
 ## Ideas, no script yet
+- NEXT: everybody goes out partying every night, except Leo (a full story around "huss huss huss", our own plot and ending)
 - Copy someone's homework and you turn into them (swap avatars)
 - Do nothing in a group project and you shrink
 - Leave the group chat and everybody forgets you exist
