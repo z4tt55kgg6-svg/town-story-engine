@@ -255,11 +255,11 @@
     },
     {
      "at": "w3",
-     "on": [
-      "kai",
-      "prop:pizza"
-     ],
-     "size": "medium",
+     "on": {
+      "x": 0,
+      "y": 0.8
+     },
+     "size": "wide",
      "az": 0,
      "height": "chest",
      "world_az": true
@@ -783,10 +783,10 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "tess",
-      "prop:cat"
-     ],
+     "on": {
+      "x": 0.6,
+      "y": 1.6
+     },
      "size": "medium",
      "az": 0,
      "height": "chest",
@@ -798,7 +798,7 @@
      "prop": "cat",
      "name": "cat",
      "pos": [
-      -1.8,
+      -1.0,
       2.4,
       0
      ],
@@ -1773,10 +1773,10 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "leo",
-      "prop:dog"
-     ],
+     "on": {
+      "x": 0.5,
+      "y": 0.4
+     },
      "size": "medium",
      "az": 0,
      "height": "chest",
@@ -1799,7 +1799,7 @@
      "name": "dog",
      "scale": 1.2,
      "pos": [
-      -1.7,
+      -1.0,
       1.3,
       0
      ],
@@ -1811,7 +1811,7 @@
      "name": "hat",
      "scale": 0.4,
      "pos": [
-      -1.9,
+      -1.2,
       1.75,
       2.9
      ],
@@ -1822,7 +1822,7 @@
     {
      "text": "WORKER",
      "pos": [
-      -1.7,
+      -1.0,
       1.3,
       4.6
      ],
@@ -2094,12 +2094,6 @@
      },
      "keep": true,
      "face": "smug"
-    },
-    {
-     "who": "leo",
-     "do": "hold",
-     "at": 0,
-     "item": "pizza_box"
     },
     {
      "who": "leo",
@@ -4821,7 +4815,7 @@
     {
      "at": "w10",
      "on": {
-      "x": -1.8,
+      "x": -2.7,
       "y": 0.6
      },
      "size": "medium",
@@ -5775,12 +5769,12 @@
    "props": [
     {
      "pos": [
-      -1.7,
+      -1.0,
       1.5,
       0
      ],
      "size": [
-      2.6,
+      2.4,
       1.6,
       2.6
      ],
@@ -5790,7 +5784,7 @@
      "prop": "pizza_whole",
      "name": "pizza",
      "pos": [
-      -1.7,
+      -1.0,
       1.5,
       2.65
      ]
@@ -5799,7 +5793,7 @@
      "prop": "pizza_whole",
      "name": "pizza",
      "pos": [
-      -1.7,
+      -1.0,
       1.5,
       2.8899999999999997
      ]
@@ -5808,7 +5802,7 @@
      "prop": "pizza_whole",
      "name": "pizza",
      "pos": [
-      -1.7,
+      -1.0,
       1.5,
       3.13
      ]
@@ -5817,7 +5811,7 @@
      "prop": "pizza_whole",
      "name": "pizza",
      "pos": [
-      -1.7,
+      -1.0,
       1.5,
       3.37
      ]
@@ -5826,7 +5820,7 @@
      "prop": "pizza_whole",
      "name": "pizza",
      "pos": [
-      -1.7,
+      -1.0,
       1.5,
       3.61
      ]
@@ -5835,7 +5829,7 @@
      "prop": "pizza_whole",
      "name": "pizza",
      "pos": [
-      -1.7,
+      -1.0,
       1.5,
       3.8499999999999996
      ]
