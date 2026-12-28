@@ -9,8 +9,8 @@ make multiple parts until it loses enough engagement".
 3. literally - POSTED Dec 27, 1 PM Eastern: https://www.youtube.com/shorts/h3bOCCl48DQ
 4. crush_sign - POSTED Dec 28, 10 AM Eastern: https://www.youtube.com/shorts/NrGZLPls5Jo
 5. late_age - DONE, scheduled for Dec 28, 1 PM Eastern (Metricool id 489724501)
-6. battery - DRAWING since 2:37 AM Eastern, Dec 28 (80 scenes, 2:50, tools/auto/batteryplan.py)
-7. customer - 2:50, READY TO DRAW (72 scenes, tools/auto/customerplan.py)
+6. battery - DONE, scheduled for Dec 28, 7 PM Eastern (Metricool id 490496215)
+7. customer - DRAWING since 12:50 PM Eastern, Dec 28 (72 scenes, 2:50, tools/auto/customerplan.py)
 8. tomorrow - 2:52, READY TO DRAW (67 scenes, tools/auto/tomorrowplan.py)
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
