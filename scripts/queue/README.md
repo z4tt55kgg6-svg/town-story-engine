@@ -7,7 +7,7 @@ make multiple parts until it loses enough engagement".
 1. never_yawn - POSTED Dec 26, 3:40 PM Eastern: https://www.youtube.com/shorts/MpEGUNvEUMQ (no_mirrors posted Dec 26, noon: https://www.youtube.com/shorts/-sSd6cKeOaQ)
 2. ghosting - POSTED Dec 27, 10 AM Eastern: https://www.youtube.com/shorts/zUR1pGxL72o
 3. literally - POSTED Dec 27, 1 PM Eastern: https://www.youtube.com/shorts/h3bOCCl48DQ
-4. crush_sign - DONE, scheduled for Dec 28, 10 AM Eastern (Metricool id 489019908)
+4. crush_sign - POSTED Dec 28, 10 AM Eastern: https://www.youtube.com/shorts/NrGZLPls5Jo
 5. late_age - DONE, scheduled for Dec 28, 1 PM Eastern (Metricool id 489724501)
 6. battery - DRAWING since 2:37 AM Eastern, Dec 28 (80 scenes, 2:50, tools/auto/batteryplan.py)
 7. customer - 2:50, READY TO DRAW (72 scenes, tools/auto/customerplan.py)
