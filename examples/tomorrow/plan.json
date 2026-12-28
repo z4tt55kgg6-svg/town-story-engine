@@ -1,0 +1,5851 @@
+{
+ "cast": {
+  "leo": "red",
+  "tue": "red_tue",
+  "wed": "red_wed",
+  "thu": "red_thu",
+  "sat": "red_sat",
+  "mia": "mia",
+  "kai": "kai",
+  "kai2": "kai",
+  "nora": "nora",
+  "nora2": "nora",
+  "skye": "skye",
+  "skye2": "skye",
+  "remy": "remy",
+  "uncle": "fogg",
+  "uncle2": "fogg",
+  "uncle3": "fogg",
+  "mom": "mom",
+  "teacher": "teacher",
+  "jax": "jax"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, never say, \"I'll do it tomorrow.\"",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     1.6,
+     1.2,
+     -15
+    ],
+    "tue": [
+     -6,
+     1,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "tue",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.9,
+      1
+     ],
+     "stop": true
+    },
+    {
+     "who": "tue",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 30
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "tue",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -0.3,
+      "y": 1
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TOMORROW",
+     "z": 7.4,
+     "show": "w8",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "thud",
+     "w8",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     5,
+     8
+    ]
+   ]
+  },
+  {
+   "text": "Because tomorrow is a person. And he's you. And he's really mad.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     2.4,
+     1,
+     -15
+    ],
+    "tue": [
+     -2.4,
+     1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "tue",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "tue",
+     "do": "show",
+     "at": "w2"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "tue",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "tue"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "tue",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "smoke_puff",
+     "name": "smoke",
+     "pos": [
+      -2.4,
+      1.3,
+      4.5
+     ],
+     "show": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.8
+    ],
+    [
+     "thud",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kai said, \"I'll wash the dishes tomorrow.\"",
+   "set": "driveway",
+   "place": {
+    "kai": [
+     1.6,
+     1.6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.4
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "dishes",
+     "scale": 1.5,
+     "pos": [
+      -1.7,
+      1.8,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "LATER",
+     "z": 7.4,
+     "show": "w6",
+     "color": "#facc15",
+     "over": "kai",
+     "size": 0.75
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w6",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "kai",
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "text": "At midnight, another Kai rang the doorbell, and handed him the plates.",
+   "set": "driveway",
+   "place": {
+    "kai": [
+     2.4,
+     1.6,
+     -20
+    ],
+    "kai2": [
+     -2.4,
+     1.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "kai2",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "kai2",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "kai2",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "kai2"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "12:00",
+     "z": 7.4,
+     "show": 0,
+     "color": "#facc15",
+     "over": "kai",
+     "quiet": true,
+     "hide": "w4",
+     "size": 0.65
+    },
+    {
+     "text": "KAI 2",
+     "z": 7.4,
+     "show": "w4",
+     "color": "#60a5fa",
+     "over": "kai2",
+     "size": 0.75
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w6",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "handed": "he holds the tray out",
+    "plates": "he holds them out on a tray",
+    "door": "the doorbell is heard"
+   }
+  },
+  {
+   "text": "Nora said, \"I'll start running tomorrow.\"",
+   "set": "school_front",
+   "place": {
+    "nora": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "running": "that is the next picture"
+   },
+   "say": [
+    [
+     "nora",
+     2,
+     5
+    ]
+   ]
+  },
+  {
+   "text": "Now the other Nora chases her to school every morning.",
+   "set": "school_front",
+   "place": {
+    "nora": [
+     2.5,
+     1,
+     90
+    ],
+    "nora2": [
+     6.3,
+     1,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "nora2",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "nora",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -5.5,
+      1
+     ],
+     "stop": false
+    },
+    {
+     "who": "nora2",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.7,
+      1
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "wide",
+     "az": -48,
+     "height": "chest",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Skye said, \"I'll text him back tomorrow.\"",
+   "set": "school_hall",
+   "place": {
+    "skye": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 72,
+      "rarm.twist": 18,
+      "rarm.raise": -4,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "tired"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": "medium",
+     "az": 14,
+     "height": "chest"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "skye",
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "text": "Tomorrow Skye did. They're dating now. Skye is not invited.",
+   "set": "school_hall",
+   "place": {
+    "skye2": [
+     4.4,
+     0.4,
+     -20
+    ],
+    "jax": [
+     0.5,
+     0.4,
+     20
+    ],
+    "skye": [
+     -4.2,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "skye2",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "skye2",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "at": "w6",
+     "face": "angry"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "skye2",
+      "jax",
+      "skye"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "skye",
+     "size": "medium",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "SKYE 2",
+     "z": 7.4,
+     "show": 0,
+     "color": "#60a5fa",
+     "over": "skye2",
+     "quiet": true,
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.5
+    ],
+    [
+     "thud",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And for nine years, my uncle said, \"I'll fix the roof tomorrow.\"",
+   "set": "driveway",
+   "place": {
+    "uncle": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "uncle",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "uncle",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "rarm.swing": 140,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "uncle",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "uncle",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9 YEARS",
+     "z": 7.4,
+     "show": "w3",
+     "color": "#facc15",
+     "over": "uncle",
+     "hide": "w7",
+     "size": 0.65
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "roof": "the house is behind him"
+   },
+   "say": [
+    [
+     "uncle",
+     7,
+     11
+    ]
+   ]
+  },
+  {
+   "text": "There are three thousand uncles in his yard now. They have a mayor.",
+   "set": "driveway",
+   "place": {
+    "uncle": [
+     5.2,
+     2,
+     10
+    ],
+    "uncle2": [
+     0,
+     1.2,
+     0
+    ],
+    "uncle3": [
+     -5.2,
+     2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "uncle",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "uncle2",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "uncle3",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "uncle",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "arms.raise": [
+       28,
+       28
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "uncle3",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "arms.raise": [
+       28,
+       28
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "uncle2",
+     "do": "face",
+     "at": "w9",
+     "face": "smug"
+    },
+    {
+     "who": "uncle2",
+     "do": "wave",
+     "at": "w9",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "uncle",
+      "uncle2",
+      "uncle3"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "uncle2",
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "3,000",
+     "z": 7.4,
+     "show": "w4",
+     "color": "#facc15",
+     "over": "uncle2",
+     "hide": "w9",
+     "size": 0.8
+    },
+    {
+     "text": "MAYOR",
+     "z": 7.4,
+     "show": "w11",
+     "color": "#facc15",
+     "over": "uncle2",
+     "size": 0.75
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w11",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "There are three rules. One. Whatever you leave for tomorrow, he has to do.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w10",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE 1",
+     "z": 7.4,
+     "show": "w4",
+     "color": "#facc15",
+     "over": "mia",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Two. He remembers all of it.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "az": 10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE 2",
+     "z": 7.4,
+     "show": 0,
+     "color": "#facc15",
+     "over": "mia",
+     "quiet": true,
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And three. If he gets mad enough, he takes your today. And you get his tomorrow.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w5",
+     "turn": 22
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w9",
+     "pose": {
+      "rarm.swing": 85,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w11",
+     "on": "mia",
+     "size": "close",
+     "az": 10,
+     "height": "chest",
+     "punch": "w14"
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE 3",
+     "z": 7.4,
+     "show": "w1",
+     "color": "#ef4444",
+     "over": "mia",
+     "hide": "w11",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'm Leo, and I have not done anything today since second grade.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w10",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "az": 10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LEO",
+     "z": 7.4,
+     "show": 0,
+     "color": "#facc15",
+     "over": "leo",
+     "quiet": true,
+     "hide": "w4",
+     "size": 0.9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "On Monday, we got a history project. It was due Friday.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     2.4,
+     0.4,
+     15
+    ],
+    "leo": [
+     -2.4,
+     0.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": "w3",
+     "item": "homework"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "tired"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "DUE FRIDAY",
+     "z": 7.4,
+     "show": "w9",
+     "color": "#ef4444",
+     "over": "teacher",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I had four whole days. So I said, \"I'll do it tomorrow.\"",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.twist": [
+       60,
+       60
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 14,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "punch": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "4 DAYS",
+     "z": 7.4,
+     "show": "w3",
+     "color": "#facc15",
+     "over": "leo",
+     "hide": "w7",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w11",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "days": "4 DAYS sign"
+   },
+   "say": [
+    [
+     "leo",
+     8,
+     11
+    ]
+   ]
+  },
+  {
+   "text": "That night, there was a knock on my closet. From the inside.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w8",
+     "turn": 35
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.8
+    ],
+    [
+     "thud",
+     "w5+0.3",
+     0.8
+    ],
+    [
+     "thud",
+     "w5+0.6",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It was me. But blue. He said, \"Hi. I'm Tuesday.\"",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     2.4,
+     1,
+     -20
+    ],
+    "tue": [
+     -2.4,
+     1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "tired"
+    },
+    {
+     "who": "tue",
+     "do": "wave",
+     "at": "w7",
+     "face": "tired"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "tue"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "tue",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "TUESDAY",
+     "z": 6.9,
+     "show": "w9",
+     "color": "#60a5fa",
+     "over": "tue",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "tue",
+     7,
+     9
+    ]
+   ]
+  },
+  {
+   "text": "He said, \"Do you know what you left me? A project. The laundry. And a horse.\"",
+   "set": "bedroom",
+   "place": {
+    "tue": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "tue",
+     "do": "pose",
+     "at": "w9",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": "w14",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tue",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": "tue",
+     "size": "close",
+     "az": 10,
+     "height": "chest",
+     "punch": "w14"
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "ui_pop",
+     "w10",
+     0.4
+    ],
+    [
+     "ui_pop",
+     "w12",
+     0.4
+    ],
+    [
+     "thud",
+     "w14",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "horse": "nobody has seen it yet, that is the mystery"
+   },
+   "say": [
+    [
+     "tue",
+     2,
+     15
+    ]
+   ]
+  },
+  {
+   "text": "I said, \"What horse?\" He just looked at me.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     2.4,
+     1,
+     -20
+    ],
+    "tue": [
+     -2.4,
+     1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "arms.raise": [
+       28,
+       28
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "tue"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "tue",
+     "size": "close",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "horse": "nobody has seen it yet"
+   },
+   "say": [
+    [
+     "leo",
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "text": "I felt so bad. I said, \"You're right. I'll do it. Tomorrow.\"",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w11"
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "thud",
+     "w11",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     6,
+     11
+    ]
+   ]
+  },
+  {
+   "text": "He screamed, \"I am tomorrow!\"",
+   "set": "bedroom",
+   "place": {
+    "tue": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "tue",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tue",
+     "size": "close",
+     "az": 0,
+     "height": "chest",
+     "punch": "w3"
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "tue",
+     2,
+     4
+    ]
+   ]
+  },
+  {
+   "text": "The next night, there were two of them.",
+   "set": "bedroom",
+   "place": {
+    "tue": [
+     2.6,
+     1,
+     10
+    ],
+    "wed": [
+     -2.6,
+     1,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "tired"
+    },
+    {
+     "who": "wed",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "wed",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "tue",
+      "wed"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "TUESDAY",
+     "z": 7.4,
+     "show": 0,
+     "color": "#60a5fa",
+     "over": "tue",
+     "quiet": true,
+     "size": 0.5
+    },
+    {
+     "text": "WEDNESDAY",
+     "z": 7.4,
+     "show": "w5",
+     "color": "#4ade80",
+     "over": "wed",
+     "size": 0.42
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Wednesday said, \"We had a meeting. We voted. We don't like you.\"",
+   "set": "bedroom",
+   "place": {
+    "wed": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "wed",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "wed",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "wed",
+     "do": "face",
+     "at": "w8",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "wed",
+     "size": "medium",
+     "az": 14,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": "wed",
+     "size": "close",
+     "az": -8,
+     "height": "chest"
+    }
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "2 TO 1",
+     "z": 7.4,
+     "show": "w6",
+     "color": "#4ade80",
+     "over": "wed",
+     "size": 0.75
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "wed",
+     2,
+     11
+    ]
+   ]
+  },
+  {
+   "text": "I said, \"I didn't vote!\" He said, \"You said you'd vote tomorrow.\"",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     2.4,
+     1,
+     -20
+    ],
+    "wed": [
+     -2.4,
+     1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "arms.raise": [
+       28,
+       28
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    },
+    {
+     "who": "wed",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "wed",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "wed"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "punch": "w11",
+     "world_az": true
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "thud",
+     "w11",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     2,
+     4
+    ],
+    [
+     "wed",
+     7,
+     11
+    ]
+   ]
+  },
+  {
+   "text": "I did say that.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.1,
+     "nod": 14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": -8,
+     "height": "chest"
+    }
+   ],
+   "look": "hall_night",
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "On the third night, Thursday came. He was holding a mop.",
+   "set": "bedroom",
+   "place": {
+    "thu": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "thu",
+     "do": "hold",
+     "at": 0,
+     "item": "mop"
+    },
+    {
+     "who": "thu",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "thu",
+     "do": "look",
+     "at": "w7",
+     "nod": 12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "thu",
+     "size": "medium",
+     "az": 14,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "thu",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "THURSDAY",
+     "z": 7.4,
+     "show": "w4",
+     "color": "#c084fc",
+     "over": "thu",
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I asked him about the horse. He said, \"We don't talk about the horse.\"",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     2.4,
+     1,
+     -20
+    ],
+    "thu": [
+     -2.4,
+     1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "thu",
+     "do": "hold",
+     "at": 0,
+     "item": "mop"
+    },
+    {
+     "who": "thu",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "thu",
+     "do": "face",
+     "at": "w8",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w12",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "thu"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "thu",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "thud",
+     "w13",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "horse": "nobody talks about it"
+   },
+   "say": [
+    [
+     "thu",
+     8,
+     13
+    ]
+   ]
+  },
+  {
+   "text": "At lunch, Mia said, \"Leo, it's due tomorrow. Just do ten minutes. Today.\"",
+   "set": "cafeteria",
+   "place": {
+    "mia": [
+     2.4,
+     0.6,
+     20
+    ],
+    "leo": [
+     -2.4,
+     0.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w10",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "tired"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "mia",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 MIN",
+     "z": 7.4,
+     "show": "w11",
+     "color": "#4ade80",
+     "over": "mia",
+     "size": 0.75
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w11",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "mia",
+     4,
+     12
+    ]
+   ]
+  },
+  {
+   "text": "I said, \"Ten minutes? That's easy! I'll start tomorrow.\"",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8+0.4",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     2,
+     8
+    ]
+   ]
+  },
+  {
+   "text": "Somewhere behind me, a mop hit the floor.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     2,
+     1.4,
+     0
+    ],
+    "thu": [
+     -2.2,
+     -1.2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w3",
+     "turn": -35
+    },
+    {
+     "who": "thu",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "thu",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "arms.raise": [
+       28,
+       28
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.4
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "mop",
+     "name": "mop",
+     "pos": [
+      -3.9,
+      -0.4,
+      0.3
+     ],
+     "roll": 90
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "That night, all three of them were sitting on my floor.",
+   "set": "bedroom",
+   "place": {
+    "tue": [
+     5,
+     1,
+     0
+    ],
+    "wed": [
+     0,
+     1,
+     0
+    ],
+    "thu": [
+     -5,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tue",
+     "do": "sit",
+     "at": 0,
+     "on": "floor"
+    },
+    {
+     "who": "wed",
+     "do": "sit",
+     "at": 0,
+     "on": "floor"
+    },
+    {
+     "who": "thu",
+     "do": "sit",
+     "at": 0,
+     "on": "floor"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "wed",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "thu",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "tue",
+      "wed",
+      "thu"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Tuesday said, \"You love tomorrow so much? Go live there.\"",
+   "set": "bedroom",
+   "place": {
+    "tue": [
+     -2.4,
+     1,
+     20
+    ],
+    "leo": [
+     2.4,
+     1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "tue",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tue",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "leo",
+      "tue"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "rise",
+     "w6",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "tue",
+     2,
+     9
+    ]
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     2.4,
+     1,
+     -20
+    ],
+    "tue": [
+     -2.4,
+     1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "vanish",
+     "at": 0.25
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "tue",
+     "do": "wave",
+     "at": 0.3,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "tue"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "smoke_puff",
+     "name": "smoke",
+     "pos": [
+      2.4,
+      1.3,
+      4.5
+     ],
+     "show": "w0+0.2"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.2,
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So, tomorrow is a real place. It looks just like my room.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.4,
+     "turn": 30
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "turn": -30
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "az": 0,
+     "height": "high"
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TOMORROW",
+     "z": 7.4,
+     "show": "w1",
+     "color": "#facc15",
+     "over": "leo",
+     "hide": "w7",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But everything I ever put off is in there.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.3,
+     "turn": 35
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "turn": -35
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "dishes",
+     "scale": 1.5,
+     "pos": [
+      3,
+      0.6,
+      0
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dishes",
+     "scale": 1.5,
+     "pos": [
+      -3,
+      0.6,
+      0
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dishes",
+     "scale": 1.5,
+     "pos": [
+      3,
+      0.6,
+      0
+     ]
+    },
+    {
+     "prop": "homework",
+     "name": "homework",
+     "pos": [
+      -2,
+      2.6,
+      0.05
+     ],
+     "pitch": 90
+    },
+    {
+     "prop": "homework",
+     "name": "homework",
+     "pos": [
+      2,
+      2.8,
+      0.05
+     ],
+     "pitch": 90
+    },
+    {
+     "prop": "mailbag",
+     "name": "mail",
+     "scale": 1.6,
+     "pos": [
+      -4.4,
+      1.6,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ],
+    [
+     "ui_pop",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Every dish. Every thank-you card. Every sock.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     1.7,
+     1,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "leo",
+      "prop:card"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "dishes",
+     "scale": 1.5,
+     "pos": [
+      -1.6,
+      1.3,
+      0
+     ]
+    },
+    {
+     "prop": "mailbag",
+     "name": "card",
+     "scale": 1.5,
+     "pos": [
+      -3.3,
+      1.9,
+      0
+     ],
+     "show": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.5
+    ],
+    [
+     "thud",
+     "w4",
+     0.5
+    ],
+    [
+     "thud",
+     "w6",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "sock": "said only"
+   }
+  },
+  {
+   "text": "And a horse.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     2.7,
+     1.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.1,
+     "turn": -30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "horse",
+     "name": "horse",
+     "scale": 0.8,
+     "pos": [
+      -1.7,
+      -0.6,
+      0
+     ],
+     "yaw": 35
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Oh, right. In third grade, I found a horse. I said, \"I'll take him back tomorrow.\"",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "nod": 14
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w11",
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w15+0.3",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GRADE 3",
+     "z": 7.4,
+     "show": "w3",
+     "color": "#facc15",
+     "over": "leo",
+     "hide": "w9",
+     "size": 0.65
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "horse": "he was just shown"
+   },
+   "say": [
+    [
+     "leo",
+     11,
+     15
+    ]
+   ]
+  },
+  {
+   "text": "His name is Steve. He's really patient.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     2.7,
+     1.6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "larm.swing": 70,
+      "larm.raise": 20
+     },
+     "keep": true,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0.2,
+      "y": 0.8
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "horse",
+     "name": "horse",
+     "scale": 0.8,
+     "pos": [
+      -1.7,
+      -0.6,
+      0
+     ],
+     "yaw": 35
+    }
+   ],
+   "signs": [
+    {
+     "text": "STEVE",
+     "pos": [
+      -1.4,
+      1.2,
+      7.6
+     ],
+     "size": 0.7,
+     "show": "w3",
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Meanwhile, the other three had my today. And they were amazing.",
+   "set": "school_hall",
+   "place": {
+    "tue": [
+     5,
+     0.6,
+     0
+    ],
+    "wed": [
+     0,
+     0.6,
+     0
+    ],
+    "thu": [
+     -5,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "wed",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "thu",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "wed",
+     "do": "pose",
+     "at": "w9",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "tue",
+     "do": "pose",
+     "at": "w9",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "thu",
+     "do": "pose",
+     "at": "w9",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "tue",
+      "wed",
+      "thu"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Wednesday cleaned the whole house. My mom said, \"I don't know who you are. Please stay.\"",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     2.4,
+     2,
+     20
+    ],
+    "wed": [
+     -2.4,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "wed",
+     "do": "hold",
+     "at": 0,
+     "item": "mop"
+    },
+    {
+     "who": "wed",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w7",
+     "face": "teary"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w12",
+     "pose": {
+      "arms.swing": [
+       62,
+       62
+      ],
+      "arms.twist": [
+       60,
+       60
+      ]
+     },
+     "keep": true,
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "wed"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "mom",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w12",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "mom",
+     8,
+     15
+    ]
+   ]
+  },
+  {
+   "text": "Then Mia said, \"Leo, you're so different this week.\" And Tuesday said, \"Thank you.\"",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     2.4,
+     0.6,
+     20
+    ],
+    "tue": [
+     -2.4,
+     0.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": "w12",
+     "face": "love"
+    },
+    {
+     "who": "tue",
+     "do": "pose",
+     "at": "w12",
+     "pose": {
+      "rarm.swing": 60,
+      "rarm.twist": 65
+     },
+     "keep": true,
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "mia",
+      "tue"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "<3",
+     "z": 7.4,
+     "show": "w6",
+     "color": "#f472b6",
+     "over": "mia",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "mia",
+     3,
+     8
+    ],
+    [
+     "tue",
+     12,
+     13
+    ]
+   ]
+  },
+  {
+   "text": "I saw the whole thing through my window. Oh, no. Not Mia.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w3",
+     "turn": 25
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "arms.raise": [
+       28,
+       28
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w11"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "window": "the bedroom window is behind him"
+   }
+  },
+  {
+   "text": "There was only one way out. I had to do it. All of it.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w10",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    },
+    {
+     "at": "w10",
+     "on": "leo",
+     "size": "wide",
+     "az": 0,
+     "height": "high"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "dishes",
+     "scale": 1.5,
+     "pos": [
+      3,
+      0.6,
+      0
+     ],
+     "show": "w10"
+    },
+    {
+     "prop": "plate_stack",
+     "name": "dishes",
+     "scale": 1.5,
+     "pos": [
+      -3,
+      0.6,
+      0
+     ],
+     "show": "w10"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w10",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I picked up one sock.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "torso.pitch": 35,
+      "arms.swing": [
+       60,
+       60
+      ]
+     },
+     "dur": 0.4,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "torso.pitch": 0,
+      "rarm.swing": 95,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 SOCK",
+     "z": 7.4,
+     "show": "w4",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "sock": "1 SOCK sign"
+   }
+  },
+  {
+   "text": "It took four seconds. I had been putting it off for two years.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w10",
+     "nod": 16
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "4 SECONDS",
+     "z": 7.4,
+     "show": "w2",
+     "color": "#facc15",
+     "over": "leo",
+     "hide": "w5",
+     "size": 0.55
+    },
+    {
+     "text": "2 YEARS",
+     "z": 7.4,
+     "show": "w12",
+     "color": "#ef4444",
+     "over": "leo",
+     "size": 0.65
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ],
+    [
+     "thud",
+     "w12",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then the dishes. Then all the cards.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w2",
+     "item": "tray",
+     "until": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "dishes",
+     "scale": 1.5,
+     "pos": [
+      2.6,
+      0.6,
+      0
+     ],
+     "hide": "w2"
+    },
+    {
+     "prop": "mailbag",
+     "name": "cards",
+     "scale": 1.5,
+     "pos": [
+      -2.4,
+      1.2,
+      0
+     ],
+     "hide": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w2",
+     0.6
+    ],
+    [
+     "ding",
+     "w6",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I even did the project. It took ten minutes. Mia was right.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "tired"
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 MIN",
+     "z": 7.4,
+     "show": "w7",
+     "color": "#4ade80",
+     "over": "leo",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ],
+    [
+     "ding",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And on Friday morning, I rode Steve right out of there.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     1.6,
+     1.6,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.2
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "horse",
+     "name": "horse",
+     "scale": 0.8,
+     "pos": [
+      -1.7,
+      -0.4,
+      0
+     ],
+     "yaw": 30
+    }
+   ],
+   "signs": [
+    {
+     "text": "FRIDAY",
+     "z": 7.4,
+     "show": "w2",
+     "color": "#facc15",
+     "over": "leo",
+     "hide": "w7",
+     "size": 0.65
+    },
+    {
+     "text": "FREE!",
+     "z": 7.4,
+     "show": "w8",
+     "color": "#4ade80",
+     "over": "leo",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.8
+    ],
+    [
+     "sparkle",
+     "w8",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "rode": "they stand free in front of the school"
+   }
+  },
+  {
+   "text": "I ran into history class. And Tuesday was already up there, being me.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -6.5,
+     1,
+     -90
+    ],
+    "tue": [
+     2.4,
+     0.2,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2.6,
+      1
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w4",
+     "yaw": -25
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "tue",
+     "do": "wave",
+     "at": "w7",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.6
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w4",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The teacher said, \"Leo, where is your project?\"",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "project": "he is asking for it"
+   },
+   "say": [
+    [
+     "teacher",
+     3,
+     7
+    ]
+   ]
+  },
+  {
+   "text": "And Tuesday smiled. He put his feet up. He said, \"I'll do it tomorrow.\"",
+   "set": "school_hall",
+   "place": {
+    "tue": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "tue",
+     "do": "sit",
+     "at": "w3",
+     "on": "floor"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": "w4",
+     "face": "smug"
+    },
+    {
+     "who": "tue",
+     "do": "pose",
+     "at": "w9",
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.twist": [
+       60,
+       60
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tue",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": "tue",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w13"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w13",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "tue",
+     10,
+     13
+    ]
+   ]
+  },
+  {
+   "text": "Everybody gasped. He had been me for one day!",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     2.4,
+     0.6,
+     -10
+    ],
+    "mia": [
+     -2.4,
+     0.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": 0.1
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "punch": "w8",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And the door opened. It was a new guy. In orange. He was so mad.",
+   "set": "school_hall",
+   "place": {
+    "sat": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sat",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "sat",
+     "do": "look",
+     "at": "w4",
+     "turn": 20
+    },
+    {
+     "who": "sat",
+     "do": "pose",
+     "at": "w10",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "arms.raise": [
+       28,
+       28
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 1.2,
+      "y": 0.4
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "sat",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w10",
+     "on": "sat",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      2.9,
+      0.2,
+      0
+     ],
+     "yaw": 35
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.8
+    ],
+    [
+     "rise",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He looked at Tuesday. He said, \"Hi. I'm Saturday.\"",
+   "set": "school_hall",
+   "place": {
+    "sat": [
+     2.4,
+     0.6,
+     -20
+    ],
+    "tue": [
+     -2.4,
+     0.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "sat",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "sat",
+     "do": "wave",
+     "at": "w6",
+     "face": "angry"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "tue",
+     "do": "shock",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "sat",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "sat",
+      "tue"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "punch": "w8",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "SATURDAY",
+     "z": 7.4,
+     "show": "w8",
+     "color": "#fb923c",
+     "over": "sat",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w8",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "sat",
+     6,
+     8
+    ]
+   ]
+  },
+  {
+   "text": "I could have laughed. But I knew how that felt. Both ways.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "nod": 12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I held up the project, and I said, \"It's okay. I did it today.\"",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w2",
+     "item": "homework"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 125,
+      "rarm.raise": 14
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 14,
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "punch": "w14"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TODAY",
+     "z": 7.4,
+     "show": "w14",
+     "color": "#4ade80",
+     "over": "leo",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w14",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     9,
+     14
+    ]
+   ]
+  },
+  {
+   "text": "Tuesday hugged me. Then they were gone. Poof. Poof. Poof.",
+   "set": "school_hall",
+   "place": {
+    "tue": [
+     4.8,
+     0.6,
+     -10
+    ],
+    "leo": [
+     0,
+     0.6,
+     0
+    ],
+    "wed": [
+     -4.8,
+     0.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "tue",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       80,
+       80
+      ]
+     },
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "wed",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "wed",
+     "do": "wave",
+     "at": "w5",
+     "face": "happy"
+    },
+    {
+     "who": "tue",
+     "do": "vanish",
+     "at": "w7"
+    },
+    {
+     "who": "wed",
+     "do": "vanish",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "tue",
+      "leo",
+      "wed"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "tue",
+      "leo",
+      "wed"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "smoke_puff",
+     "name": "smoke",
+     "pos": [
+      4.8,
+      0.8999999999999999,
+      4.5
+     ],
+     "show": "w7"
+    },
+    {
+     "prop": "smoke_puff",
+     "name": "smoke",
+     "pos": [
+      -4.8,
+      0.8999999999999999,
+      4.5
+     ],
+     "show": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w7",
+     0.7
+    ],
+    [
+     "whoosh",
+     "w8",
+     0.7
+    ],
+    [
+     "whoosh",
+     "w9",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "hugged": "arms out for a hug"
+   }
+  },
+  {
+   "text": "I got a B. Steve got an A.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     2.6,
+     1.6,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "turn": -30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0.2,
+      "y": 1.2
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "horse",
+     "name": "horse",
+     "scale": 0.8,
+     "pos": [
+      -1.7,
+      -0.4,
+      0
+     ],
+     "yaw": 30
+    }
+   ],
+   "signs": [
+    {
+     "text": "B",
+     "z": 7.4,
+     "show": "w3",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 1
+    },
+    {
+     "text": "A",
+     "pos": [
+      -1.4,
+      1.2,
+      7.6
+     ],
+     "size": 1,
+     "show": "w7",
+     "color": "#4ade80"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w7",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Now I do everything today. My mom still asks if the green one is coming back.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     2.4,
+     2,
+     20
+    ],
+    "leo": [
+     -2.4,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "mop"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w8",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w11",
+     "face": "tired"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w14",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "green": "Wednesday, the one who cleaned"
+   }
+  },
+  {
+   "text": "And my uncle finally fixed his roof. With three thousand uncles, it took one minute.",
+   "set": "driveway",
+   "place": {
+    "uncle": [
+     5.2,
+     2,
+     10
+    ],
+    "uncle2": [
+     0,
+     1.2,
+     0
+    ],
+    "uncle3": [
+     -5.2,
+     2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "uncle",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "uncle2",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "uncle3",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "uncle",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "uncle2",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "uncle3",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "uncle",
+      "uncle2",
+      "uncle3"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 MINUTE",
+     "z": 7.4,
+     "show": "w13",
+     "color": "#facc15",
+     "over": "uncle2",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ],
+    [
+     "ding",
+     "w13",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "roof": "the house is behind them"
+   }
+  },
+  {
+   "text": "Then I walked up to Mia.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     6.4,
+     0.6,
+     90
+    ],
+    "mia": [
+     -2.4,
+     0.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.4,
+      0.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w4",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0.4,
+      "y": 0.6
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I said, \"Do you want to go see a movie? Today?\"",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 60,
+      "rarm.twist": 65
+     },
+     "keep": true,
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": -10,
+     "height": "chest",
+     "punch": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TODAY?",
+     "z": 7.4,
+     "show": "w10",
+     "color": "#f472b6",
+     "over": "leo",
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     2,
+     10
+    ]
+   ]
+  },
+  {
+   "text": "She smiled. She said, \"I'm busy today. How about tomorrow?\"",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w8",
+     "face": "wink"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": 10,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "mia",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "punch": "w9"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w9",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "mia",
+     4,
+     9
+    ]
+   ]
+  },
+  {
+   "text": "And somewhere behind me, I heard a mop hit the floor.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     2,
+     1.4,
+     0
+    ],
+    "tue": [
+     -2.2,
+     -1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w7",
+     "turn": -35
+    },
+    {
+     "who": "tue",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "tue",
+     "do": "show",
+     "at": "w7"
+    },
+    {
+     "who": "tue",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "tue",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "arms.raise": [
+       28,
+       28
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.4
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "mop",
+     "name": "mop",
+     "pos": [
+      -3.9,
+      -0.2,
+      0.3
+     ],
+     "roll": 90,
+     "show": "w8"
+    },
+    {
+     "prop": "smoke_puff",
+     "name": "smoke",
+     "pos": [
+      -2.2,
+      -0.7,
+      4.5
+     ],
+     "show": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w7",
+     0.6
+    ],
+    [
+     "thud",
+     "w9",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So what are you putting off right now? Because he's on his way.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      9
+     ],
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w12"
+    }
+   ],
+   "signs": [
+    {
+     "text": "YOU 2",
+     "z": 6.9,
+     "show": "w8",
+     "color": "#60a5fa",
+     "over": "leo",
+     "size": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w12",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

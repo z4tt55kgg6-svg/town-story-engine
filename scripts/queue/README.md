@@ -11,6 +11,7 @@ make multiple parts until it loses enough engagement".
 5. late_age - DONE, scheduled for Dec 28, 1 PM Eastern (Metricool id 489724501)
 6. battery - DRAWING since 2:37 AM Eastern, Dec 28 (80 scenes, 2:50, tools/auto/batteryplan.py)
 7. customer - 2:50, READY TO DRAW (72 scenes, tools/auto/customerplan.py)
+8. tomorrow - 2:52, voices done, check clean, test pictures being looked at (67 scenes, tools/auto/tomorrowplan.py)
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
@@ -31,7 +32,6 @@ which is about 690-710 words with the free Adam voice. The four stories above ar
 - Leave the group chat and everybody forgets you exist
 - At 3 a.m. the town replays your most embarrassing memory on the school wall
 - Your screen time is announced out loud every night
-- Every "I'll do it tomorrow" sends the job to a tomorrow version of you, and he is getting angry
 
 ## Posting
 Up to three a day, Eastern: 10 AM, 1 PM, 7 PM. Skip a slot within two hours of any post already in the planner. Never touch
