@@ -12,6 +12,7 @@ make multiple parts until it loses enough engagement".
 6. battery - DONE, scheduled for Dec 28, 7 PM Eastern (Metricool id 490496215)
 7. customer - DRAWING since 12:50 PM Eastern, Dec 28 (72 scenes, 2:50, tools/auto/customerplan.py)
 8. tomorrow - 2:52, READY TO DRAW (67 scenes, tools/auto/tomorrowplan.py)
+9. fine - 2:50, voice and plan done, TEST PICTURES NOT CHECKED YET (71 scenes, tools/auto/fineplan.py)
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
@@ -28,7 +29,6 @@ which is about 690-710 words with the free Adam voice. The four stories above ar
 ## Ideas, no script yet
 - Copy someone's homework and you turn into them (swap avatars)
 - Do nothing in a group project and you shrink
-- Say "I'm fine" when you're not, and a rain cloud follows you
 - Leave the group chat and everybody forgets you exist
 - At 3 a.m. the town replays your most embarrassing memory on the school wall
 - Your screen time is announced out loud every night

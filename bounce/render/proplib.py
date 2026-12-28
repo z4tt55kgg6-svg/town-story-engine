@@ -952,8 +952,45 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+def rain_cloud(k):
+    """A round grey cartoon cloud; flat-ish bottom at z 0. Hangs over one person."""
+    for x, y, z, r, c in ((0, 0, 0.75, 0.85, "#94a3b8"), (0.95, 0.05, 0.6, 0.62, "#7c8aa0"), (-0.95, 0.05, 0.6, 0.62, "#7c8aa0"),
+                          (0.5, 0.15, 1.05, 0.62, "#a9b6c8"), (-0.5, 0.1, 1.1, 0.66, "#a9b6c8"), (0, 0.5, 0.55, 0.6, "#8897ac")):
+        k.sphere(r, (x, y, z), c, rough=0.95)
+
+
+RAIN_STEP = 1.4      # the streaks repeat every 1.4 studs, so a path that slides down 1.4 and jumps back never shows a seam
+
+
+def rain_drops(k):
+    """Falling streaks around one person (slide it down with a path, see RAIN_STEP). None in front of the face."""
+    spots = [(-1.45, 0.3), (-1.15, 0.95), (1.2, 0.9), (1.5, 0.2), (-0.9, -0.8), (0.0, -1.1), (0.85, -0.8), (-1.6, -0.5), (1.65, -0.45)]
+    for i, (x, y) in enumerate(spots):
+        for n in range(6):
+            k.box((0.07, 0.07, 0.55), (x, y, 0.4 + n * RAIN_STEP + (i * 0.53) % RAIN_STEP), "#38bdf8", rough=0.2, emit=0.5, bevel=0.0)
+
+
+def lightning_bolt(k):
+    for loc, rot, l in (((0.25, 0, 2.35), 24, 1.5), ((0.1, 0, 1.55), -62, 0.8), ((-0.05, 0, 0.75), 24, 1.6)):
+        k.box((0.34, 0.2, l), loc, "#fde047", rot=(0, rot, 0), emit=2.0, bevel=0.0)
+
+
+def rainbow(k):
+    """Half circles standing on the floor (the lower halves are under it); seen from +y."""
+    for i, c in enumerate(("#ef4444", "#fb923c", "#facc15", "#4ade80", "#38bdf8", "#a78bfa")):
+        k.torus(6.2 - i * 0.42, 0.22, (0, 0, 0), c, rot=(90, 0, 0), seg=64, emit=0.4)
+
+
+def flood(k):
+    """Water that fills a hallway: top at z 1.5; raise or lower it with a path."""
+    k.box((60.0, 11.0, 1.5), (0, 0, 0.75), "#2f86d6", rough=0.08, bevel=0.0)
+    r = random.Random(4)
+    for i in range(46):
+        k.box((r.uniform(1.0, 2.6), 0.12, 0.04), (r.uniform(-16, 16), r.uniform(-5, 5), 1.51), "#a5d8ff", rough=0.2, emit=0.2, bevel=0.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
-    "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
+    "rain_cloud rain_drops lightning_bolt rainbow flood controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box pizza_whole nest night_light console skateboard bike "
     "pebble umbrella paper_bag cake_slice cat cash_pile cash_rain backpack corn note power_cord flip_phone penguin flame horse mop soup_splash melt_puddle king_poster homework_monster "
     "swing_set bleachers stairs marker hand_mirror carpet_sample party_hat phone_loose dog dog_shoe sneaker alarm_clock false_teeth purse disco_ball smoke_puff beard_loose school_desk pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "

@@ -83,6 +83,8 @@ def _visible_prop(p, t):
 def _prop_boxes(S, t):
     out = []
     for p in S.props:
+        if p.get("prop") == "rain_drops":          # thin streaks with gaps, none in front of the face: you see through
+            continue
         if p.get("kind") in ("box", "lib") and _visible_prop(p, t):
             x, y, z, yaw = _prop_at(p, t)
             sx, sy, sz = p["size"]

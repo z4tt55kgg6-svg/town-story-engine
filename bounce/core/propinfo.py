@@ -105,6 +105,12 @@ PROPS = {
     "map_stack":    dict(size=(2.6, 2.0, 9.8)),
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
+    # the rain cloud story (2026-12-28)
+    "rain_cloud":   dict(size=(3.1, 2.2, 1.8)),
+    "rain_drops":   dict(size=(3.4, 2.2, 7.5)),
+    "lightning_bolt": dict(size=(1.4, 0.2, 3.1)),
+    "rainbow":      dict(size=(12.8, 0.5, 6.4)),
+    "flood":        dict(size=(60.0, 11.0, 1.5)),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
