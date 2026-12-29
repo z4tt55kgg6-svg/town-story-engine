@@ -9,10 +9,11 @@ make multiple parts until it loses enough engagement".
 3. literally - POSTED Dec 27, 1 PM Eastern: https://www.youtube.com/shorts/h3bOCCl48DQ
 4. crush_sign - POSTED Dec 28, 10 AM Eastern: https://www.youtube.com/shorts/NrGZLPls5Jo
 5. late_age - POSTED Dec 28, 1 PM Eastern: https://www.youtube.com/shorts/K2Tu01IMlmE
-6. battery - DONE, scheduled for Dec 28, 7 PM Eastern (Metricool id 490496215)
+6. battery - 7 PM Dec 28 failed (Metricool ran out of YouTube uploads for the day, not our fault); moved to Dec 29, 10 AM Eastern (Metricool id 491220384)
 7. customer - DRAWING since 12:50 PM Eastern, Dec 28 (72 scenes, 2:50, tools/auto/customerplan.py)
 8. tomorrow - 2:56, memes added, READY TO DRAW (66 scenes, tools/auto/tomorrowplan.py)
 9. fine - 2:51, memes added, READY TO DRAW (71 scenes, tools/auto/fineplan.py; all test pictures looked at)
+10. party ("huss huss huss") - 2:50, written and checked, test pictures being looked at (61 scenes, tools/auto/partyplan.py)
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
@@ -34,7 +35,6 @@ memes, written as jokes that fit the story, never pasted on top.
 - `HS(who,[w..])` in tomorrowplan.py / fineplan.py is the "huss" arm pump, one per word.
 
 ## Ideas, no script yet
-- NEXT: everybody goes out partying every night, except Leo (a full story around "huss huss huss", our own plot and ending)
 - Copy someone's homework and you turn into them (swap avatars)
 - Do nothing in a group project and you shrink
 - Leave the group chat and everybody forgets you exist
