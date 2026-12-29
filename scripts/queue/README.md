@@ -9,7 +9,7 @@ make multiple parts until it loses enough engagement".
 3. literally - POSTED Dec 27, 1 PM Eastern: https://www.youtube.com/shorts/h3bOCCl48DQ
 4. crush_sign - POSTED Dec 28, 10 AM Eastern: https://www.youtube.com/shorts/NrGZLPls5Jo
 5. late_age - POSTED Dec 28, 1 PM Eastern: https://www.youtube.com/shorts/K2Tu01IMlmE
-6. battery - 7 PM Dec 28 failed (Metricool ran out of YouTube uploads for the day, not our fault); moved to Dec 29, 10 AM Eastern (Metricool id 491220384)
+6. battery - 7 PM Dec 28 failed (Metricool ran out of YouTube uploads for the day, not our fault); moved to Dec 29, 10 AM Eastern (new title set Dec 28; find it with getScheduledPosts)
 7. customer - DRAWING since 12:50 PM Eastern, Dec 28 (72 scenes, 2:50, tools/auto/customerplan.py)
 8. party ("huss huss huss") - 2:50, READY TO DRAW, goes first because the meme is popular now (61 scenes, tools/auto/partyplan.py; all test pictures looked at)
 9. tomorrow - 2:56, memes added, READY TO DRAW (66 scenes, tools/auto/tomorrowplan.py)
@@ -56,3 +56,11 @@ YTVV08 (average seconds watched) YTVV09 (likes) YTVV11 (comments) YTVV12 (shares
 - **Keep going** while each new part, at 48 hours, gets at least half the views of the part before it and is still above the
   channel's usual. **Stop** the series when a part misses that; go back to new topics.
 - Draw no more than one part ahead, so a fading series doesn't waste a day.
+
+## Why the videos get no views (checked Dec 28, 2026, 10:30 PM Eastern, public YouTube pages)
+- All 14 videos on the channel had 0-8 views, whatever the style or the way they were posted. YouTube is not giving the channel
+  its usual first test audience. Channels with 19 and 44 subscribers got about 900-1,400 views in a day with nearly the same story.
+  So these numbers say nothing yet about hooks, voice or length. Cause not proven; the owner has to look in YouTube Studio.
+- The trend is very crowded. Nearly every idea in the queue already exists many times, and most copies stop at 1,000-2,000 views.
+- Before writing a story: search YouTube for it. If many versions exist, change the twist or pick another idea.
+- Titles: rule + what it cost the hero ("In This Town, Your Phone Drains YOU. She Gave Me Her Last 50%"), not the rule alone.
