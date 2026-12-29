@@ -9,10 +9,10 @@ make multiple parts until it loses enough engagement".
 3. literally - POSTED Dec 27, 1 PM Eastern: https://www.youtube.com/shorts/h3bOCCl48DQ
 4. crush_sign - POSTED Dec 28, 10 AM Eastern: https://www.youtube.com/shorts/NrGZLPls5Jo
 5. late_age - POSTED Dec 28, 1 PM Eastern: https://www.youtube.com/shorts/K2Tu01IMlmE
-6. battery_short - 1:25, for Dec 29, 10 AM Eastern (check that the booked post holds the short video, not the 2:50 one)
+6. battery_short - 1:25, POSTED Dec 29: https://www.youtube.com/shorts/GLv6ieNjL_8
 7. customer_short - 1:22, finished and checked, for Dec 30, 10 AM Eastern
-8. party_short - 1:23, finished and checked, BOOKED for Dec 31, 10 AM Eastern
-9. giant - 1:20, finished and checked, BOOKED for Jan 1, 10 AM Eastern
+8. party_short - 1:19 with the quick "husshusshuss" (clip party_quick), BOOKED for Dec 31, 10 AM Eastern
+9. giant - 1:19 with the quick "husshusshuss" (clip giant_quick), BOOKED for Jan 1, 10 AM Eastern
    (lost_found, below, is next: write it, voice it, test the scenes, then draw it for Jan 2)
 10. tomorrow - written as 2:56: make a 60-90 second version first (like partyshortplan.py), then draw
 11. fine - written as 2:51: same
@@ -37,6 +37,10 @@ memes, written as jokes that fit the story, never pasted on top.
   home grinding and puffing "huss, huss, huss"; from a Roblox "in this town" video, Nov 2026), 6-7, aura (+1000 / -1000), "cooked", crash out.
 - Our own voices and drawings only: never copy the original clip, its sound or its music. Skip anything rude or about real people.
 - `HS(who,[w..])` in tomorrowplan.py / fineplan.py is the "huss" arm pump, one per word.
+
+## Huss
+(User, Dec 29: "it should be faster when you say it husshusshuss".) Write it as "Huss. Huss. Huss." in the script: the voice now says it as
+one quick word, about 0.6 seconds, no gaps. tools/auto/quickhuss.py fixes a clip that was finished before this.
 
 ## New ideas: learn from the big creators, tell our own story
 (User, Dec 29: "take ideas from larger creators for future videos, this is getting stale".) Take the THEME of a hit, never its script,

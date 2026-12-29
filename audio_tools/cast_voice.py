@@ -125,7 +125,17 @@ def pieces(beats):
             out.append((who[i], cur)); cur = []
     if cur:
         out.append((who[cur[-1]], cur))
-    return toks, who, out
+    fast = []                                        # "Huss. Huss. Huss." is one quick "husshusshuss", no gaps
+    for w, idx in out:
+        if fast and w == fast[-1][0] and huss(toks, idx) and huss(toks, fast[-1][1]):
+            fast[-1] = (w, fast[-1][1] + idx)
+        else:
+            fast.append((w, idx))
+    return toks, who, fast
+
+
+def huss(toks, idx):
+    return all(re.sub(r"\W", "", toks[i]).lower() == "huss" for i in idx)
 
 
 def make(clip, only=None):
@@ -144,6 +154,10 @@ def make(clip, only=None):
     for si, (w, idx) in enumerate(segs):
         text = re.sub(r"[\"“”]", "", " ".join(toks[i] for i in idx)).strip()
         sp, pi, db, pre = mood(text, w, si, len(segs))
+        run = len(idx) > 1 and huss(toks, idx)
+        if run:
+            text = "-".join(["huss"] * len(idx)) + ("!" if "!" in text else "")
+            sp, pre = 1.04, 0.0
         c = CAST.get(SAME.get(w, w)) if w else None
         if c is None or c[0] is None:                # the narrator, or Leo speaking (also when he is old)
             style, st, tempo = nar, p0 - 1.3 + pi + (c[1] if c else 0), t0 * (c[2] if c else 1.0)
@@ -157,6 +171,8 @@ def make(clip, only=None):
         T = [None if x is None else [min(len(a) / SR, max(0.0, v - 0.25)) for v in x] for x in T]
         miss += sum(x is None for x in T)
         T = roomy(N.fill(T, [toks[i] for i in idx], len(a) / SR), [toks[i] for i in idx], len(a) / SR)
+        if run:
+            T = [[len(a) / SR * k / len(idx), len(a) / SR * (k + 1) / len(idx)] for k in range(len(idx))]
         loud = np.abs(a) > 0.02
         a = a * (0.11 * 10 ** (db / 20) / max(1e-4, float(np.sqrt(np.mean(a[loud] ** 2)))))
         pk = float(np.abs(a).max())
