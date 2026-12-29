@@ -1,0 +1,3356 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "jax": "jax",
+  "king": "jax_king",
+  "kai": "kai",
+  "nora": "nora",
+  "grandma": "grandma",
+  "skye": "skye",
+  "tess": "tess",
+  "lily": "lily",
+  "uncle": "fogg",
+  "mayor": "mayor",
+  "boss": "gary",
+  "prin": "principal",
+  "remy": "remy"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, the customer is always right.",
+   "set": "cafeteria",
+   "place": {
+    "skye": [
+     2.7,
+     0.8,
+     -15
+    ],
+    "remy": [
+     -2.3,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 100,
+      "rarm.raise": -20
+     },
+     "keep": true,
+     "dur": 0.1,
+     "face": "smug"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "remy",
+     "do": "jump",
+     "at": 0,
+     "dx": 0,
+     "dy": 0,
+     "height": 4
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.6
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "remy",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "HE CAN FLY",
+     "z": 7.4,
+     "show": 0,
+     "color": "#facc15",
+     "over": "skye",
+     "quiet": true,
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.9
+    ],
+    [
+     "thud",
+     "w4",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And I mean always. If a customer says it, it comes true.",
+   "set": "cafeteria",
+   "place": {
+    "skye": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "skye",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "skye",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "skye",
+     "size": "medium",
+     "az": 10,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "TRUE",
+     "z": 7.4,
+     "show": "w10",
+     "color": "#4ade80",
+     "over": "skye",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Kai said, \"This pizza is bigger than my head.\" Now it is.",
+   "set": "cafeteria",
+   "place": {
+    "kai": [
+     2.2,
+     0.8,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "az": -6,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": {
+      "x": 0,
+      "y": 0.8
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -1.9,
+      1.5,
+      0
+     ],
+     "size": [
+      2.6,
+      1.6,
+      2.6
+     ],
+     "color": "#0f9d8a"
+    },
+    {
+     "prop": "pizza_whole",
+     "name": "pizza",
+     "pos": [
+      -1.9,
+      1.5,
+      2.65
+     ],
+     "hide": "w9"
+    },
+    {
+     "prop": "pizza_whole",
+     "name": "pizza",
+     "pos": [
+      -1.9,
+      1.5,
+      2.65
+     ],
+     "scale": 2.6,
+     "show": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "XXXXL",
+     "z": 7.4,
+     "show": "w9",
+     "color": "#facc15",
+     "over": "kai",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w9",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "kai",
+     2,
+     8
+    ]
+   ]
+  },
+  {
+   "text": "Nora told the shoe store, \"These shoes run small.\"",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w5",
+     "nod": 20
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "props": [
+    {
+     "prop": "sneaker",
+     "name": "shoes",
+     "pos": [
+      1.5,
+      2,
+      0
+     ]
+    },
+    {
+     "prop": "sneaker",
+     "name": "shoes",
+     "pos": [
+      -1.5,
+      2,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHOE STORE",
+     "z": 7.4,
+     "show": 0,
+     "color": "#facc15",
+     "over": "nora",
+     "quiet": true,
+     "size": 0.55
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "run": "that is the next line's joke"
+   },
+   "say": [
+    [
+     "nora",
+     5,
+     8
+    ]
+   ]
+  },
+  {
+   "text": "They ran.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       80,
+       80
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.2
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "sneaker",
+     "name": "shoes",
+     "scale": 1.3,
+     "pos": [
+      1.5,
+      2,
+      0
+     ],
+     "path": [
+      [
+       0,
+       1.5,
+       2,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.3,
+       0.3,
+       2,
+       -90,
+       0.7,
+       0
+      ],
+      [
+       0.6,
+       -1.2,
+       2,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.9,
+       -2.8,
+       2,
+       -90,
+       0.7,
+       0
+      ],
+      [
+       1.2,
+       -4.6,
+       2,
+       -90,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "sneaker",
+     "name": "shoes",
+     "scale": 1.3,
+     "pos": [
+      -0.4,
+      2.6,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -0.4,
+       2.6,
+       -90,
+       0.5,
+       0
+      ],
+      [
+       0.3,
+       -1.8,
+       2.6,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.6,
+       -3.4,
+       2.6,
+       -90,
+       0.7,
+       0
+      ],
+      [
+       0.9,
+       -5,
+       2.6,
+       -90,
+       0,
+       0
+      ],
+      [
+       1.2,
+       -7,
+       2.6,
+       -90,
+       0.7,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "ran": "the shoes hop away by themselves"
+   }
+  },
+  {
+   "text": "Tess told the pet store, \"Wow, that cat is huge.\"",
+   "set": "driveway",
+   "place": {
+    "tess": [
+     2.4,
+     2,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 80,
+      "rarm.raise": -20
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0.6,
+      "y": 1.6
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "cat",
+     "name": "cat",
+     "pos": [
+      -1.0,
+      2.4,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "signs": [
+    {
+     "text": "PET STORE",
+     "z": 7.4,
+     "show": 0,
+     "color": "#facc15",
+     "over": "tess",
+     "quiet": true,
+     "size": 0.55
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "tess",
+     5,
+     9
+    ]
+   ]
+  },
+  {
+   "text": "She doesn't have a cat now. The cat has a Tess.",
+   "set": "driveway",
+   "place": {
+    "tess": [
+     3.4,
+     2.4,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "tess",
+     "do": "look",
+     "at": 0.1,
+     "turn": -30,
+     "nod": -18
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -0.6,
+      "y": 1.5
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "cat",
+     "name": "cat",
+     "scale": 3.2,
+     "pos": [
+      -2.0,
+      0.8,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "signs": [
+    {
+     "text": "HIS TESS",
+     "pos": [
+      3.4,
+      2.4,
+      7.4
+     ],
+     "size": 0.55,
+     "show": "w9",
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "There are only two rules. One, you have to buy something. No receipt, no magic.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "talk"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": "w10",
+     "item": "ticket"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w10",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": 10,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w10",
+     "on": "mia",
+     "size": "medium",
+     "az": 16,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE 1",
+     "z": 7.4,
+     "show": "w5",
+     "color": "#facc15",
+     "over": "mia",
+     "hide": "w10",
+     "size": 0.7
+    },
+    {
+     "text": "RECEIPT",
+     "z": 7.4,
+     "show": "w11",
+     "color": "#facc15",
+     "over": "mia",
+     "size": 0.65
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Two, only the customer can take it back.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w2",
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "az": 12,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE 2",
+     "z": 7.4,
+     "show": 0,
+     "color": "#facc15",
+     "over": "mia",
+     "quiet": true,
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'm Leo, and last week I got my first job, at the pizza place.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w8",
+     "item": "pizza_box"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "medium",
+     "az": 16,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "DAY 1",
+     "z": 7.4,
+     "show": "w8",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.75
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then Jax walked in.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     6,
+     0.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -0.5,
+      0.6
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": -48,
+     "height": "chest",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He bought one napkin. Ten cents. And he kept the receipt.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": "w5",
+     "item": "ticket"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w8",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "az": 14,
+     "height": "chest",
+     "punch": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$0.10",
+     "z": 7.4,
+     "show": "w4",
+     "color": "#facc15",
+     "over": "jax",
+     "hide": "w7",
+     "size": 0.75
+    },
+    {
+     "text": "RECEIPT",
+     "z": 7.4,
+     "show": "w9",
+     "color": "#ef4444",
+     "over": "jax",
+     "size": 0.65
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.5
+    ],
+    [
+     "thud",
+     "w9",
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "bought": "the price pops up over him"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He said, \"I ordered the whole menu.\" So I had to make it.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     2.9,
+     0.4,
+     15
+    ],
+    "leo": [
+     -3.2,
+     0.2,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.swing": [
+       40,
+       40
+      ],
+      "arms.raise": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      -3.2,
+      0.2,
+      5.0
+     ]
+    },
+    {
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "size": [
+      2.8,
+      1.6,
+      2.6
+     ],
+     "color": "#0f9d8a"
+    },
+    {
+     "prop": "pizza_whole",
+     "name": "pizza",
+     "pos": [
+      0,
+      1.6,
+      2.65
+     ],
+     "show": "w5"
+    },
+    {
+     "prop": "pizza_whole",
+     "name": "pizza",
+     "pos": [
+      0,
+      1.6,
+      2.8899999999999997
+     ],
+     "show": "w6"
+    },
+    {
+     "prop": "pizza_whole",
+     "name": "pizza",
+     "pos": [
+      0,
+      1.6,
+      3.13
+     ],
+     "show": "w7"
+    },
+    {
+     "prop": "pizza_whole",
+     "name": "pizza",
+     "pos": [
+      0,
+      1.6,
+      3.37
+     ],
+     "show": "w8"
+    },
+    {
+     "prop": "pizza_whole",
+     "name": "pizza",
+     "pos": [
+      0,
+      1.6,
+      3.61
+     ],
+     "show": "w9"
+    },
+    {
+     "prop": "pizza_whole",
+     "name": "pizza",
+     "pos": [
+      0,
+      1.6,
+      3.8499999999999996
+     ],
+     "show": "w10"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w5",
+     0.4
+    ],
+    [
+     "ui_pop",
+     "w6",
+     0.4
+    ],
+    [
+     "ui_pop",
+     "w7",
+     0.4
+    ],
+    [
+     "ui_pop",
+     "w8",
+     0.4
+    ],
+    [
+     "ui_pop",
+     "w9",
+     0.4
+    ],
+    [
+     "ui_pop",
+     "w10",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "jax",
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "text": "He said, \"And it was free.\" So it was.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": 14,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$412",
+     "z": 7.4,
+     "show": 0,
+     "color": "#facc15",
+     "over": "jax",
+     "quiet": true,
+     "hide": "w5",
+     "size": 0.8
+    },
+    {
+     "text": "$0",
+     "z": 7.4,
+     "show": "w5",
+     "color": "#4ade80",
+     "over": "jax",
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "jax",
+     2,
+     5
+    ]
+   ]
+  },
+  {
+   "text": "He said, \"This floor is wet.\"",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     2.6,
+     0.4,
+     10
+    ],
+    "leo": [
+     -2.2,
+     0.6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 45,
+      "rarm.raise": 15
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "nod": 22
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      -2.2,
+      0.6,
+      5.0
+     ]
+    },
+    {
+     "prop": "puddle",
+     "name": "floor",
+     "scale": 1.2,
+     "pos": [
+      -2.2,
+      1.6,
+      0.05
+     ],
+     "show": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WET",
+     "z": 7.4,
+     "show": "w5",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.75
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "jax",
+     2,
+     5
+    ]
+   ]
+  },
+  {
+   "text": "I fell. He said, \"Twice.\" I fell again.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -1.4,
+     0.6,
+     0
+    ],
+    "jax": [
+     3.8,
+     0.2,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "fall_back",
+     "at": "w1",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "get_up",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "fall_back",
+     "at": "w6+0.2",
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.6
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "x2",
+     "pos": [
+      -1.4,
+      0.6,
+      7.4
+     ],
+     "size": 0.9,
+     "show": "w4",
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.8
+    ],
+    [
+     "thud",
+     "w6+0.2",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "jax",
+     4,
+     4
+    ]
+   ]
+  },
+  {
+   "text": "Jax smiled. He said, \"Yes. I want to talk to the owner.\"",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "jax",
+     4,
+     11
+    ]
+   ]
+  },
+  {
+   "text": "Then he said, \"Oh, wait. I am the owner.\"",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "evil"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.twist": 70
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "OWNER",
+     "z": 7.4,
+     "show": "w8",
+     "color": "#ef4444",
+     "over": "jax",
+     "size": 0.75
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "jax",
+     3,
+     8
+    ]
+   ]
+  },
+  {
+   "text": "Boom. His face was on every wall.",
+   "set": "cafeteria",
+   "place": {
+    "king": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "king",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "king",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.6
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "king",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "props": [
+    {
+     "prop": "king_poster",
+     "name": "face",
+     "pos": [
+      3.6,
+      -1.2,
+      2.4
+     ],
+     "show": "w1"
+    },
+    {
+     "prop": "king_poster",
+     "name": "face",
+     "pos": [
+      -3.6,
+      -1.2,
+      2.4
+     ],
+     "show": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "JAX PIZZA",
+     "z": 7.4,
+     "show": "w5",
+     "color": "#facc15",
+     "over": "king",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.9
+    ],
+    [
+     "ui_pop",
+     "w1",
+     0.5
+    ],
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "wall": "posters pop up on the restaurant wall"
+   }
+  },
+  {
+   "text": "And my boss was wearing my hat.",
+   "set": "cafeteria",
+   "place": {
+    "boss": [
+     2.3,
+     0.6,
+     15
+    ],
+    "leo": [
+     -2.3,
+     0.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "boss",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "boss",
+     "do": "look",
+     "at": "w3",
+     "nod": 14
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w4",
+     "turn": 22
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "boss",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      2.3,
+      0.6,
+      5.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w6",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Somebody had to make Jax take it back.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     2.3,
+     0.6,
+     15
+    ],
+    "leo": [
+     -2.3,
+     0.6,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w2",
+     "turn": -25
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w4",
+     "turn": 25
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I told him, \"This isn't fair!\"",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2.4,
+     0.6,
+     -20
+    ],
+    "king": [
+     2.4,
+     0.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       30,
+       30
+      ],
+      "arms.raise": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "king",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "king",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "punch": "w6",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      -2.4,
+      0.6,
+      5.0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "text": "He said, \"Are you a customer?\" I said, \"No.\"",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2.4,
+     0.6,
+     -20
+    ],
+    "king": [
+     2.4,
+     0.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "king",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "king",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "larm.swing": 85,
+      "larm.raise": -6
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "king",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "king",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      -2.4,
+      0.6,
+      5.0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "king",
+     2,
+     5
+    ],
+    [
+     "leo",
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "text": "He said, \"Then nobody heard that.\"",
+   "set": "cafeteria",
+   "place": {
+    "king": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "king",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "king",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "king",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "punch": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "king",
+     2,
+     5
+    ]
+   ]
+  },
+  {
+   "text": "That night, I counted my tips. I had one dollar. And a button.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "tired"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w3",
+     "item": "ticket"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "az": 16,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1",
+     "z": 7.4,
+     "show": "w9",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.9
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "ding",
+     "w9",
+     0.5
+    ]
+   ],
+   "not_shown": {
+    "button": "said only, it is tiny"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "And then I got it. One dollar is one cookie. And one cookie makes you a customer.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w9",
+     "item": "cookie"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w11",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "az": 10,
+     "height": "chest"
+    },
+    {
+     "at": "w10",
+     "on": "leo",
+     "size": "close",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "CUSTOMER",
+     "z": 7.4,
+     "show": "w15",
+     "color": "#4ade80",
+     "over": "leo",
+     "size": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w15",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I bought one cookie. I held up my receipt.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie",
+     "until": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w4",
+     "item": "ticket"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 125,
+      "rarm.raise": 14
+     },
+     "keep": true,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": 14,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest",
+     "punch": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "RECEIPT",
+     "z": 7.4,
+     "show": "w7",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.65
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w7",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The whole place got quiet. Jax stopped smiling.",
+   "set": "cafeteria",
+   "place": {
+    "kai": [
+     4.4,
+     -0.4,
+     -20
+    ],
+    "king": [
+     0,
+     0.8,
+     0
+    ],
+    "boss": [
+     -4.4,
+     -0.4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "boss",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "king",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "king",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "king",
+      "boss"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "king",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "So I said, \"From now on, the workers are always right, too.\"",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "ticket"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "rarm.swing": 125,
+      "rarm.raise": 14
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WORKERS",
+     "z": 7.4,
+     "show": "w7",
+     "color": "#4ade80",
+     "over": "leo",
+     "size": 0.65
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w3",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w11",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     3,
+     11
+    ]
+   ]
+  },
+  {
+   "text": "Nobody moved. Then my boss stood up really tall.",
+   "set": "cafeteria",
+   "place": {
+    "boss": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "boss",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "boss",
+     "do": "look",
+     "at": 0,
+     "nod": 18
+    },
+    {
+     "who": "boss",
+     "do": "look",
+     "at": "w3",
+     "nod": -6
+    },
+    {
+     "who": "boss",
+     "do": "face",
+     "at": "w5",
+     "face": "angry"
+    },
+    {
+     "who": "boss",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       8,
+       8
+      ],
+      "arms.raise": [
+       14,
+       14
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "boss",
+     "size": "medium",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "boss",
+     "size": "medium",
+     "az": 10,
+     "height": "ground"
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      5.0
+     ],
+     "hide": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "He said, \"Jax, you're not the owner.\" Poof.",
+   "set": "cafeteria",
+   "place": {
+    "boss": [
+     -2.4,
+     0.6,
+     -20
+    ],
+    "king": [
+     2.4,
+     0.6,
+     20
+    ],
+    "jax": [
+     2.4,
+     0.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "boss",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "boss",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 85,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "king",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "king",
+     "do": "vanish",
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "show",
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "king",
+      "boss"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "jax",
+     "size": "medium",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "smoke_puff",
+     "name": "smoke",
+     "pos": [
+      2.4,
+      0.9,
+      5
+     ],
+     "show": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w7",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "boss",
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "text": "I put my hat back on. I looked at his receipt.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w6",
+     "item": "ticket"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w7",
+     "nod": 12,
+     "turn": 10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "az": 14,
+     "height": "chest"
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      5.0
+     ],
+     "show": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I said, \"Sorry, sir. This expired yesterday.\"",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2.4,
+     0.6,
+     -20
+    ],
+    "jax": [
+     2.4,
+     0.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "ticket"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "wink"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "jax",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      -2.4,
+      0.6,
+      5.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "EXPIRED",
+     "z": 7.4,
+     "show": "w5",
+     "color": "#ef4444",
+     "over": "jax",
+     "size": 0.65
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "text": "And I work there. So it was true.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      5.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "TRUE",
+     "z": 7.4,
+     "show": "w7",
+     "color": "#4ade80",
+     "over": "leo",
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w7",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The next day, Jax came back. He needed a job.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": 0.1,
+     "nod": 14
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": -10,
+     "height": "chest"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So we gave him a hat.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "tired"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      5.0
+     ],
+     "show": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "gave": "it pops onto his head"
+   }
+  },
+  {
+   "text": "And if everything you said came true, what would you say first?",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      0,
+      9
+     ],
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w11",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -12,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "punch": "w11"
+    }
+   ],
+   "props": [
+    {
+     "prop": "party_hat",
+     "name": "hat",
+     "scale": 0.6,
+     "pos": [
+      0,
+      0.6,
+      5.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "YOU SAY?",
+     "z": 7.0,
+     "show": "w9",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w11",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

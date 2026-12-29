@@ -9,11 +9,11 @@ make multiple parts until it loses enough engagement".
 3. literally - POSTED Dec 27, 1 PM Eastern: https://www.youtube.com/shorts/h3bOCCl48DQ
 4. crush_sign - POSTED Dec 28, 10 AM Eastern: https://www.youtube.com/shorts/NrGZLPls5Jo
 5. late_age - POSTED Dec 28, 1 PM Eastern: https://www.youtube.com/shorts/K2Tu01IMlmE
-6. battery - 7 PM Dec 28 failed (Metricool ran out of YouTube uploads for the day, not our fault); moved to Dec 29, 10 AM Eastern (new title set Dec 28; find it with getScheduledPosts)
-7. customer - DRAWING since 12:50 PM Eastern, Dec 28 (72 scenes, 2:50, tools/auto/customerplan.py)
-8. party ("huss huss huss") - 2:50, READY TO DRAW, goes first because the meme is popular now (61 scenes, tools/auto/partyplan.py; all test pictures looked at)
-9. tomorrow - 2:56, memes added, READY TO DRAW (66 scenes, tools/auto/tomorrowplan.py)
-10. fine - 2:51, memes added, READY TO DRAW (71 scenes, tools/auto/fineplan.py; all test pictures looked at)
+6. battery_short - 1:25, for Dec 29, 10 AM Eastern (check that the booked post holds the short video, not the 2:50 one)
+7. customer_short - 1:22, finished and checked, for Dec 30, 10 AM Eastern
+8. party_short - 1:23, DRAWING since 12:35 AM Eastern, Dec 29 (29 scenes, tools/auto/partyshortplan.py), for Dec 31, 10 AM Eastern
+9. tomorrow - written as 2:56: make a 60-90 second version first (like partyshortplan.py), then draw
+10. fine - written as 2:51: same
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
@@ -24,8 +24,10 @@ has "say" lines, added in the plan script with `say.apply(...)` (tools/auto/say.
 audio_tools/cast_voice.py: a livelier Adam tells the story (he is Leo), each character has their own free voice (CAST list), the
 mouth moves (`<face>_m.png`) and the caption changes colour. Aim for 10-25 short spoken lines in a story. Check: "final" 165-179 s.
 
-**Length: 2:45 to 3:00 for every video after ghosting** (user, Dec 26). Never over 3:00 (YouTube Shorts limit); aim for about 2:50,
-which is about 690-710 words with the free Adam voice. The four stories above are already that long.
+**ONE town story a day, 60 to 90 seconds each** (user, Dec 28: "yes, switch to one a day at 60-90 seconds"). One-week test from the
+first short video; then compare views and ask the user. Replaces "2 a day" and "2:45 to 3:00". About 300 words; put `"seconds":84` in the plan.
+Post at 10 AM Eastern, at least 2 hours from the user's own posts. A finished long video can be cut without drawing again:
+`python3 tools/auto/shorten.py <clip> <new clip> <beats to keep> --go`.
 
 **Memes** (user, Dec 28: "start adding popular memes into the videos, like huss huss huss"): every new story gets 3 to 5 current
 memes, written as jokes that fit the story, never pasted on top.
