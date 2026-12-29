@@ -43,7 +43,17 @@ lines, characters, pictures, sound or title. The rule, the jokes and the ending 
 YouTube can limit copies, and viewers skip them.
 What the biggest ones share (public YouTube search, Dec 29): giants (11M), love rules (9.5M), silence rules (7.3M), one-time powers (5.4M),
 a pet or item that shows how cool you are (4.4M), "the monster is scared of us" (1.6M). One huge picture in the first second, a rule you get at once.
-Search YouTube for every idea first. Themes to use next:
+Search YouTube for every idea first. The user's favourite channel for this: youtube.com/@inthistownq5v0 (Dec 29, 51 Shorts with public views, middle one 47,000):
+- Titles that start "In This Town" / "In This World": middle 105,500. Others: 33,000. (Older videos had more time, so only a hint.)
+- "Part" videos: middle 26,000, against 53,000 for the rest; one series went 71k, 15k, 16k, 19k, 33k, 10k. Only make parts of a real hit.
+- Title shape: the rule, "...", then what it did to the hero ("It Only Rains on the Rich Side... So I Climbed the Wall").
+- One hero, one thing they want, a feeling (family, being left out, growing up). Fewer random jokes about the town.
+- The channel complains about people reposting its videos. Learn from the shape only; never redo one of its stories.
+Next after giant: lost_found - "In This Town, the Lost and Found Keeps Lost PEOPLE... Nobody Came for Me". Few versions exist (biggest seen 270 views).
+Leo has sat on the shelf for years with a number tag, helps everybody else get found, then learns who has been looking for him. 60-90 s, funny first, then heart.
+Giant title: "In This Town, a Giant Is Terrified of Us... So I Asked Him Why"
+
+Themes to use next:
 - One-time power: everybody gets one, Leo wastes his by accident
 - Something that shows how cool you are, and Leo's is broken
 - Silence rule with a funny reason
