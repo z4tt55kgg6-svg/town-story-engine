@@ -12,8 +12,9 @@ make multiple parts until it loses enough engagement".
 6. battery_short - 1:25, for Dec 29, 10 AM Eastern (check that the booked post holds the short video, not the 2:50 one)
 7. customer_short - 1:22, finished and checked, for Dec 30, 10 AM Eastern
 8. party_short - 1:23, DRAWING since 12:35 AM Eastern, Dec 29 (29 scenes, tools/auto/partyshortplan.py), for Dec 31, 10 AM Eastern
-9. tomorrow - written as 2:56: make a 60-90 second version first (like partyshortplan.py), then draw
-10. fine - written as 2:51: same
+9. giant - 1:20, own story in the giant trend, scenes tested, DRAW NEXT (tools/auto/giantplan.py), for Jan 1
+10. tomorrow - written as 2:56: make a 60-90 second version first (like partyshortplan.py), then draw
+11. fine - written as 2:51: same
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
@@ -36,15 +37,21 @@ memes, written as jokes that fit the story, never pasted on top.
 - Our own voices and drawings only: never copy the original clip, its sound or its music. Skip anything rude or about real people.
 - `HS(who,[w..])` in tomorrowplan.py / fineplan.py is the "huss" arm pump, one per word.
 
-## Ideas, no script yet
-- Copy someone's homework and you turn into them (swap avatars)
-- Do nothing in a group project and you shrink
-- Leave the group chat and everybody forgets you exist
-- At 3 a.m. the town replays your most embarrassing memory on the school wall
-- Your screen time is announced out loud every night
+## New ideas: learn from the big creators, tell our own story
+(User, Dec 29: "take ideas from larger creators for future videos, this is getting stale".) Take the THEME of a hit, never its script,
+lines, characters, pictures, sound or title. The rule, the jokes and the ending must be ours, not a copy with one detail changed:
+YouTube can limit copies, and viewers skip them.
+What the biggest ones share (public YouTube search, Dec 29): giants (11M), love rules (9.5M), silence rules (7.3M), one-time powers (5.4M),
+a pet or item that shows how cool you are (4.4M), "the monster is scared of us" (1.6M). One huge picture in the first second, a rule you get at once.
+Search YouTube for every idea first. Themes to use next:
+- One-time power: everybody gets one, Leo wastes his by accident
+- Something that shows how cool you are, and Leo's is broken
+- Silence rule with a funny reason
+- A love rule (not "whoever catches you": already done by others)
+Dropped as too crowded: homework copy, group project shrink, screen time, 3 a.m. memory, narrator, undo button, secrets backpack.
 
 ## Posting
-Up to three a day, Eastern: 10 AM, 1 PM, 7 PM. Skip a slot within two hours of any post already in the planner. Never touch
+One a day, 10 AM Eastern (see the length rule above). Skip a slot within two hours of any post already in the planner. Never touch
 posts the user made. Only post a video after every scene was looked at. Never post a rushed or near-copy video to fill
 a slot (YouTube limits channels that mass-post repeated content).
 
