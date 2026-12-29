@@ -11,9 +11,9 @@ make multiple parts until it loses enough engagement".
 5. late_age - POSTED Dec 28, 1 PM Eastern: https://www.youtube.com/shorts/K2Tu01IMlmE
 6. battery - 7 PM Dec 28 failed (Metricool ran out of YouTube uploads for the day, not our fault); moved to Dec 29, 10 AM Eastern (Metricool id 491220384)
 7. customer - DRAWING since 12:50 PM Eastern, Dec 28 (72 scenes, 2:50, tools/auto/customerplan.py)
-8. tomorrow - 2:56, memes added, READY TO DRAW (66 scenes, tools/auto/tomorrowplan.py)
-9. fine - 2:51, memes added, READY TO DRAW (71 scenes, tools/auto/fineplan.py; all test pictures looked at)
-10. party ("huss huss huss") - 2:50, written and checked, test pictures being looked at (61 scenes, tools/auto/partyplan.py)
+8. party ("huss huss huss") - 2:50, READY TO DRAW, goes first because the meme is popular now (61 scenes, tools/auto/partyplan.py; all test pictures looked at)
+9. tomorrow - 2:56, memes added, READY TO DRAW (66 scenes, tools/auto/tomorrowplan.py)
+10. fine - 2:51, memes added, READY TO DRAW (71 scenes, tools/auto/fineplan.py; all test pictures looked at)
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).

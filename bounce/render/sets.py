@@ -74,6 +74,8 @@ LOOKS["hall_night"] = dict(    # same rooms after hours: lights off, moonlight t
     dof=((16.0, 1.5), (10.0, 5.0), (5.5, 8.0)),
     sun=dict(energy=0.0, elev=40.0, az=40.0, color="#9fb4ff", angle=4.0, shadow=False),
     ambient=dict(color="#5a6cc0", strength=0.9), lights=0.4, night=True)
+LOOKS["hall_party"] = dict(LOOKS["hall_night"],      # the hallway as a dance floor: pink light, faces easy to see
+    exposure=0.1, ambient=dict(color="#d3a4e4", strength=1.0), lights=0.6)
 LOOKS["room"] = dict(          # bedroom: warm lamp + window daylight
     exposure=0.3, sat=1.05, contrast=0.04, lift=(0.01, 0.0, 0.0),
     bloom=0.4, bloom_threshold=0.9, bloom_size=0.5, haze=None,
