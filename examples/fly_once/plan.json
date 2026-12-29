@@ -1,0 +1,5872 @@
+{
+ "seconds": 88,
+ "cast": {
+  "leo": "red",
+  "mom": "mom",
+  "jax": "jax",
+  "nora": "nora",
+  "tess": "tess",
+  "dex": "dex",
+  "kai": "kai",
+  "zoe": "zoe",
+  "skye": "skye",
+  "grandma": "grandma",
+  "prin": "principal"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, you can only fly once. And I wasted mine on a sandwich.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": 0,
+     "h": 9,
+     "dur": 0.5
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w5",
+     "h": 0,
+     "dur": 0.5
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w12",
+     "face": "tired"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SANDWICH",
+     "z": 7.4,
+     "show": "w13",
+     "color": "#ef4444",
+     "over": "leo",
+     "size": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "thud",
+     "w6",
+     0.8
+    ],
+    [
+     "thud",
+     "w13",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "sandwich": "the sign says it; seen next"
+   }
+  },
+  {
+   "text": "It was on a very high shelf. It was a really good sandwich.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -2.6,
+      2.8,
+      6.6
+     ],
+     "size": [
+      3.4,
+      1.4,
+      0.3
+     ],
+     "color": "#a9713f"
+    },
+    {
+     "pos": [
+      -2.6,
+      2.9,
+      6.9
+     ],
+     "size": [
+      1.4,
+      1.0,
+      0.25
+     ],
+     "color": "#e8b36b"
+    },
+    {
+     "pos": [
+      -2.6,
+      2.9,
+      7.15
+     ],
+     "size": [
+      1.5,
+      1.1,
+      0.12
+     ],
+     "color": "#4ade80"
+    },
+    {
+     "pos": [
+      -2.6,
+      2.9,
+      7.27
+     ],
+     "size": [
+      1.4,
+      1.0,
+      0.12
+     ],
+     "color": "#ef4444"
+    },
+    {
+     "pos": [
+      -2.6,
+      2.9,
+      7.39
+     ],
+     "size": [
+      1.4,
+      1.0,
+      0.3
+     ],
+     "color": "#e8b36b"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Everybody else saved theirs. Jax flew over the school, upside down. Plus one thousand aura.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       80,
+       80
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "at": "w4",
+     "h": 7,
+     "dur": 0.4
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "at": "w9",
+     "h": 0,
+     "dur": 0.35
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w11",
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w11",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "jax",
+     "size": "medium",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "+1000 AURA",
+     "z": 7.4,
+     "show": "w12",
+     "color": "#4ade80",
+     "over": "jax",
+     "size": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.9
+    ],
+    [
+     "sparkle",
+     "w12",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "upside": "said as a joke"
+   }
+  },
+  {
+   "text": "My mom used hers to skip traffic.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mom",
+     "do": "fly",
+     "at": "w2",
+     "h": 6,
+     "dur": 0.4
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "traffic": "she flies away over the driveway"
+   }
+  },
+  {
+   "text": "But my grandma never used hers. And she's ninety-one.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w5",
+     "on": "grandma",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "91",
+     "z": 7.4,
+     "show": "w8",
+     "color": "#facc15",
+     "over": "grandma",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I asked, \"What are you saving it for?\" She said, \"Something good.\"",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     2.3,
+     3.4,
+     -20
+    ],
+    "grandma": [
+     -2.3,
+     3.4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w10",
+     "face": "wink"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "grandma"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "grandma",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     2,
+     7
+    ],
+    [
+     "grandma",
+     10,
+     11
+    ]
+   ]
+  },
+  {
+   "text": "But I wanted to fly again. So I locked in. I bought sixty-seven balloons.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w10",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w10",
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [],
+   "signs": [
+    {
+     "text": "LOCKED IN",
+     "z": 7.4,
+     "show": "w8",
+     "color": "#ef4444",
+     "over": "leo",
+     "hide": "w10",
+     "size": 0.42
+    },
+    {
+     "text": "67",
+     "z": 7.4,
+     "show": "w12",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.8
+    ],
+    [
+     "ding",
+     "w12",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "fly": "he plans it; he flies in the next scene",
+    "balloons": "seen in the next scene"
+   }
+  },
+  {
+   "text": "And it worked. It worked way too well.",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 176,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "az": 0,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "flying": {
+    "leo": 10
+   },
+   "props": [
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      2.01,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -2.9499999999999997,
+      2.01,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#b8d4e8"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      2.31,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      3.75,
+      2.31,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#d9e8b8"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.61,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -1.7500000000000002,
+      3.61,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0c4d0"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.81,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      2.85,
+      3.81,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0e0a0"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      3.21,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -4.95,
+      3.21,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      3.4099999999999997,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      5.95,
+      3.4099999999999997,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      0.0,
+      -0.6,
+      17.0
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#ef4444"
+    },
+    {
+     "pos": [
+      1.5,
+      -0.39999999999999997,
+      17.5
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#facc15"
+    },
+    {
+     "pos": [
+      3.0,
+      -0.6,
+      17.1
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#3b82f6"
+    },
+    {
+     "pos": [
+      0.7,
+      -0.8999999999999999,
+      18.7
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#22c55e"
+    },
+    {
+     "pos": [
+      2.3,
+      -0.8,
+      18.8
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#ec4899"
+    },
+    {
+     "pos": [
+      1.5,
+      -1.0,
+      20.0
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#a855f7"
+    },
+    {
+     "pos": [
+      1.08,
+      -0.5,
+      14.8
+     ],
+     "size": [
+      0.07,
+      0.07,
+      2.4
+     ],
+     "color": "#e5e7eb"
+    },
+    {
+     "pos": [
+      1.5,
+      -0.5,
+      14.8
+     ],
+     "size": [
+      0.07,
+      0.07,
+      2.4
+     ],
+     "color": "#e5e7eb"
+    },
+    {
+     "pos": [
+      1.92,
+      -0.5,
+      14.8
+     ],
+     "size": [
+      0.07,
+      0.07,
+      2.4
+     ],
+     "color": "#e5e7eb"
+    },
+    {
+     "pos": [
+      -7,
+      -5,
+      15
+     ],
+     "size": [
+      4.2,
+      2.0,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -6.5,
+      -5,
+      16.2
+     ],
+     "size": [
+      2.3,
+      1.7,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      7.5,
+      -7,
+      11.5
+     ],
+     "size": [
+      5.04,
+      2.4,
+      1.56
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      8.1,
+      -7,
+      12.94
+     ],
+     "size": [
+      2.76,
+      2.04,
+      1.2
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -8,
+      -8,
+      7
+     ],
+     "size": [
+      5.460000000000001,
+      2.6,
+      1.6900000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -7.35,
+      -8,
+      8.56
+     ],
+     "size": [
+      2.9899999999999998,
+      2.21,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.5,
+      -9,
+      18
+     ],
+     "size": [
+      3.7800000000000002,
+      1.8,
+      1.1700000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.95,
+      -9,
+      19.08
+     ],
+     "size": [
+      2.07,
+      1.53,
+      0.9
+     ],
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "rise",
+     "w5",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I went past the school. I went past the birds. One bird said, \"You're so cooked.\"",
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 176,
+      "rarm.raise": -4,
+      "larm.raise": 50
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "turn": 30,
+     "nod": 14
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w10",
+     "turn": -35
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w9",
+     "on": "prop:birds",
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "leo": 31
+   },
+   "props": [
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      2.01,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -2.9499999999999997,
+      2.01,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#b8d4e8"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      2.31,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      3.75,
+      2.31,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#d9e8b8"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.61,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -1.7500000000000002,
+      3.61,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0c4d0"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.81,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      2.85,
+      3.81,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0e0a0"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      3.21,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -4.95,
+      3.21,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      3.4099999999999997,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      5.95,
+      3.4099999999999997,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      0.0,
+      -0.6,
+      38.0
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#ef4444"
+    },
+    {
+     "pos": [
+      1.5,
+      -0.39999999999999997,
+      38.5
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#facc15"
+    },
+    {
+     "pos": [
+      3.0,
+      -0.6,
+      38.1
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#3b82f6"
+    },
+    {
+     "pos": [
+      0.7,
+      -0.8999999999999999,
+      39.7
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#22c55e"
+    },
+    {
+     "pos": [
+      2.3,
+      -0.8,
+      39.8
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#ec4899"
+    },
+    {
+     "pos": [
+      1.5,
+      -1.0,
+      41.0
+     ],
+     "size": [
+      1.35,
+      1.2,
+      1.5
+     ],
+     "color": "#a855f7"
+    },
+    {
+     "pos": [
+      1.08,
+      -0.5,
+      35.8
+     ],
+     "size": [
+      0.07,
+      0.07,
+      2.4
+     ],
+     "color": "#e5e7eb"
+    },
+    {
+     "pos": [
+      1.5,
+      -0.5,
+      35.8
+     ],
+     "size": [
+      0.07,
+      0.07,
+      2.4
+     ],
+     "color": "#e5e7eb"
+    },
+    {
+     "pos": [
+      1.92,
+      -0.5,
+      35.8
+     ],
+     "size": [
+      0.07,
+      0.07,
+      2.4
+     ],
+     "color": "#e5e7eb"
+    },
+    {
+     "pos": [
+      -7,
+      -5,
+      36
+     ],
+     "size": [
+      4.2,
+      2.0,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -6.5,
+      -5,
+      37.2
+     ],
+     "size": [
+      2.3,
+      1.7,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      7.5,
+      -7,
+      32.5
+     ],
+     "size": [
+      5.04,
+      2.4,
+      1.56
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      8.1,
+      -7,
+      33.94
+     ],
+     "size": [
+      2.76,
+      2.04,
+      1.2
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -8,
+      -8,
+      28
+     ],
+     "size": [
+      5.460000000000001,
+      2.6,
+      1.6900000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -7.35,
+      -8,
+      29.56
+     ],
+     "size": [
+      2.9899999999999998,
+      2.21,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.5,
+      -9,
+      39
+     ],
+     "size": [
+      3.7800000000000002,
+      1.8,
+      1.1700000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.95,
+      -9,
+      40.08
+     ],
+     "size": [
+      2.07,
+      1.53,
+      0.9
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "prop": "penguin",
+     "name": "birds",
+     "scale": 1.2,
+     "pos": [
+      -3.2,
+      -0.2,
+      34.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "thud",
+     "w15",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "school": "far below the clouds"
+   },
+   "say": [
+    [
+     "leo",
+     13,
+     15,
+     "kai"
+    ]
+   ]
+  },
+  {
+   "text": "I yelled, \"Help!\" The whole town looked up. But nobody had a fly left.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     4.8,
+     1,
+     -8
+    ],
+    "prin": [
+     0,
+     1,
+     0
+    ],
+    "zoe": [
+     -4.8,
+     1,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": "w3",
+     "nod": -26
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w8",
+     "face": "worried"
+    },
+    {
+     "who": "prin",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "prin",
+     "do": "look",
+     "at": "w3",
+     "nod": -26
+    },
+    {
+     "who": "prin",
+     "do": "face",
+     "at": "w8",
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": "w3",
+     "nod": -26
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w8",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "prin",
+      "zoe"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "prin",
+     "size": "medium",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 LEFT",
+     "z": 7.4,
+     "show": "w11",
+     "color": "#ef4444",
+     "over": "prin",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.6
+    ],
+    [
+     "thud",
+     "w11",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "fly": "nobody can fly any more"
+   },
+   "say": [
+    [
+     "kai",
+     2,
+     2,
+     "leo"
+    ]
+   ]
+  },
+  {
+   "text": "Nobody except one. \"Huss. Huss. Huss.\"",
+   "set": "school_front",
+   "place": {
+    "grandma": [
+     7,
+     1,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "grandma",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -6,
+      1
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "az": -48,
+     "height": "chest",
+     "follow": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "HUSS",
+     "z": 7.4,
+     "show": "w3",
+     "color": "#facc15",
+     "over": "grandma",
+     "size": 0.5,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "thud",
+     "w3",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "grandma",
+     3,
+     5
+    ]
+   ]
+  },
+  {
+   "text": "My grandma was running. And then, she wasn't.",
+   "set": "school_front",
+   "place": {
+    "grandma": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "larm.swing": -60
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "fly",
+     "at": "w5",
+     "h": 22,
+     "dur": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1
+     },
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     1.0
+    ],
+    [
+     "thud",
+     "w5",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "running": "running pose, then she takes off"
+   }
+  },
+  {
+   "text": "She came through the clouds like a rocket. She lost both slippers.",
+   "set": "baseplate",
+   "place": {
+    "grandma": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "fly",
+     "at": 0,
+     "h": 31,
+     "dur": 0.7
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "at": "w9",
+     "nod": 16
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w11",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "wide",
+     "az": -8,
+     "height": "chest",
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "grandma",
+     "size": "medium",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "flying": {
+    "grandma": 26
+   },
+   "props": [
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      2.01,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -2.9499999999999997,
+      2.01,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#b8d4e8"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      2.31,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      3.75,
+      2.31,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#d9e8b8"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.61,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -1.7500000000000002,
+      3.61,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0c4d0"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.81,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      2.85,
+      3.81,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0e0a0"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      3.21,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -4.95,
+      3.21,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      3.4099999999999997,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      5.95,
+      3.4099999999999997,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -7,
+      -5,
+      36
+     ],
+     "size": [
+      4.2,
+      2.0,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -6.5,
+      -5,
+      37.2
+     ],
+     "size": [
+      2.3,
+      1.7,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      7.5,
+      -7,
+      32.5
+     ],
+     "size": [
+      5.04,
+      2.4,
+      1.56
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      8.1,
+      -7,
+      33.94
+     ],
+     "size": [
+      2.76,
+      2.04,
+      1.2
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -8,
+      -8,
+      28
+     ],
+     "size": [
+      5.460000000000001,
+      2.6,
+      1.6900000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -7.35,
+      -8,
+      29.56
+     ],
+     "size": [
+      2.9899999999999998,
+      2.21,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.5,
+      -9,
+      39
+     ],
+     "size": [
+      3.7800000000000002,
+      1.8,
+      1.1700000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.95,
+      -9,
+      40.08
+     ],
+     "size": [
+      2.07,
+      1.53,
+      0.9
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "prop": "sneaker",
+     "name": "shoe_a",
+     "pos": [
+      1.6,
+      0.6,
+      30
+     ],
+     "path": [
+      [
+       "w8",
+       1.6,
+       0.6,
+       0,
+       31.5,
+       0
+      ],
+      [
+       "w11",
+       2.4,
+       0.8,
+       160,
+       22,
+       200
+      ]
+     ]
+    },
+    {
+     "prop": "sneaker",
+     "name": "shoe_b",
+     "pos": [
+      -1.6,
+      0.6,
+      30
+     ],
+     "path": [
+      [
+       "w9",
+       -1.6,
+       0.6,
+       0,
+       31.5,
+       0
+      ],
+      [
+       "w11",
+       -2.6,
+       0.8,
+       200,
+       22,
+       240
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "boing",
+     "w10",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "slippers": "two shoes drop past her"
+   }
+  },
+  {
+   "text": "She grabbed my hand. She said, \"I found something good.\"",
+   "set": "baseplate",
+   "place": {
+    "grandma": [
+     2.7,
+     -0.6,
+     -15
+    ],
+    "leo": [
+     -2.7,
+     -0.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 70
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.raise": 70
+     },
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "grandma",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "grandma": 31,
+    "leo": 31
+   },
+   "props": [
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      2.01,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -2.9499999999999997,
+      2.01,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#b8d4e8"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      2.31,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      3.75,
+      2.31,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#d9e8b8"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.61,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -1.7500000000000002,
+      3.61,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0c4d0"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.81,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      2.85,
+      3.81,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0e0a0"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      3.21,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -4.95,
+      3.21,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      3.4099999999999997,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      5.95,
+      3.4099999999999997,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -7,
+      -5,
+      36
+     ],
+     "size": [
+      4.2,
+      2.0,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -6.5,
+      -5,
+      37.2
+     ],
+     "size": [
+      2.3,
+      1.7,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      7.5,
+      -7,
+      32.5
+     ],
+     "size": [
+      5.04,
+      2.4,
+      1.56
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      8.1,
+      -7,
+      33.94
+     ],
+     "size": [
+      2.76,
+      2.04,
+      1.2
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -8,
+      -8,
+      28
+     ],
+     "size": [
+      5.460000000000001,
+      2.6,
+      1.6900000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -7.35,
+      -8,
+      29.56
+     ],
+     "size": [
+      2.9899999999999998,
+      2.21,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.5,
+      -9,
+      39
+     ],
+     "size": [
+      3.7800000000000002,
+      1.8,
+      1.1700000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.95,
+      -9,
+      40.08
+     ],
+     "size": [
+      2.07,
+      1.53,
+      0.9
+     ],
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.7
+    ],
+    [
+     "sparkle",
+     "w8",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "grandma",
+     6,
+     9
+    ]
+   ]
+  },
+  {
+   "text": "I said, \"But you only get one.\" She said, \"I know.\"",
+   "set": "baseplate",
+   "place": {
+    "grandma": [
+     2.7,
+     -0.6,
+     -15
+    ],
+    "leo": [
+     -2.7,
+     -0.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "larm.raise": 70
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.raise": 70
+     },
+     "keep": true,
+     "face": "teary"
+    },
+    {
+     "who": "grandma",
+     "do": "nod",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "grandma": 31,
+    "leo": 31
+   },
+   "props": [
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      2.01,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -2.9499999999999997,
+      2.01,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#b8d4e8"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      2.31,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      3.75,
+      2.31,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#d9e8b8"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.61,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -1.7500000000000002,
+      3.61,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0c4d0"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.81,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      2.85,
+      3.81,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0e0a0"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      3.21,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -4.95,
+      3.21,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      3.4099999999999997,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      5.95,
+      3.4099999999999997,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -7,
+      -5,
+      36
+     ],
+     "size": [
+      4.2,
+      2.0,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -6.5,
+      -5,
+      37.2
+     ],
+     "size": [
+      2.3,
+      1.7,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      7.5,
+      -7,
+      32.5
+     ],
+     "size": [
+      5.04,
+      2.4,
+      1.56
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      8.1,
+      -7,
+      33.94
+     ],
+     "size": [
+      2.76,
+      2.04,
+      1.2
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -8,
+      -8,
+      28
+     ],
+     "size": [
+      5.460000000000001,
+      2.6,
+      1.6900000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -7.35,
+      -8,
+      29.56
+     ],
+     "size": [
+      2.9899999999999998,
+      2.21,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.5,
+      -9,
+      39
+     ],
+     "size": [
+      3.7800000000000002,
+      1.8,
+      1.1700000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.95,
+      -9,
+      40.08
+     ],
+     "size": [
+      2.07,
+      1.53,
+      0.9
+     ],
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     2,
+     6
+    ],
+    [
+     "grandma",
+     9,
+     10
+    ]
+   ]
+  },
+  {
+   "text": "We flew over the whole town. She laughed the entire way.",
+   "set": "baseplate",
+   "place": {
+    "grandma": [
+     2.7,
+     -0.6,
+     -8
+    ],
+    "leo": [
+     -2.7,
+     -0.6,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       80,
+       80
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       80,
+       80
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "grandma": 31,
+    "leo": 31
+   },
+   "props": [
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      2.01,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -2.9499999999999997,
+      2.01,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#b8d4e8"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      2.31,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      3.75,
+      2.31,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#d9e8b8"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.61,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -1.7500000000000002,
+      3.61,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0c4d0"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.81,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      2.85,
+      3.81,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0e0a0"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      3.21,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -4.95,
+      3.21,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      3.4099999999999997,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      5.95,
+      3.4099999999999997,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -7,
+      -5,
+      36
+     ],
+     "size": [
+      4.2,
+      2.0,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -6.5,
+      -5,
+      37.2
+     ],
+     "size": [
+      2.3,
+      1.7,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      7.5,
+      -7,
+      32.5
+     ],
+     "size": [
+      5.04,
+      2.4,
+      1.56
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      8.1,
+      -7,
+      33.94
+     ],
+     "size": [
+      2.76,
+      2.04,
+      1.2
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -8,
+      -8,
+      28
+     ],
+     "size": [
+      5.460000000000001,
+      2.6,
+      1.6900000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -7.35,
+      -8,
+      29.56
+     ],
+     "size": [
+      2.9899999999999998,
+      2.21,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.5,
+      -9,
+      39
+     ],
+     "size": [
+      3.7800000000000002,
+      1.8,
+      1.1700000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.95,
+      -9,
+      40.08
+     ],
+     "size": [
+      2.07,
+      1.53,
+      0.9
+     ],
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I said, \"Grandma, how do we land?\" She said, \"No idea.\"",
+   "set": "baseplate",
+   "place": {
+    "grandma": [
+     2.7,
+     -0.6,
+     -15
+    ],
+    "leo": [
+     -2.7,
+     -0.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w10",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w8",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "grandma": 31,
+    "leo": 31
+   },
+   "props": [
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      1.4,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -3.4,
+      2.01,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -2.9499999999999997,
+      2.01,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#b8d4e8"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      1.7,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      3.3,
+      2.31,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      3.75,
+      2.31,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#d9e8b8"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.0,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -2.2,
+      3.61,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -1.7500000000000002,
+      3.61,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0c4d0"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.2,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      2.4,
+      3.81,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      2.85,
+      3.81,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#f0e0a0"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      2.6,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      -5.4,
+      3.21,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      -4.95,
+      3.21,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      0
+     ],
+     "size": [
+      1.5,
+      1.2,
+      1.0
+     ],
+     "color": "#e8c9a0"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.0
+     ],
+     "size": [
+      1.7,
+      1.4,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      2.8,
+      1.25
+     ],
+     "size": [
+      1.1,
+      1.0,
+      0.25
+     ],
+     "color": "#8b3a3a"
+    },
+    {
+     "pos": [
+      5.5,
+      3.4099999999999997,
+      0.0
+     ],
+     "size": [
+      0.3,
+      0.05,
+      0.55
+     ],
+     "color": "#5b3a21"
+    },
+    {
+     "pos": [
+      5.95,
+      3.4099999999999997,
+      0.45
+     ],
+     "size": [
+      0.28,
+      0.05,
+      0.28
+     ],
+     "color": "#fde68a"
+    },
+    {
+     "pos": [
+      -7,
+      -5,
+      36
+     ],
+     "size": [
+      4.2,
+      2.0,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -6.5,
+      -5,
+      37.2
+     ],
+     "size": [
+      2.3,
+      1.7,
+      1.0
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      7.5,
+      -7,
+      32.5
+     ],
+     "size": [
+      5.04,
+      2.4,
+      1.56
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      8.1,
+      -7,
+      33.94
+     ],
+     "size": [
+      2.76,
+      2.04,
+      1.2
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -8,
+      -8,
+      28
+     ],
+     "size": [
+      5.460000000000001,
+      2.6,
+      1.6900000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      -7.35,
+      -8,
+      29.56
+     ],
+     "size": [
+      2.9899999999999998,
+      2.21,
+      1.3
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.5,
+      -9,
+      39
+     ],
+     "size": [
+      3.7800000000000002,
+      1.8,
+      1.1700000000000002
+     ],
+     "color": "#ffffff"
+    },
+    {
+     "pos": [
+      5.95,
+      -9,
+      40.08
+     ],
+     "size": [
+      2.07,
+      1.53,
+      0.9
+     ],
+     "color": "#ffffff"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w10",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     3,
+     7
+    ],
+    [
+     "grandma",
+     10,
+     11
+    ]
+   ]
+  },
+  {
+   "text": "We landed in the lake.",
+   "set": "school_front",
+   "place": {
+    "grandma": [
+     2.3,
+     1,
+     -10
+    ],
+    "leo": [
+     -2.3,
+     1,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "grandma",
+     "do": "sink",
+     "at": 0.02,
+     "to": 2.4,
+     "dur": 0.1
+    },
+    {
+     "who": "leo",
+     "do": "sink",
+     "at": 0.02,
+     "to": 2.4,
+     "dur": 0.1
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      0,
+      2.0,
+      0
+     ],
+     "size": [
+      30,
+      9,
+      1.6
+     ],
+     "color": "#38bdf8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SPLASH",
+     "pos": [
+      0,
+      -3.4,
+      7.4
+     ],
+     "size": 0.6,
+     "show": 0.1,
+     "color": "#60a5fa"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.1,
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "landed": "they drop into the water"
+   }
+  },
+  {
+   "text": "Ninety-one years, she saved it. And she spent it on me.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     2.1,
+     3.4,
+     -15
+    ],
+    "leo": [
+     -2.1,
+     3.4,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "love"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "turn": 30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I made her a sandwich. It was a really good sandwich.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     2.1,
+     3.4,
+     -15
+    ],
+    "leo": [
+     -2.1,
+     3.4,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.raise": [
+       32,
+       32
+      ],
+      "arms.twist": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "grandma",
+     "do": "nod",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      2.4,
+      1.6,
+      2.6
+     ],
+     "color": "#a9713f"
+    },
+    {
+     "pos": [
+      0,
+      4.6,
+      2.6
+     ],
+     "size": [
+      1.3,
+      0.9,
+      0.22
+     ],
+     "color": "#e8b36b"
+    },
+    {
+     "pos": [
+      0,
+      4.6,
+      2.82
+     ],
+     "size": [
+      1.4,
+      1.0,
+      0.1
+     ],
+     "color": "#4ade80"
+    },
+    {
+     "pos": [
+      0,
+      4.6,
+      2.92
+     ],
+     "size": [
+      1.3,
+      0.9,
+      0.1
+     ],
+     "color": "#ef4444"
+    },
+    {
+     "pos": [
+      0,
+      4.6,
+      3.02
+     ],
+     "size": [
+      1.3,
+      0.9,
+      0.28
+     ],
+     "color": "#e8b36b"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So if you could only fly once, where would you go?",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      9
+     ],
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "az": 6,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WHERE?",
+     "z": 7.4,
+     "show": "w7",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "fly": "a question to the viewer"
+   }
+  }
+ ]
+}

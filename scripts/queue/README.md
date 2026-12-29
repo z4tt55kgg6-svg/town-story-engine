@@ -13,8 +13,10 @@ make multiple parts until it loses enough engagement".
 7. customer_short - 1:22, finished and checked, for Dec 30, 10 AM Eastern
 8. party_short - 1:19 with the quick "husshusshuss" (clip party_quick), BOOKED for Dec 31, 10 AM Eastern
 9. giant - 1:19 with the quick "husshusshuss" (clip giant_quick), BOOKED for Jan 1, 10 AM Eastern
-   lost_found - 1:04, scenes tested, DRAWING since Dec 29, 11:30 AM Eastern (tools/auto/lostplan.py), for Jan 2, 10 AM Eastern
+   lost_found - 1:04, finished and checked, BOOKED for Jan 2, 10 AM Eastern
    Title: In This Town, the Lost and Found Keeps Lost PEOPLE… Nobody Came for Me
+   fly_once - 1:01, scenes tested, DRAWING since Dec 29, 5 PM Eastern (tools/auto/flyplan.py), for Jan 3, 10 AM Eastern
+   Title: In This Town, You Can Only Fly ONCE… Grandma Saved Hers for 91 Years
 10. tomorrow - written as 2:56: make a 60-90 second version first (like partyshortplan.py), then draw
 11. fine - written as 2:51: same
 
