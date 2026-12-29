@@ -11,8 +11,9 @@ make multiple parts until it loses enough engagement".
 5. late_age - POSTED Dec 28, 1 PM Eastern: https://www.youtube.com/shorts/K2Tu01IMlmE
 6. battery_short - 1:25, for Dec 29, 10 AM Eastern (check that the booked post holds the short video, not the 2:50 one)
 7. customer_short - 1:22, finished and checked, for Dec 30, 10 AM Eastern
-8. party_short - 1:23, DRAWING since 12:35 AM Eastern, Dec 29 (29 scenes, tools/auto/partyshortplan.py), for Dec 31, 10 AM Eastern
-9. giant - 1:20, own story in the giant trend, scenes tested, DRAW NEXT (tools/auto/giantplan.py), for Jan 1
+8. party_short - 1:23, finished and checked, BOOKED for Dec 31, 10 AM Eastern
+9. giant - 1:20, finished and checked, BOOKED for Jan 1, 10 AM Eastern
+   (lost_found, below, is next: write it, voice it, test the scenes, then draw it for Jan 2)
 10. tomorrow - written as 2:56: make a 60-90 second version first (like partyshortplan.py), then draw
 11. fine - written as 2:51: same
 
@@ -50,6 +51,7 @@ Search YouTube for every idea first. The user's favourite channel for this: yout
 - One hero, one thing they want, a feeling (family, being left out, growing up). Fewer random jokes about the town.
 - The channel complains about people reposting its videos. Learn from the shape only; never redo one of its stories.
 Next after giant: lost_found - "In This Town, the Lost and Found Keeps Lost PEOPLE... Nobody Came for Me". Few versions exist (biggest seen 270 views).
+The channel already has the user's own "The LOST and Found Eats Kids", so this one must feel different: warm, not scary.
 Leo has sat on the shelf for years with a number tag, helps everybody else get found, then learns who has been looking for him. 60-90 s, funny first, then heart.
 Giant title: "In This Town, a Giant Is Terrified of Us... So I Asked Him Why"
 
