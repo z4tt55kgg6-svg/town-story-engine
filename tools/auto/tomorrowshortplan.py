@@ -1,4 +1,5 @@
-"""The 60-90 second version of tomorrowplan.py: only the best beats, in the same order."""
+"""The 60-90 second version of tomorrowplan.py: only the best beats, in the same order.
+"Mia was right." (scene 25) is cut out of the finished video, video frames 1659-1683, because Mia is not in this version."""
 import os
 S0=os.path.dirname(os.path.abspath(__file__))+'/'
 exec(open(S0+'tomorrowplan.py').read().split('\nsay.apply(')[0])

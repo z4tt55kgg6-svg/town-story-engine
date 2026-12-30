@@ -4,13 +4,19 @@ The user asked: "start working on as many topics as possible and schedule them, 
 make multiple parts until it loses enough engagement".
 
 ## Order (one is drawn at a time: the computer can only draw one video in about 4-7 hours)
+**POSTING PROBLEM (found Dec 30, 11 AM Eastern).** Metricool Free now publishes only 4 YouTube videos a month ("temporarily"). Everything
+still booked for December will probably fail, and in January the user's own posts and ours share the same 4. The user was asked to choose:
+post them in YouTube Studio themselves (files + titles in /home/user/videos_to_post) or pay for a bigger Metricool plan. Until they answer:
+draw NO new videos (8 are waiting), do not retry failed posts, never touch the user's own posts. When they post one themselves, take our
+booking for that video out of Metricool so it does not go up twice.
+
 1. never_yawn - POSTED Dec 26, 3:40 PM Eastern: https://www.youtube.com/shorts/MpEGUNvEUMQ (no_mirrors posted Dec 26, noon: https://www.youtube.com/shorts/-sSd6cKeOaQ)
 2. ghosting - POSTED Dec 27, 10 AM Eastern: https://www.youtube.com/shorts/zUR1pGxL72o
 3. literally - POSTED Dec 27, 1 PM Eastern: https://www.youtube.com/shorts/h3bOCCl48DQ
 4. crush_sign - POSTED Dec 28, 10 AM Eastern: https://www.youtube.com/shorts/NrGZLPls5Jo
 5. late_age - POSTED Dec 28, 1 PM Eastern: https://www.youtube.com/shorts/K2Tu01IMlmE
 6. battery_short - 1:25, POSTED Dec 29: https://www.youtube.com/shorts/GLv6ieNjL_8
-7. customer_short - 1:22, finished and checked, for Dec 30, 10 AM Eastern
+7. customer_short - 1:22, finished and checked. NOT POSTED on Dec 30: Metricool error (see POSTING PROBLEM)
 8. party_short - 1:19 with the quick "husshusshuss" (clip party_quick), BOOKED for Dec 31, 10 AM Eastern
 9. giant - 1:19 with the quick "husshusshuss" (clip giant_quick), BOOKED for Jan 1, 10 AM Eastern
    lost_found - 1:04, finished and checked, BOOKED for Jan 2, 10 AM Eastern
@@ -21,7 +27,8 @@ make multiple parts until it loses enough engagement".
    Title: In This Town, "I Love You" Is BANNED… So Mom Keeps Asking If I Ate
    lonely_wind - 1:03, finished and checked, BOOKED for Jan 5, 10 AM Eastern (tools/auto/windplan.py)
    Title: In This Town, the Wind Takes Anyone Who's ALONE… and I Had Zero Friends
-10. tomorrow_short - 1:27, scenes tested, DRAWING since Dec 30, about 4:45 AM Eastern (tools/auto/tomorrowshortplan.py), for Jan 6, 10 AM Eastern
+10. tomorrow_short - 1:26 ("Mia was right." snipped out), finished and checked, BOOKED for Jan 6, 10 AM Eastern
+   Upload finished videos with tools/auto/upload.sh <file> <name.mp4> (it stops when something is wrong)
    Title: In This Town, NEVER Say "I'll Do It Tomorrow"… Tomorrow Is a Person
 11. fine - written as 2:51: same
 
