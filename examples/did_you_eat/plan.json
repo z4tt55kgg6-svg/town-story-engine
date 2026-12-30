@@ -1,0 +1,2261 @@
+{
+ "seconds": 88,
+ "cast": {
+  "leo": "red",
+  "mom": "mom",
+  "jax": "jax",
+  "nora": "nora",
+  "dex": "dex",
+  "kai": "kai",
+  "zoe": "zoe",
+  "grandma": "grandma"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, nobody is allowed to say, \"I love you.\" And my mom never even tried.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     2.2,
+     3.4,
+     -18
+    ],
+    "leo": [
+     -2.2,
+     3.4,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "jump",
+     "at": 0,
+     "height": 4
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0.6,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w11",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w12",
+     "nod": 16
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "BANNED",
+     "pos": [
+      0,
+      2.4,
+      7.4
+     ],
+     "size": 0.6,
+     "show": 0.05,
+     "color": "#ef4444",
+     "hide": "w11"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.9
+    ],
+    [
+     "thud",
+     "w14",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "If you say it, a siren goes off, and you lose your voice for a year.",
+   "set": "school_front",
+   "place": {
+    "dex": [
+     -1.2,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w10",
+     "face": "pain"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w10",
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -25,
+       -25
+      ]
+     },
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0.7,
+      "y": 1
+     },
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "dex",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      2.9,
+      0.2,
+      0
+     ],
+     "size": [
+      0.4,
+      0.4,
+      4.6
+     ],
+     "color": "#475569"
+    },
+    {
+     "pos": [
+      2.9,
+      0.2,
+      4.6
+     ],
+     "size": [
+      1.6,
+      1.2,
+      0.4
+     ],
+     "color": "#1f2937"
+    },
+    {
+     "pos": [
+      2.9,
+      0.2,
+      5.0
+     ],
+     "size": [
+      1.1,
+      0.9,
+      1.0
+     ],
+     "color": "#ef4444"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 YEAR",
+     "z": 7.4,
+     "show": "w15",
+     "color": "#ef4444",
+     "over": "dex",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.9
+    ],
+    [
+     "thud",
+     "w10",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "voice": "he covers his mouth"
+   }
+  },
+  {
+   "text": "Jax said it to a pizza. Minus one thousand aura.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "jax",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-1000 AURA",
+     "z": 7.4,
+     "show": "w8",
+     "color": "#ef4444",
+     "over": "jax",
+     "size": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.5
+    ],
+    [
+     "thud",
+     "w6",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So nobody says it. Everybody just acts normal.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     4.8,
+     1,
+     -8
+    ],
+    "zoe": [
+     0,
+     1,
+     0
+    ],
+    "nora": [
+     -4.8,
+     1,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "at": "w4",
+     "turn": 30
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w4",
+     "turn": -30
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "zoe",
+      "nora"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w6",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But my mom got weird. Every day, she asked me, \"Did you eat?\"",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     2.2,
+     3.4,
+     -18
+    ],
+    "leo": [
+     -2.2,
+     3.4,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w9",
+     "xy": [
+      0,
+      9
+     ],
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "mom",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "eat": "a question"
+   },
+   "say": [
+    [
+     "mom",
+     10,
+     12
+    ]
+   ]
+  },
+  {
+   "text": "I said, \"Yes.\" She said, \"Eat again.\"",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     2.2,
+     3.4,
+     -18
+    ],
+    "leo": [
+     -2.2,
+     3.4,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": "w3",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 88,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "wide",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "eat": "she holds out more pizza"
+   },
+   "say": [
+    [
+     "leo",
+     2,
+     2
+    ],
+    [
+     "mom",
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "text": "Every morning, she said, \"Take a jacket.\" It was summer.",
+   "set": "school_front",
+   "place": {
+    "mom": [
+     2.2,
+     1,
+     -15
+    ],
+    "leo": [
+     -2.2,
+     1,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       75,
+       75
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "tired"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      1.6,
+      2.5,
+      1.0
+     ],
+     "size": [
+      1.7,
+      0.7,
+      2.0
+     ],
+     "color": "#2563eb"
+    },
+    {
+     "pos": [
+      0.5,
+      2.5,
+      1.5
+     ],
+     "size": [
+      0.6,
+      0.6,
+      1.5
+     ],
+     "color": "#1d4ed8"
+    },
+    {
+     "pos": [
+      2.7,
+      2.5,
+      1.5
+     ],
+     "size": [
+      0.6,
+      0.6,
+      1.5
+     ],
+     "color": "#1d4ed8"
+    },
+    {
+     "pos": [
+      1.6,
+      2.86,
+      1.05
+     ],
+     "size": [
+      0.1,
+      0.05,
+      1.9
+     ],
+     "color": "#f8fafc"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SUMMER",
+     "z": 7.4,
+     "show": "w8",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "mom",
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "text": "Every night, she said, \"Text me when you get there.\" I was going to the kitchen.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     2.2,
+     3.4,
+     -18
+    ],
+    "leo": [
+     -2.2,
+     3.4,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w9",
+     "item": "phone"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w9",
+     "pose": {
+      "rarm.swing": 70
+     },
+     "keep": true,
+     "face": "tired"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "4 STEPS",
+     "z": 7.4,
+     "show": "w13",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w13",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "text": "he holds his phone"
+   },
+   "say": [
+    [
+     "mom",
+     4,
+     9
+    ]
+   ]
+  },
+  {
+   "text": "Then one day, she asked if I ate sixty-seven times.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     2.2,
+     3.4,
+     -18
+    ],
+    "leo": [
+     -2.2,
+     3.4,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "tired"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "arms.raise": [
+       -35,
+       -35
+      ]
+     },
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "67",
+     "z": 7.4,
+     "show": "w8",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w8",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "ate": "she asks again"
+   }
+  },
+  {
+   "text": "So I crashed out. I yelled, \"You never say anything nice to me!\"",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     2.2,
+     3.4,
+     -18
+    ],
+    "leo": [
+     -2.2,
+     3.4,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "arms.raise": [
+       28,
+       28
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w10",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "CRASH OUT",
+     "z": 7.4,
+     "show": "w2",
+     "color": "#ef4444",
+     "over": "leo",
+     "hide": "w5",
+     "size": 0.42
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.8
+    ],
+    [
+     "whoosh",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "leo",
+     6,
+     12
+    ]
+   ]
+  },
+  {
+   "text": "She just looked at me. Then she said, \"There's soup.\"",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     2.2,
+     3.4,
+     -18
+    ],
+    "leo": [
+     -2.2,
+     3.4,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": 0.1,
+     "turn": 20
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w8",
+     "turn": 10,
+     "nod": 10
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      0,
+      4.7,
+      0
+     ],
+     "size": [
+      2.2,
+      1.6,
+      2.6
+     ],
+     "color": "#a9713f"
+    },
+    {
+     "pos": [
+      0,
+      4.7,
+      2.6
+     ],
+     "size": [
+      1.5,
+      1.2,
+      0.9
+     ],
+     "color": "#94a3b8"
+    },
+    {
+     "pos": [
+      0,
+      4.7,
+      3.5
+     ],
+     "size": [
+      1.3,
+      1.0,
+      0.08
+     ],
+     "color": "#f97316"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w8",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "say": [
+    [
+     "mom",
+     8,
+     9
+    ]
+   ]
+  },
+  {
+   "text": "So I told my grandma. She laughed so hard, her teeth fell out.",
+   "set": "school_hall",
+   "place": {
+    "grandma": [
+     2.2,
+     0.8,
+     -15
+    ],
+    "leo": [
+     -2.2,
+     0.8,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "torso.pitch": -12,
+      "arms.swing": [
+       50,
+       50
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "grandma",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "false_teeth",
+     "name": "teeth",
+     "scale": 0.8,
+     "pos": [
+      1.9,
+      2.2,
+      3.6
+     ],
+     "show": "w9",
+     "path": [
+      [
+       "w9",
+       1.9,
+       2.2,
+       0,
+       3.6
+      ],
+      [
+       "w10",
+       1.0,
+       2.6,
+       10,
+       4.6
+      ],
+      [
+       "w11",
+       0.1,
+       3.0,
+       20,
+       3.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w10",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "teeth": "false teeth drop out",
+    "fell": "the teeth fall"
+   }
+  },
+  {
+   "text": "She said, \"Leo. We can't say it. So we hide it.\"",
+   "set": "school_hall",
+   "place": {
+    "grandma": [
+     2.2,
+     0.8,
+     -15
+    ],
+    "leo": [
+     -2.2,
+     0.8,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "look",
+     "at": 0.2,
+     "turn": 20
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w9",
+     "face": "wink"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "hide": "hide a feeling, not a thing"
+   },
+   "say": [
+    [
+     "grandma",
+     2,
+     10
+    ]
+   ]
+  },
+  {
+   "text": "\"Your grandpa fixed my bike every single week. It was never broken.\"",
+   "set": "school_hall",
+   "place": {
+    "grandma": [
+     2.2,
+     0.8,
+     -15
+    ],
+    "leo": [
+     -2.2,
+     0.8,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "grandma",
+     "do": "nod",
+     "at": "w5"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w8",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "grandma",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w11",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "grandpa": "a memory",
+    "broken": "the bike is fine"
+   },
+   "say": [
+    [
+     "grandma",
+     0,
+     11
+    ]
+   ]
+  },
+  {
+   "text": "Then I locked in. The jacket. The kitchen. The soup.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w4",
+     "turn": 20
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w6",
+     "turn": -20
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "teary"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w8",
+     "turn": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -8,
+     "height": "chest"
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "az": 6,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOCKED IN",
+     "z": 7.4,
+     "show": "w3",
+     "color": "#ef4444",
+     "over": "leo",
+     "hide": "w4+0.3",
+     "size": 0.42
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.7
+    ],
+    [
+     "ding",
+     "w5",
+     0.5
+    ],
+    [
+     "ding",
+     "w7",
+     0.6
+    ],
+    [
+     "ding",
+     "w9",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "kitchen": "shown before; he remembers",
+    "jacket": "shown before; he remembers",
+    "soup": "shown before; he remembers"
+   }
+  },
+  {
+   "text": "Sixty-seven times. In one day. I was so cooked.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w4",
+     "nod": 12
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "az": -8,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "67",
+     "z": 7.4,
+     "show": 0.1,
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.1,
+     0.8
+    ],
+    [
+     "thud",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I ran home. \"Huss. Huss. Huss.\"",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     7,
+     1,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -6,
+      1
+     ],
+     "stop": false
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "az": -48,
+     "height": "chest",
+     "follow": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "HUSS",
+     "z": 7.4,
+     "show": "w4",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.5,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "thud",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "home": "on the way there"
+   },
+   "say": [
+    [
+     "leo",
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "text": "She was waiting by the soup. It was cold.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     2.4,
+     3.4,
+     -15
+    ],
+    "leo": [
+     -2.4,
+     3.4,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": 0,
+     "nod": 14
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      0,
+      4.7,
+      0
+     ],
+     "size": [
+      2.2,
+      1.6,
+      2.6
+     ],
+     "color": "#a9713f"
+    },
+    {
+     "pos": [
+      0,
+      4.7,
+      2.6
+     ],
+     "size": [
+      1.5,
+      1.2,
+      0.9
+     ],
+     "color": "#94a3b8"
+    },
+    {
+     "pos": [
+      0,
+      4.7,
+      3.5
+     ],
+     "size": [
+      1.3,
+      1.0,
+      0.08
+     ],
+     "color": "#f97316"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w7",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I said, \"Mom. Did you eat?\"",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": 8,
+     "height": "chest"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "eat": "the secret way to say it"
+   },
+   "say": [
+    [
+     "leo",
+     2,
+     5
+    ]
+   ]
+  },
+  {
+   "text": "She cried so hard. And the siren never even noticed.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     2.2,
+     3.4,
+     -15
+    ],
+    "leo": [
+     -2.2,
+     3.4,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "az": -8,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "size": [
+      0.4,
+      0.4,
+      5.4
+     ],
+     "color": "#475569"
+    },
+    {
+     "pos": [
+      0,
+      1.6,
+      5.4
+     ],
+     "size": [
+      1.6,
+      1.2,
+      0.4
+     ],
+     "color": "#1f2937"
+    },
+    {
+     "pos": [
+      0,
+      1.6,
+      5.800000000000001
+     ],
+     "size": [
+      1.1,
+      0.9,
+      1.0
+     ],
+     "color": "#ef4444"
+    }
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She said, \"Take a jacket.\" And she hugged me.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     1.9,
+     3.4,
+     20
+    ],
+    "leo": [
+     -1.9,
+     3.4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "at": "w4",
+     "to": [
+      1.3,
+      3.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": "w4",
+     "to": [
+      -1.3,
+      3.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "mom",
+     "do": "hug",
+     "at": "w7",
+     "to": "leo",
+     "until": 3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": {
+      "x": 0,
+      "y": 3.4
+     },
+     "size": "medium",
+     "az": 0,
+     "height": "chest",
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "jacket": "a joke from before"
+   },
+   "say": [
+    [
+     "mom",
+     2,
+     4
+    ]
+   ]
+  },
+  {
+   "text": "So how does your family say it?",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      14
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "az": -6,
+     "height": "chest"
+    }
+   ],
+   "signs": [
+    {
+     "text": "HOW?",
+     "z": 7.4,
+     "show": "w5",
+     "color": "#facc15",
+     "over": "leo",
+     "size": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

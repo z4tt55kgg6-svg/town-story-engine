@@ -17,6 +17,8 @@ make multiple parts until it loses enough engagement".
    Title: In This Town, the Lost and Found Keeps Lost PEOPLE… Nobody Came for Me
    fly_once - 1:01, finished and checked, BOOKED for Jan 3, 10 AM Eastern (tools/auto/flyplan.py)
    Title: In This Town, You Can Only Fly ONCE… Grandma Saved Hers for 91 Years
+   did_you_eat - 1:01, scenes tested, DRAWING since Dec 29, evening (tools/auto/eatplan.py), for Jan 4, 10 AM Eastern
+   Title: In This Town, "I Love You" Is BANNED… So Mom Keeps Asking If I Ate
 10. tomorrow - written as 2:56: make a 60-90 second version first (like partyshortplan.py), then draw
 11. fine - written as 2:51: same
 
