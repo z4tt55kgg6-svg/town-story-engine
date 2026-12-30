@@ -19,7 +19,7 @@ make multiple parts until it loses enough engagement".
    Title: In This Town, You Can Only Fly ONCE… Grandma Saved Hers for 91 Years
    did_you_eat - 1:01, finished and checked, BOOKED for Jan 4, 10 AM Eastern (tools/auto/eatplan.py)
    Title: In This Town, "I Love You" Is BANNED… So Mom Keeps Asking If I Ate
-   lonely_wind - 1:03, scenes tested, DRAWING since Dec 30, about 1 AM Eastern (tools/auto/windplan.py), for Jan 5, 10 AM Eastern
+   lonely_wind - 1:03, finished and checked, BOOKED for Jan 5, 10 AM Eastern (tools/auto/windplan.py)
    Title: In This Town, the Wind Takes Anyone Who's ALONE… and I Had Zero Friends
 10. tomorrow - written as 2:56: make a 60-90 second version first (like partyshortplan.py), then draw
 11. fine - written as 2:51: same
