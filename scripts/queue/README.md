@@ -21,7 +21,8 @@ make multiple parts until it loses enough engagement".
    Title: In This Town, "I Love You" Is BANNED… So Mom Keeps Asking If I Ate
    lonely_wind - 1:03, finished and checked, BOOKED for Jan 5, 10 AM Eastern (tools/auto/windplan.py)
    Title: In This Town, the Wind Takes Anyone Who's ALONE… and I Had Zero Friends
-10. tomorrow - written as 2:56: make a 60-90 second version first (like partyshortplan.py), then draw
+10. tomorrow_short - 1:27, scenes tested, DRAWING since Dec 30, about 4:45 AM Eastern (tools/auto/tomorrowshortplan.py), for Jan 6, 10 AM Eastern
+   Title: In This Town, NEVER Say "I'll Do It Tomorrow"… Tomorrow Is a Person
 11. fine - written as 2:51: same
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
