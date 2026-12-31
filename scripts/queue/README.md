@@ -30,7 +30,9 @@ Suggested days: customer Dec 31, party Jan 1, giant Jan 2, lost_found Jan 3, fly
 10. tomorrow_short - 1:26 ("Mia was right." snipped out), finished and checked, BOOKED for Jan 6, 10 AM Eastern
    Upload finished videos with tools/auto/upload.sh <file> <name.mp4> (it stops when something is wrong)
    Title: In This Town, NEVER Say "I'll Do It Tomorrow"… Tomorrow Is a Person
-11. fine - written as 2:51: same
+11. waiting - 1:00, scenes tested, DRAWING, for the user to post Jan 8 (tools/auto/waitplan.py)
+   Title: In This Town, You're Born With a Trophy for What You're Best At... Mine Says "WAITING"
+   fine - DROPPED Dec 31: "never say I'm fine" and rain clouds were posted by dozens of channels
 
 **Voice: free Kokoro `am_adam`, approved by the user on Dec 26** (ElevenLabs credits ran out). settings.json needs
 `provider` kokoro, `kokoro_voice` am_adam, `kokoro_tempo` 1.03, `kokoro_pitch` 2.2 (user asked for a bit higher and a tiny bit faster).
