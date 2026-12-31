@@ -4,11 +4,11 @@ The user asked: "start working on as many topics as possible and schedule them, 
 make multiple parts until it loses enough engagement".
 
 ## Order (one is drawn at a time: the computer can only draw one video in about 4-7 hours)
-**POSTING PROBLEM (found Dec 30, 11 AM Eastern).** Metricool Free now publishes only 4 YouTube videos a month ("temporarily"). Everything
-still booked for December will probably fail, and in January the user's own posts and ours share the same 4. The user was asked to choose:
-post them in YouTube Studio themselves (files + titles in /home/user/videos_to_post) or pay for a bigger Metricool plan. Until they answer:
-draw NO new videos (8 are waiting), do not retry failed posts, never touch the user's own posts. When they post one themselves, take our
-booking for that video out of Metricool so it does not go up twice.
+**THE USER POSTS (their choice, Dec 31: "post myself").** Metricool Free only publishes 4 YouTube videos a month, so do NOT book through
+Metricool. Our 7 bookings there are now drafts. For each finished video: check it, send the user the file with its title, description and
+suggested day (list: /home/user/videos_to_post/titles-and-descriptions.md), next free day after Jan 7. Never touch the user's own posts.
+Suggested days: customer Dec 31, party Jan 1, giant Jan 2, lost_found Jan 3, fly_once Jan 4, did_you_eat Jan 5, lonely_wind Jan 6, tomorrow Jan 7.
+("BOOKED" below is out of date for these.) See what is really up on the public channel page.
 
 1. never_yawn - POSTED Dec 26, 3:40 PM Eastern: https://www.youtube.com/shorts/MpEGUNvEUMQ (no_mirrors posted Dec 26, noon: https://www.youtube.com/shorts/-sSd6cKeOaQ)
 2. ghosting - POSTED Dec 27, 10 AM Eastern: https://www.youtube.com/shorts/zUR1pGxL72o
