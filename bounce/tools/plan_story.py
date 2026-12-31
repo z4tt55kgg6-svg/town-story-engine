@@ -627,6 +627,8 @@ def build_beat(plan, i):
         elif verb == "loop":                         # repeated arm motion: scrub / stir / sharpen
             A.loop(a, t, at(d["until"]) if "until" in d else dur, kind=d.get("kind", "scrub"))
         elif verb == "sit":                          # {"on": "chair2" | "bench1" | "bed" | "swing1" | "floor", "h"}
+            if d.get("seated"):                      # "seated": true = already sitting when the beat starts
+                t = -1.5
             on = d.get("on", "floor")
             if on == "floor":
                 st_ = dict(h=0.0)

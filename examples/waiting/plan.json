@@ -2208,7 +2208,8 @@
      "who": "mia",
      "do": "sit",
      "at": 0,
-     "on": "floor"
+     "on": "floor",
+     "seated": true
     },
     {
      "who": "leo",
@@ -2280,13 +2281,15 @@
      "who": "mia",
      "do": "sit",
      "at": 0,
-     "on": "floor"
+     "on": "floor",
+     "seated": true
     },
     {
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "floor"
+     "on": "floor",
+     "seated": true
     },
     {
      "who": "mia",
@@ -2389,13 +2392,15 @@
      "who": "mia",
      "do": "sit",
      "at": 0,
-     "on": "floor"
+     "on": "floor",
+     "seated": true
     },
     {
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "floor"
+     "on": "floor",
+     "seated": true
     },
     {
      "who": "mia",
@@ -2483,13 +2488,15 @@
      "who": "mia",
      "do": "sit",
      "at": 0,
-     "on": "floor"
+     "on": "floor",
+     "seated": true
     },
     {
      "who": "leo",
      "do": "sit",
      "at": 0,
-     "on": "floor"
+     "on": "floor",
+     "seated": true
     },
     {
      "who": "leo",
