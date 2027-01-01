@@ -99,6 +99,10 @@ YTVV08 (average seconds watched) YTVV09 (likes) YTVV11 (comments) YTVV12 (shares
   channel's usual. **Stop** the series when a part misses that; go back to new topics.
 - Draw no more than one part ahead, so a fading series doesn't waste a day.
 
+## First video with views (Dec 31, 2026)
+customer (dQEYfWKrfEk), uploaded by the user in YouTube Studio on Dec 31: 307 views by 8:23 PM Eastern. All 11 posted through Metricool got 0-8.
+party (5EHR9mVCRAg) also uploaded by the user Dec 31: 1 view at 8:23 PM. One video is a hint, not proof, that Studio uploads do better: compare the next ones.
+
 ## Why the videos get no views (checked Dec 28, 2026, 10:30 PM Eastern, public YouTube pages)
 - All 14 videos on the channel had 0-8 views, whatever the style or the way they were posted. YouTube is not giving the channel
   its usual first test audience. Channels with 19 and 44 subscribers got about 900-1,400 views in a day with nearly the same story.
