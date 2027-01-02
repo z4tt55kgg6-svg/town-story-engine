@@ -118,6 +118,11 @@ Retention: 135% at 0:00, about 95% at 0:08, about 65% at 0:22, 57.5% at 0:30, ab
 - Signs and captions must be readable on a TV across the room and on a phone. One video is one data point: compare with the next ones.
 - Metricool caution: "High Five" (Metricool, Jan 2) had 120 views after 3 hours, so Metricool posts are not always dead. Studio still looks better.
 
+### 12. `baby_boss` (being drawn from Jan 2, for the day after `waiting`)
+First one with the fast start (rule, boss and Leo's problem by 0:08). The youngest person is the boss: Leo's baby brother. Only Leo "speaks baby", and he makes it up.
+Theme from a 3.8-million-view hit; story, jokes and lines are ours. The user said on Jan 2 that using other creators' ideas is fine: don't spend time hunting for unused rules.
+Title: In This Town, the YOUNGEST Is the Boss. Only I Speak Baby 👶👑
+
 ## Why the videos get no views (checked Dec 28, 2026, 10:30 PM Eastern, public YouTube pages)
 - All 14 videos on the channel had 0-8 views, whatever the style or the way they were posted. YouTube is not giving the channel
   its usual first test audience. Channels with 19 and 44 subscribers got about 900-1,400 views in a day with nearly the same story.

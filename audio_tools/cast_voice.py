@@ -30,12 +30,13 @@ CAST = {
     "dad": ("am_michael", 0.0, 1.0), "grandma": ("bf_emma", 1.0, 0.86), "grandpa": ("bm_george", 0.0, 0.85),
     "prin": ("bm_lewis", 0.0, 0.95), "teacher": ("bm_george", 0.5, 0.98), "teacher_f": ("bf_isabella", 0.5, 0.95),
     "doc": ("am_onyx", 1.0, 0.97), "mayor": ("bm_fable", 0.0, 0.95), "lunch": ("bf_alice", 0.0, 0.92),
+    "max": ("af_bella", 6.0, 0.9),                      # Leo's baby brother
     "boss": ("am_michael", 0.0, 1.0), "uncle": ("am_santa", 0.0, 0.95), "holly": ("af_sarah", 0.0, 1.0),
     "phone": ("af_river", 2.0, 1.0), "sign": ("bf_lily", 1.0, 1.0), "crowd": ("af_jessica", 0.0, 0.9),
     "mia_old": ("bf_emma", 2.0, 0.85), "dex_old": ("bm_george", -1.0, 0.8), "leo_old": (None, -1.2, 0.86),
     "tue": (None, -0.8, 0.98), "wed": (None, 1.3, 1.05), "thu": (None, -1.8, 0.9), "sat": (None, 0.6, 1.02),  # Leo from other days
 }
-SAME = {"kai2": "kai", "nora2": "nora", "skye2": "skye", "king": "jax", "miao": "mia_old", "dexo": "dex_old", "leo80": "leo_old", "leo45": "leo", "leo60": "leo_old"}
+SAME = {"maxt": "max", "maxp": "max", "kai2": "kai", "nora2": "nora", "skye2": "skye", "king": "jax", "miao": "mia_old", "dexo": "dex_old", "leo80": "leo_old", "leo45": "leo", "leo60": "leo_old"}
 
 
 def styles(tts):
