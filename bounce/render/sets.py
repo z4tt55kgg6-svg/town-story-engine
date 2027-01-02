@@ -95,6 +95,35 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
+LOOKS["city_night"] = dict(    # rooftops at night: violet sky, moon key bright enough for faces, warm lamps
+    exposure=0.1, sat=1.15, contrast=0.07, lift=(0.0, 0.0, 0.0),
+    bloom=0.6, bloom_threshold=0.85, bloom_size=0.6,
+    haze=dict(color="#3b2f78", start=55.0, scale=150.0, max=0.6),
+    dof=((18.0, 0.0), (10.0, 3.0), (5.5, 6.0)),
+    sun=dict(energy=2.3, elev=46.0, az=30.0, color="#cfd6ff", angle=2.5),
+    ambient=dict(color="#8a84e0", strength=0.85),
+    sky=[(0.0, "#8a4f9e"), (0.1, "#4a3690"), (0.35, "#20205c"), (1.0, "#0b0e30")],
+    clouds=[(0.5, "#3a2f7a"), (0.75, "#7a5aa8")])
+LOOKS["desert"] = dict(        # late gold sun, teal sky against orange sand
+    exposure=0.0, sat=1.12, contrast=0.05, lift=(0.0, 0.0, 0.0),
+    bloom=0.35, bloom_threshold=0.92, bloom_size=0.55,
+    haze=dict(color="#f6d9a8", start=70.0, scale=180.0, max=0.65),
+    dof=((18.0, 0.0), (10.0, 3.0), (5.5, 6.0)),
+    sun=dict(energy=3.0, elev=38.0, az=-42.0, color="#ffe2b0", angle=2.0),
+    ambient=dict(color="#b9b0e8", strength=0.8),
+    sky=[(0.0, "#fbe3b4"), (0.08, "#f3cf9a"), (0.3, "#6fc1c9"), (0.8, "#2b86b0")],
+    clouds=[(0.5, "#e9c79a"), (0.75, "#fff3d6")])
+LOOKS["rift"] = dict(          # inside the crack in the sky: magenta void, cool key, glowing crystals
+    exposure=0.1, sat=1.15, contrast=0.07, lift=(0.01, 0.0, 0.015),
+    bloom=0.65, bloom_threshold=0.85, bloom_size=0.65,
+    haze=dict(color="#7b3fb0", start=45.0, scale=130.0, max=0.65),
+    dof=((18.0, 0.0), (10.0, 3.0), (5.5, 6.0)),
+    sun=dict(energy=2.5, elev=52.0, az=-30.0, color="#efe2ff", angle=3.0),
+    ambient=dict(color="#a684ea", strength=0.85),
+    sky=[(0.0, "#ff8ad0"), (0.12, "#c154c8"), (0.4, "#5a2aa0"), (1.0, "#1c1052")],
+    clouds=[(0.5, "#7a35b8"), (0.75, "#ff9ade")])
+LOOKS["torchlit"] = dict(LOOKS["room"], exposure=0.4, sat=1.1, contrast=0.05, bloom=0.5,
+                         ambient=dict(color="#d0a8c8", strength=0.75))      # closed stone rooms lit by fire
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
             "school_hall": "hall", "school_hall_night": "hall_night", "cafeteria": "hall", "bedroom": "room",
             "park": "day", "school_front": "day"}

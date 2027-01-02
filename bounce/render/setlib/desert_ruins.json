@@ -1,0 +1,11 @@
+{
+  "use": "desert, ancient ruins, temple, giant statue, sand, lost city, far away from home",
+  "look": "desert",
+  "surface": "concrete",
+  "ambience": ["amb_night", 36],
+  "closed": "ring",
+  "stage": [-10, -4, 10, 12],
+  "areas": {"yard": [0, 2, 0], "temple_steps": [0, -7, 0], "colonnade": [38, 8, 0], "fallen_giant": [-24, 9, 0], "great_gate": [0, 33, 180]},
+  "lanes": [],
+  "spots": []
+}

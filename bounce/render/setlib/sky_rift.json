@@ -1,0 +1,11 @@
+{
+  "use": "inside the crack in the sky, floating islands, floating rocks, another dimension, the void, final choice, crystals",
+  "look": "rift",
+  "surface": "concrete",
+  "ambience": ["amb_night", 34],
+  "closed": "ring",
+  "stage": [-10, -6, 10, 14],
+  "areas": {"island": [0, 2, 0], "stairs": [0, -7, 0], "piece_of_home": [54, 4, 0], "crystal_garden": [-51, 4, 0], "far_stones": [0, 21, 180]},
+  "lanes": [],
+  "spots": []
+}

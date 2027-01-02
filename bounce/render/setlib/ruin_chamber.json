@@ -1,0 +1,11 @@
+{
+  "use": "secret chamber, underground temple room, tomb, vault, treasure, torchlight, ancient map, altar",
+  "look": "torchlit",
+  "surface": "tile",
+  "ambience": ["amb_house", 36],
+  "closed": "room",
+  "stage": [-9, -5, 9, 8],
+  "areas": {"middle": [0, 1, 0], "altar": [0, -4.5, 0], "map_wall": [11.5, -3, 90], "treasure": [-9.5, 2.5, -60], "sealed_door": [0, 9, 180]},
+  "lanes": [],
+  "spots": []
+}

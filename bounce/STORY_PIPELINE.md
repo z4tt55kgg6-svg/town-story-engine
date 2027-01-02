@@ -88,6 +88,26 @@ When no set in `core/setinfo.py` or `render/setlib/*.json` fits the line's place
 
 Saved sets: `north_pole` (Santa's Workshop, snow, tree, sleigh, reindeer).
 
+**Build new places from `render/setkit.py`** (user rule 2027-01-02). It holds small reusable functions: floor, wall,
+parapet, steps, roofs, `room`, lamps, props and all-round scenery. Its docstring lists them. Three rules:
+- **Closed set:** no wall ends inside the camera path. `room()` and the all-round `ring` / `skyline` / `dunes` do this.
+- **Painted surfaces:** `paint()` / `painted()` with 3 to 5 tones, worn edges, dirt in the corners. No plain flat walls.
+- **Several areas per place:** list them in the json as `"areas": {name: [x, y, yaw]}` and put beats in different ones.
+
+Then check and look (about a minute each):
+```
+blender -b --python bounce/tools/set_check.py -- <name>                          holes and blocked cameras: must say OK
+SET=<name> python bounce/run.py bounce/scenes/areatest.py --sheet-only --res 270x480 --out <tmp>      every area, 2 pictures
+```
+Free-standing pieces go in with `solo(...)`, so they step aside when they would block the hero.
+
+| set | areas |
+|---|---|
+| `city_rooftop` (night, the sky cracks open) | deck, stair_house, water_tower, garden, city_edge |
+| `desert_ruins` (late sun) | yard, temple_steps, colonnade, fallen_giant, great_gate |
+| `ruin_chamber` (closed room, torchlight) | middle, altar, map_wall, treasure, sealed_door |
+| `sky_rift` (floating islands inside the crack) | island, stairs, piece_of_home, crystal_garden, far_stones |
+
 ## 0e. Characters
 
 `python make_video.py cast` lists every character (picture: `assets/cast_lineup.jpg`). 33 come bundled, in real
