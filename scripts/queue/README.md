@@ -108,6 +108,16 @@ got 23, 16 and 0. So: uploads in Studio only. About 1,000-1,400 is the normal fi
 healthy start, NOT a hit yet: for the "taking off" rule compare only with other Studio uploads (median of those), no Part 2 yet.
 Not up yet: giant (3) and everything after it.
 
+### What the customer video's Studio numbers say (user's screenshots, Jan 2, 10:05 AM, 41 hours old)
+1.3K views, 775 engaged, 594 people, 66.3% stayed / 33.7% swiped, average 0:52 of 1:21 (64%), 23 likes, 0 shares, 0 subscribers, 97.9% Shorts feed.
+Watch time: phone 40%, TV 33%, tablet 23%. YouTube gave it two pushes (about 1,050 in the first 9 hours, then about 250 about 29 hours in).
+Retention: 135% at 0:00, about 95% at 0:08, about 65% at 0:22, 57.5% at 0:30, about 45% at 0:52, about 40% at the end.
+- **The steep loss is the first 22 seconds: town jokes and rules. Leo arrives at 0:19 and the trouble (Jax) at 0:21.5; after that the line is nearly flat.**
+- RULE FOR NEW STORIES: Leo and his problem within 8 seconds. At most ONE town joke before him. Rules only when the story needs them, never as a list.
+- Already finished ones are better: lost_found, did_you_eat, fly_once (0 s), waiting (8 s), lonely_wind (10 s), tomorrow (10 s), giant (12 s). Left as they are.
+- Signs and captions must be readable on a TV across the room and on a phone. One video is one data point: compare with the next ones.
+- Metricool caution: "High Five" (Metricool, Jan 2) had 120 views after 3 hours, so Metricool posts are not always dead. Studio still looks better.
+
 ## Why the videos get no views (checked Dec 28, 2026, 10:30 PM Eastern, public YouTube pages)
 - All 14 videos on the channel had 0-8 views, whatever the style or the way they were posted. YouTube is not giving the channel
   its usual first test audience. Channels with 19 and 44 subscribers got about 900-1,400 views in a day with nearly the same story.
