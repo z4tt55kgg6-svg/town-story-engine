@@ -103,6 +103,11 @@ YTVV08 (average seconds watched) YTVV09 (likes) YTVV11 (comments) YTVV12 (shares
 customer (dQEYfWKrfEk), uploaded by the user in YouTube Studio on Dec 31: 307 views by 8:23 PM Eastern. All 11 posted through Metricool got 0-8.
 party (5EHR9mVCRAg) also uploaded by the user Dec 31: 1 view at 8:23 PM. One video is a hint, not proof, that Studio uploads do better: compare the next ones.
 
+Jan 2, 8:23 AM: customer 1,300 views, party 1,200 (both uploaded in YouTube Studio). The three that went out through Metricool on Jan 1-2
+got 23, 16 and 0. So: uploads in Studio only. About 1,000-1,400 is the normal first test audience for this kind of story, so this is a
+healthy start, NOT a hit yet: for the "taking off" rule compare only with other Studio uploads (median of those), no Part 2 yet.
+Not up yet: giant (3) and everything after it.
+
 ## Why the videos get no views (checked Dec 28, 2026, 10:30 PM Eastern, public YouTube pages)
 - All 14 videos on the channel had 0-8 views, whatever the style or the way they were posted. YouTube is not giving the channel
   its usual first test audience. Channels with 19 and 44 subscribers got about 900-1,400 views in a day with nearly the same story.
